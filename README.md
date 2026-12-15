@@ -70,3 +70,6 @@ Additionally, make sure that the following extensions are enabled in your PHP:
 
 ## LearnHub initialization
 See [setup guide](docs/SETUP_GUIDE.md) and [initialization report](docs/INITIALIZATION_REPORT.md). Development design preview: `/dev/learnhub`.
+
+## LearnHub Step 06A
+Login: `/login`. See [authentication report](docs/AUTH_IMPLEMENTATION_REPORT.md) and [test plan](docs/AUTH_TEST_PLAN.md). No public self-registration. Development preview remains `/dev/learnhub`.

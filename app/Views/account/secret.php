@@ -1,0 +1,3 @@
+<?= $this->extend('layouts/lh_account') ?><?= $this->section('content') ?>
+<section class="lh-card mx-auto" style="max-width:640px"><h1>Password sementara siap</h1><p>Serahkan secara privat kepada pendamping. Password tidak disimpan sebagai teks dan tidak akan ditampilkan kembali.</p><dl><dt>Username</dt><dd><?= esc($secret['username']) ?></dd><dt>Password sementara</dt><dd><code style="user-select:all;overflow-wrap:anywhere"><?= esc($secret['temporary']) ?></code></dd></dl><p>Explorer wajib mengganti password pada login berikutnya. Jangan screenshot atau bagikan di grup.</p><a class="lh-btn" href="<?= esc(site_url('admin/users/'.$secret['id']),'attr') ?>">Selesai</a></section>
+<?= $this->endSection() ?>

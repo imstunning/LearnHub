@@ -1,0 +1,3 @@
+<?= $this->extend('layouts/lh_account') ?><?= $this->section('content') ?>
+<section class="lh-card mx-auto" style="max-width:640px"><h1>Profilku</h1><p>Username: <?= esc($user['username']) ?></p><form method="post" action="<?= esc(site_url('explorer/profile'),'attr') ?>" class="d-grid gap-3"><?= csrf_field() ?><label>Nickname<input name="nickname" class="form-control lh-input" maxlength="40" required value="<?= esc($user['nickname'],'attr') ?>"></label><button class="lh-btn" type="submit">Simpan nickname</button></form><a class="lh-btn lh-btn-secondary mt-3" href="<?= esc(site_url('password/change'),'attr') ?>">Ganti password</a></section>
+<?= $this->endSection() ?>

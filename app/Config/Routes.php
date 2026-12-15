@@ -9,3 +9,5 @@ $routes->get('/', 'Home::index');
 if (ENVIRONMENT === 'development') {
     $routes->get('dev/learnhub', 'LearnHubPreview::index', ['as' => 'learnhub.dev.preview']);
 }
+
+require APPPATH . 'Config/LearnHubAuthRoutes.php';
