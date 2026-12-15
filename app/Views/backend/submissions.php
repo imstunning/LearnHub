@@ -1,0 +1,1 @@
+<?= $this->extend('layouts/lh_account') ?><?= $this->section('content') ?><?php require __DIR__.'/helpers.php'; ?><h1>Pengumpulan tugas</h1><?php foreach($rows as $r): ?><p><?= $link('admin/submissions/'.$r['id'],'Submission #'.$r['id'].' · Explorer #'.$r['user_id'].' · '.$r['status']) ?></p><?php endforeach ?><?= $this->endSection() ?>

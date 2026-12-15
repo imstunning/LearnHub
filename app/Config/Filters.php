@@ -34,6 +34,7 @@ class Filters extends BaseFilters
         'forcehttps'    => ForceHTTPS::class,
         'pagecache'     => PageCache::class,
         'performance'   => PerformanceMetrics::class,
+        'lh-account'    => \App\Filters\AccountGate::class,
     ];
 
     /**
@@ -52,12 +53,12 @@ class Filters extends BaseFilters
     public array $required = [
         'before' => [
             'forcehttps', // Force Global Secure Requests
-            'pagecache',  // Web Page Caching
+            // Page cache disabled for session-aware routes.
         ],
         'after' => [
-            'pagecache',   // Web Page Caching
+            // Page cache disabled for session-aware routes.
             'performance', // Performance Metrics
-            'toolbar',     // Debug Toolbar
+            // Debug Toolbar disabled: account forms/SQL must not be exposed.
         ],
     ];
 
@@ -73,7 +74,7 @@ class Filters extends BaseFilters
     public array $globals = [
         'before' => [
             // 'honeypot',
-            // 'csrf',
+            'csrf',
             // 'invalidchars',
         ],
         'after' => [

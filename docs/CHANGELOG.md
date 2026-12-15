@@ -8,3 +8,11 @@
 - Tiga layout, tokens Fredoka/Nunito, CSS dan development-only preview; Bootstrap/font fetch lokal.
 - Unit/feature/database test foundation. Validasi statis dilakukan; belum runtime framework atau MySQL.
 - Tidak mengubah PRD asli, scope P0/P1, atau implementasi fitur production.
+
+## Step 06A — Authentication & account management
+- Session-based login, CSRF, role/state gate, password rotation and Explorer lifecycle.
+- Functional authentication views and account list using UI/UX v1.4 assets; no new schema or dependencies.
+- See AUTH_IMPLEMENTATION_REPORT.md and AUTH_TEST_PLAN.md. Runtime verification pending.
+
+## Step 06B–06F — Combined backend candidate
+- Added catalogue, learning, quiz, assignment and discovery modules using existing schema. No migration or dependency change. Local integration testing pending.

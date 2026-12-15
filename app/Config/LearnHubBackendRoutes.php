@@ -1,0 +1,42 @@
+<?php
+$routes->group('explorer',['filter'=>'lh-account:explorer'],static function($routes){
+    $routes->get('learn','LearningController::hub');
+    $routes->get('assets/(:num)','CatalogFileController::image/$1');
+    $routes->get('lesson/(:num)/attachment','CatalogFileController::attachment/$1');
+    $routes->post('onboarding/finish','LearningController::onboarding');
+    $routes->post('starter/skip','LearningController::skip');
+    $routes->post('world/(:num)/enroll','LearningController::enroll/$1');
+    $routes->post('lesson/(:num)/open','LearningController::open/$1');
+    $routes->get('lesson/(:num)/(:num)','LearningController::lesson/$1/$2');
+    $routes->post('lesson/(:num)/complete','LearningController::complete/$1');
+    $routes->post('lesson/(:num)/practice','LearningController::practice/$1');
+    $routes->post('lesson/(:num)/matching','LearningController::matching/$1');
+    $routes->get('discovery','LearningController::discovery');
+    $routes->post('world/(:num)/interest','LearningController::signal/$1');
+    $routes->post('quiz/(:num)/start','AssessmentController::start/$1');
+    $routes->get('attempt/(:num)','AssessmentController::attempt/$1');
+    $routes->post('attempt/(:num)/answer','AssessmentController::answer/$1');
+    $routes->post('attempt/(:num)/submit','AssessmentController::submit/$1');
+    $routes->get('assignment/(:num)','AssignmentController::show/$1');
+    $routes->post('assignment/(:num)','AssignmentController::submit/$1');
+    $routes->get('submission/file/(:num)','AssignmentController::download/$1');
+});
+$routes->group('admin',['filter'=>'lh-account:admin'],static function($routes){
+    $routes->get('catalog','CatalogController::index');
+    $routes->post('catalog/upload','CatalogFileController::upload');
+    $routes->post('catalog/materials/(:num)/attachment','CatalogFileController::attach/$1');
+    $routes->get('catalog/materials/(:num)/attachment','CatalogFileController::attachment/$1');
+    $routes->get('assets/(:num)','CatalogFileController::image/$1');
+    $routes->get('catalog/(:segment)','CatalogController::list/$1');
+    $routes->get('catalog/(:segment)/new','CatalogController::create/$1');
+    $routes->get('catalog/(:segment)/(:num)','CatalogController::edit/$1/$2');
+    $routes->post('catalog/(:segment)/new','CatalogController::store/$1');
+    $routes->post('catalog/(:segment)/(:num)','CatalogController::update/$1/$2');
+    $routes->post('catalog/(:segment)/(:num)/remove','CatalogController::remove/$1/$2');
+    $routes->post('catalog/quizzes/(:num)/mapping','CatalogController::mapping/$1');
+    $routes->get('submissions','AssignmentController::adminList');
+    $routes->get('submissions/(:num)','AssignmentController::adminShow/$1');
+    $routes->post('submissions/(:num)','AssignmentController::review/$1');
+    $routes->get('submission/file/(:num)','AssignmentController::download/$1');
+    $routes->get('reports','CatalogController::reports');
+});

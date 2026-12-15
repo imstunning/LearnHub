@@ -26,7 +26,7 @@ final class CreateLearnHubAccount extends BaseCommand
         try {
             $ok=$db->table('users')->insert(['role_id'=>$roleRow['id'],'username'=>$username,'nickname'=>trim($nickname),'password_hash'=>password_hash($password,PASSWORD_DEFAULT),'status'=>'active','must_change_password'=>1,'session_version'=>1]);
             if(!$ok)throw new \RuntimeException('Insert failed');
-            CLI::write('Local account created; first-login password change required (auth flow not implemented yet).','green');return 0;
+            CLI::write('Local account created; first-login password change required.','green');return 0;
         } catch(\Throwable $e){CLI::error('Account creation failed. No password printed.');return 1;}
     }
 }
