@@ -11,3 +11,5 @@ if (ENVIRONMENT === 'development') {
 }
 
 require APPPATH . 'Config/LearnHubAuthRoutes.php';
+
+require APPPATH . 'Config/LearnHubBackendRoutes.php';

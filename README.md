@@ -73,3 +73,6 @@ See [setup guide](docs/SETUP_GUIDE.md) and [initialization report](docs/INITIALI
 
 ## LearnHub Step 06A
 Login: `/login`. See [authentication report](docs/AUTH_IMPLEMENTATION_REPORT.md) and [test plan](docs/AUTH_TEST_PLAN.md). No public self-registration. Development preview remains `/dev/learnhub`.
+
+## Step 06B–06F
+Functional backend preview: `/explorer/learn`, `/admin/catalog`. See docs/BACKEND_IMPLEMENTATION_REPORT.md and docs/BACKEND_TEST_PLAN.md.

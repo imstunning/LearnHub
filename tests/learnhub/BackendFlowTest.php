@@ -1,0 +1,18 @@
+<?php
+use App\Services\{LearningService,QuizService,AssignmentService,BackendStore,AccountService,AccountException};
+use App\Models\AccountModel;
+use CodeIgniter\Test\CIUnitTestCase;
+/** Explicit opt-in. Only a seeded, isolated learnhub_test. Creates and removes synthetic accounts, no reset. */
+final class BackendFlowTest extends CIUnitTestCase
+{
+    public function testLearningQuizAssignmentAndInterest(): void{
+        if(getenv('LEARNHUB_TEST_DB')!=='1')$this->markTestSkipped('Requires isolated seeded learnhub_test.');
+        $this->assertSame('testing',ENVIRONMENT);$db=db_connect();$this->assertSame('learnhub_test',$db->query('SELECT DATABASE() AS db')->getRowArray()['db']);$s=new LearningService();$quiz=new QuizService();$asg=new AssignmentService();$suffix=bin2hex(random_bytes(5));$ids=[];
+        try{foreach(['admin','explorer'] as $role){$r=$s->row('roles',['code'=>$role]);$db->table('users')->insert(['role_id'=>$r['id'],'username'=>'qa_'.$role.'_'.$suffix,'nickname'=>'QA Synthetic','password_hash'=>password_hash(bin2hex(random_bytes(16)),PASSWORD_DEFAULT),'status'=>'active','must_change_password'=>0,'session_version'=>1]);$ids[$role]=(int)$db->insertID();}
+            $model=new AccountModel($db);$u=$model->findAccount($ids['explorer']);$admin=$model->findAccount($ids['admin']);$w=$s->row('learning_worlds',['content_id'=>'WORLD-CODING']);$wid=(int)$w['id'];$s->enroll($u,$wid);$s->enroll($u,$wid);$this->assertCount(1,$s->rows('enrollments',['user_id'=>$u['id'],'world_id'=>$wid]));$m=$s->materials($wid)[0];$mid=(int)$m['id'];$s->open($u,$mid);$s->complete($u,$mid);$s->complete($u,$mid);$this->assertCount(1,$s->rows('learning_progress',['user_id'=>$u['id'],'material_id'=>$mid]));
+            $s->signal($u,$wid,null,'want_try');$s->signal($u,$wid,null,'not_interested');$this->assertNotContains($wid,array_map('intval',array_column($s->discovery($u)['recommendations'],'world_id')));$s->signal($u,$wid,null,'delete_all');$this->assertSame([],$s->rows('interest_events',['user_id'=>$u['id'],'world_id'=>$wid]));
+            $q=$s->row('quizzes',['world_id'=>$wid,'publication_status'=>'published']);$id=$quiz->start($u,(int)$q['id'],BackendStore::key());$this->assertSame($id,$quiz->start($u,(int)$q['id'],BackendStore::key()));$a=$quiz->attempt((int)$u['id'],$id);$this->assertArrayNotHasKey('correct',$a['snapshot']['questions'][0]);$quiz->submit($u,$id,(int)$a['version']);$a=$quiz->attempt((int)$u['id'],$id);$this->assertSame(0.0,(float)$a['score']);$this->assertArrayHasKey('correct',$a['snapshot']['questions'][0]);
+            $task=$s->row('assignments',['world_id'=>$wid,'publication_status'=>'published']);$asg->submit($u,(int)$task['id'],'Jawaban sintetis',null,BackendStore::key(),0);$d=$asg->assignment($u,(int)$task['id']);$sub=$d['submission'];$rubric=BackendStore::decode($task['content_json'])['rubric'];$asg->review($admin,(int)$sub['id'],'grade',array_column($rubric,'max_points'),'Feedback sintetis','',BackendStore::key(),(int)$sub['version']);$d=$asg->assignment($u,(int)$task['id']);$this->assertSame('graded',$d['submission']['status']);$asg->review($admin,(int)$sub['id'],'reopen',[],'','Revisi sintetis',BackendStore::key(),(int)$d['submission']['version']);$this->assertSame('reopened',$asg->assignment($u,(int)$task['id'])['submission']['status']);
+        }finally{if(isset($ids['explorer'],$ids['admin'])){$model=new AccountModel($db);$u=$model->findAccount($ids['explorer']);$admin=$model->findAccount($ids['admin']);if($u&&$admin)(new AccountService($db))->delete($admin,(int)$u['id'],'1','1',(string)$u['session_version']);}if(isset($ids['admin']))$db->table('users')->where('id',$ids['admin'])->delete();}
+    }
+}
