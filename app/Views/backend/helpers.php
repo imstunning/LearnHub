@@ -6,6 +6,6 @@ $form=static fn($p)=>'<form method="post" action="'.esc(site_url($p),'attr').'" 
 $hidden=static fn($n,$v)=>'<input type="hidden" name="'.esc($n,'attr').'" value="'.esc((string)$v,'attr').'">';
 $btn=static fn($s)=>'<button class="lh-btn" type="submit">'.esc($s).'</button>';
 $link=static fn($p,$s)=>'<a class="lh-btn lh-btn-secondary" href="'.esc(site_url($p),'attr').'">'.esc($s).'</a>';
-$img=static fn($a)=>$a?'<img style="max-width:160px;width:100%;height:auto" src="'.esc(!empty($a['private'])?site_url($a['path']):base_url($a['path']),'attr').'" alt="'.esc($a['alt'],'attr').'">':'';
+$img=static fn($a)=>$a?'<img class="lh-content-art" src="'.esc(!empty($a['private'])?site_url($a['path']):base_url($a['path']),'attr').'" alt="'.esc($a['alt'],'attr').'">':'';
 $choice=static function($q,$o)use($img,$e){return $img($o['asset']??null).(($q['mode']==='image'&&$o['asset'])?'<span class="visually-hidden">'.$e($o['text']).'</span>':$e($o['text']));};
 ?>

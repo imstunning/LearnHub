@@ -1,0 +1,8 @@
+<?php // Shared form for required first-login and voluntary password changes. Never echo submitted secrets. ?>
+<?php if(isset($passwordError)): ?><p role="alert" class="lh-feedback lh-feedback-error" tabindex="-1" data-lh-feedback><?= esc($passwordError) ?></p><?php endif ?>
+<p class="lh-muted">Gunakan minimal 12 karakter. Setelah berhasil, masuk kembali dengan password baru.</p>
+<form method="post" action="<?= esc(site_url('password/change').'#password','attr') ?>" class="lh-form-stack"><?= csrf_field() ?>
+<?php foreach(['current_password'=>['Password saat ini','current-password'],'new_password'=>['Password baru','new-password'],'confirmation'=>['Konfirmasi password baru','new-password']] as $field=>$meta): ?>
+<div class="lh-form-field"><label for="lh-<?= esc($field,'attr') ?>"><?= esc($meta[0]) ?></label><div class="lh-password-field"><input id="lh-<?= esc($field,'attr') ?>" type="password" name="<?= esc($field,'attr') ?>" autocomplete="<?= esc($meta[1],'attr') ?>" class="form-control lh-input" required <?= $field!=='current_password'?'minlength="12"':'' ?>><button class="lh-password-toggle" type="button" hidden data-password-toggle aria-controls="lh-<?= esc($field,'attr') ?>" aria-pressed="false" aria-label="Tampilkan <?= esc(strtolower($meta[0]),'attr') ?>"><span data-password-icon aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"/><circle cx="12" cy="12" r="2.5"/><path data-eye-slash d="m4 4 16 16" hidden/></svg></span><span data-password-label>Lihat</span></button></div></div>
+<?php endforeach ?>
+<button class="lh-btn" type="submit">Simpan dan masuk kembali</button></form>

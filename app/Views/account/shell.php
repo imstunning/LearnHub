@@ -1,14 +1,4 @@
 <?= $this->extend('layouts/lh_account') ?><?= $this->section('content') ?>
-<section class="lh-hero"><p class="lh-eyebrow">Step 06A · <?= esc($area) ?></p><h1>Halo, <?= esc($user['nickname']) ?>!</h1><p>Login dan hak akses berhasil diverifikasi. Gunakan menu berikut untuk menguji fitur backend. Desain final belum diterapkan.</p>
-<a class="lh-btn" href="<?= esc(site_url($area==='Admin'?'admin/users':'explorer/profile'),'attr') ?>"><?= $area==='Admin'?'Kelola akun Explorer':'Profilku' ?></a></section>
-<div class="d-flex flex-wrap gap-2 my-3">
-<?php if($user['role']==='admin'): ?>
-<a class="lh-btn" href="<?= esc(site_url('admin/catalog'),'attr') ?>">Kelola konten</a>
-<a class="lh-btn" href="<?= esc(site_url('admin/submissions'),'attr') ?>">Penilaian tugas</a>
-<a class="lh-btn" href="<?= esc(site_url('admin/reports'),'attr') ?>">Laporan</a>
-<?php else: ?>
-<a class="lh-btn" href="<?= esc(site_url('explorer/learn'),'attr') ?>">Explore Worlds</a>
-<a class="lh-btn" href="<?= esc(site_url('explorer/discovery'),'attr') ?>">Discovery Map</a>
-<?php endif ?>
-</div>
+<section class="lh-hero lh-split lh-admin-hero"><div><p class="lh-eyebrow">Educator workspace</p><h1>Halo, <?= esc($user['nickname']) ?>!</h1><p>Kelola akun, materi, dan penilaian LearnHub dalam satu tempat. Laporan menyajikan aktivitas belajar, bukan ranking minat.</p><a class="lh-btn" href="<?= esc(site_url('admin/catalog'),'attr') ?>">Kelola konten →</a></div><img class="lh-art" src="<?= esc(base_url('assets/mascot/mascot-read.svg'),'attr') ?>" alt="Piko membaca"></section>
+<section class="lh-section"><h2>Ringkasan LearnHub</h2><div class="lh-grid lh-grid-4"><?php foreach($stats as $label=>$value): ?><article class="lh-card"><p class="lh-muted"><?= esc($label) ?></p><strong class="lh-stat"><?= esc((string)$value) ?></strong></article><?php endforeach ?></div></section><section class="lh-section"><h2>Ruang kerja</h2><div class="lh-grid lh-grid-2"><?php foreach([['admin/users','Akun Explorer','Buat akun, ubah profil, dan kelola akses.'],['admin/catalog','Content Management','Kelola world, modul, lesson, aktivitas, soal dan aset.'],['admin/submissions','Penilaian tugas','Periksa submission, rubrik, feedback dan revisi.'],['admin/reports','Laporan pembelajaran','Lihat ringkasan enrollment, completion dan assessment.']] as $item): ?><article class="lh-card"><p class="lh-eyebrow">Admin</p><h3><?= esc($item[1]) ?></h3><p><?= esc($item[2]) ?></p><a class="lh-btn lh-btn-secondary" href="<?= esc(site_url($item[0]),'attr') ?>">Buka →</a></article><?php endforeach ?></div></section>
 <?= $this->endSection() ?>

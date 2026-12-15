@@ -6,6 +6,7 @@ class Home extends BaseController
 {
     public function index(): string
     {
-        return view('welcome_message');
+        helper('url');
+        return view('frontend/landing', ['title' => 'LearnHub — Little explorers, endless possibilities.']);
     }
 }
