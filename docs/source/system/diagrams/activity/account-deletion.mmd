@@ -1,0 +1,11 @@
+flowchart TD
+ A[Admin confirms authorization] --> B{Deactivate or delete?}
+ B -- Deactivate --> C[Inactive and revoke, retain data]
+ B -- Delete --> D[Deleting and revoke]
+ D --> E[Remove private files]
+ E --> F{Cleanup success?}
+ F -- No --> E
+ F -- Yes --> G[Transaction purge children and account]
+ G --> H{Commit?}
+ H -- No --> G
+ H -- Yes --> I[Deleted, cannot restore]

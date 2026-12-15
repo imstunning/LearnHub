@@ -1,0 +1,14 @@
+flowchart TD
+ A[Admin draft CRUD] --> B[Validate fields and relations]
+ B --> C{Publish/archive/delete?}
+ C -- Publish --> D{Parent and content valid?}
+ D -- No --> X[Fix errors]
+ D -- Yes --> H[Commit]
+ C -- Archive --> E{Dependent lessons remain valid?}
+ E -- No --> F[Reject or confirm atomic archive]
+ F --> H
+ E -- Yes --> H
+ C -- Delete --> G{Unreferenced?}
+ G -- No --> X
+ G -- Yes --> H
+ H --> I[Catalog reflects active chain]

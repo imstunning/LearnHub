@@ -1,0 +1,56 @@
+[
+  {
+    "id": "START-C",
+    "world_id": "WORLD-CODING",
+    "lesson_id": "LES-C01",
+    "activity_id": "ACT-C01-FC",
+    "display_title": "Kenalan dengan robot",
+    "short_description": "Kalau robot ingin maju satu langkah, apa yang harus kita katakan?",
+    "estimated_duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "preview_interaction": "Tampilkan kartu world dan ilustrasi lesson; tombol Coba membuka lesson pertama dari tahap 1, dengan aktivitas yang sama pada tahap 4. Tidak ada attempt atau sinyal hanya karena preview.",
+    "reflection_prompt": "Bagaimana rasanya memberi instruksi yang jelas kepada robot?",
+    "recommendation_behavior": "Hanya feedback yang dipilih eksplisit menjadi sinyal; completion mengikuti BR-19; setelah skip atau completion pertama Starter tidak didorong lagi; rekomendasi normal tetap tersedia.",
+    "asset_id": "ASSET-C01",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "START-E",
+    "world_id": "WORLD-ENGLISH",
+    "lesson_id": "LES-E01",
+    "activity_id": "ACT-E01-FC",
+    "display_title": "Sapa teman baru",
+    "short_description": "Bagaimana menyapa teman di pagi hari dengan bahasa Inggris?",
+    "estimated_duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "preview_interaction": "Tampilkan kartu world dan ilustrasi lesson; tombol Coba membuka lesson pertama dari tahap 1, dengan aktivitas yang sama pada tahap 4. Tidak ada attempt atau sinyal hanya karena preview.",
+    "reflection_prompt": "Bagaimana rasanya mencoba sapaan bahasa Inggris?",
+    "recommendation_behavior": "Hanya feedback yang dipilih eksplisit menjadi sinyal; completion mengikuti BR-19; setelah skip atau completion pertama Starter tidak didorong lagi; rekomendasi normal tetap tersedia.",
+    "asset_id": "ASSET-E01",
+    "publication_status": "published",
+    "display_order": 2
+  },
+  {
+    "id": "START-S",
+    "world_id": "WORLD-SCIENCE",
+    "lesson_id": "LES-S01",
+    "activity_id": "CH-S01-01",
+    "display_title": "Kenali bagian tanaman",
+    "short_description": "Bagian mana dari tanaman yang mengambil air dari tanah?",
+    "estimated_duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "preview_interaction": "Tampilkan kartu world dan ilustrasi lesson; tombol Coba membuka lesson pertama dari tahap 1, dengan aktivitas yang sama pada tahap 4. Tidak ada attempt atau sinyal hanya karena preview.",
+    "reflection_prompt": "Apakah kamu menikmati mengamati bagian tumbuhan?",
+    "recommendation_behavior": "Hanya feedback yang dipilih eksplisit menjadi sinyal; completion mengikuti BR-19; setelah skip atau completion pertama Starter tidak didorong lagi; rekomendasi normal tetap tersedia.",
+    "asset_id": "ASSET-S01",
+    "publication_status": "published",
+    "display_order": 3
+  }
+]

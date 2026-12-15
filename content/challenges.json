@@ -1,0 +1,534 @@
+[
+  {
+    "id": "CH-C02-01",
+    "world_id": "WORLD-CODING",
+    "lesson_id": "LES-C02",
+    "name": "Temukan pasangan: Algoritma: urutan langkah",
+    "type": "matching",
+    "learning_objective": "Aku bisa mengenali urutan langkah untuk menyelesaikan tugas.",
+    "instructions": "Pilih satu kartu di kiri, lalu pilih pasangan yang cocok di kanan. Kalau belum cocok, coba pasangan lain. Cocokkan semua kartu jika kamu mau.",
+    "left_items": [
+      {
+        "id": "CH-C02-01-L01",
+        "text": "Langkah 1",
+        "asset_id": null
+      },
+      {
+        "id": "CH-C02-01-L02",
+        "text": "Langkah 2",
+        "asset_id": null
+      },
+      {
+        "id": "CH-C02-01-L03",
+        "text": "Langkah 3",
+        "asset_id": null
+      }
+    ],
+    "right_items": [
+      {
+        "id": "CH-C02-01-R01",
+        "text": "Buka tas",
+        "asset_id": null
+      },
+      {
+        "id": "CH-C02-01-R02",
+        "text": "Masukkan buku",
+        "asset_id": null
+      },
+      {
+        "id": "CH-C02-01-R03",
+        "text": "Tutup tas",
+        "asset_id": null
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "CH-C02-01-L01",
+        "right_id": "CH-C02-01-R01"
+      },
+      {
+        "left_id": "CH-C02-01-L02",
+        "right_id": "CH-C02-01-R02"
+      },
+      {
+        "left_id": "CH-C02-01-L03",
+        "right_id": "CH-C02-01-R03"
+      }
+    ],
+    "success_feedback": "Semua pasangan sudah cocok! Kamu boleh lanjut.",
+    "retry_feedback": "Belum cocok. Baca petunjuk pada kedua kartu, lalu coba lagi.",
+    "illustration_requirements": "Teks selalu tersedia. Contoh visual lesson ASSET-C02 menjadi petunjuk sebelum bermain; kartu teks dengan ikon dekoratif opsional.",
+    "completion_condition": "Seluruh pasangan unik benar, divalidasi server untuk status aktivitas. Tidak menjadi syarat skor atau kunci lesson.",
+    "interaction_behavior": "Acak urutan kanan; pilih/deselect kiri dan kanan; feedback cocok/tidak setelah validasi, pasangan benar ditandai teks dan ikon, bukan warna saja. Tombol Ulangi membuat percobaan baru. Versi challenge berubah: reload.",
+    "accessibility_alternative": "Klik/tap atau Tab dan Enter/Space; status pasangan diumumkan aria-live; tanpa drag; layout bertumpuk di mobile.",
+    "publication_status": "published",
+    "display_order": 1,
+    "illustration_asset_id": "ASSET-C02"
+  },
+  {
+    "id": "CH-C03-01",
+    "world_id": "WORLD-CODING",
+    "lesson_id": "LES-C03",
+    "name": "Temukan pasangan: Variabel: kotak informasi",
+    "type": "matching",
+    "learning_objective": "Aku bisa membaca nilai terbaru dari variabel bernama.",
+    "instructions": "Pilih satu kartu di kiri, lalu pilih pasangan yang cocok di kanan. Kalau belum cocok, coba pasangan lain. Cocokkan semua kartu jika kamu mau.",
+    "left_items": [
+      {
+        "id": "CH-C03-01-L01",
+        "text": "bintang",
+        "asset_id": null
+      },
+      {
+        "id": "CH-C03-01-L02",
+        "text": "energi",
+        "asset_id": null
+      },
+      {
+        "id": "CH-C03-01-L03",
+        "text": "nama_robot",
+        "asset_id": null
+      }
+    ],
+    "right_items": [
+      {
+        "id": "CH-C03-01-R01",
+        "text": "3",
+        "asset_id": null
+      },
+      {
+        "id": "CH-C03-01-R02",
+        "text": "5",
+        "asset_id": null
+      },
+      {
+        "id": "CH-C03-01-R03",
+        "text": "Riko",
+        "asset_id": null
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "CH-C03-01-L01",
+        "right_id": "CH-C03-01-R01"
+      },
+      {
+        "left_id": "CH-C03-01-L02",
+        "right_id": "CH-C03-01-R02"
+      },
+      {
+        "left_id": "CH-C03-01-L03",
+        "right_id": "CH-C03-01-R03"
+      }
+    ],
+    "success_feedback": "Semua pasangan sudah cocok! Kamu boleh lanjut.",
+    "retry_feedback": "Belum cocok. Baca petunjuk pada kedua kartu, lalu coba lagi.",
+    "illustration_requirements": "Teks selalu tersedia. Contoh visual lesson ASSET-C03 menjadi petunjuk sebelum bermain; kartu teks dengan ikon dekoratif opsional.",
+    "completion_condition": "Seluruh pasangan unik benar, divalidasi server untuk status aktivitas. Tidak menjadi syarat skor atau kunci lesson.",
+    "interaction_behavior": "Acak urutan kanan; pilih/deselect kiri dan kanan; feedback cocok/tidak setelah validasi, pasangan benar ditandai teks dan ikon, bukan warna saja. Tombol Ulangi membuat percobaan baru. Versi challenge berubah: reload.",
+    "accessibility_alternative": "Klik/tap atau Tab dan Enter/Space; status pasangan diumumkan aria-live; tanpa drag; layout bertumpuk di mobile.",
+    "publication_status": "published",
+    "display_order": 1,
+    "illustration_asset_id": "ASSET-C03"
+  },
+  {
+    "id": "CH-C04-01",
+    "world_id": "WORLD-CODING",
+    "lesson_id": "LES-C04",
+    "name": "Temukan pasangan: Percabangan jika–maka",
+    "type": "matching",
+    "learning_objective": "Aku bisa memilih aksi berdasarkan kondisi benar atau salah.",
+    "instructions": "Pilih satu kartu di kiri, lalu pilih pasangan yang cocok di kanan. Kalau belum cocok, coba pasangan lain. Cocokkan semua kartu jika kamu mau.",
+    "left_items": [
+      {
+        "id": "CH-C04-01-L01",
+        "text": "Pintu terbuka",
+        "asset_id": null
+      },
+      {
+        "id": "CH-C04-01-L02",
+        "text": "Pintu tertutup",
+        "asset_id": null
+      }
+    ],
+    "right_items": [
+      {
+        "id": "CH-C04-01-R01",
+        "text": "Maju",
+        "asset_id": null
+      },
+      {
+        "id": "CH-C04-01-R02",
+        "text": "Tunggu",
+        "asset_id": null
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "CH-C04-01-L01",
+        "right_id": "CH-C04-01-R01"
+      },
+      {
+        "left_id": "CH-C04-01-L02",
+        "right_id": "CH-C04-01-R02"
+      }
+    ],
+    "success_feedback": "Semua pasangan sudah cocok! Kamu boleh lanjut.",
+    "retry_feedback": "Belum cocok. Baca petunjuk pada kedua kartu, lalu coba lagi.",
+    "illustration_requirements": "Teks selalu tersedia. Contoh visual lesson ASSET-C04 menjadi petunjuk sebelum bermain; kartu teks dengan ikon dekoratif opsional.",
+    "completion_condition": "Seluruh pasangan unik benar, divalidasi server untuk status aktivitas. Tidak menjadi syarat skor atau kunci lesson.",
+    "interaction_behavior": "Acak urutan kanan; pilih/deselect kiri dan kanan; feedback cocok/tidak setelah validasi, pasangan benar ditandai teks dan ikon, bukan warna saja. Tombol Ulangi membuat percobaan baru. Versi challenge berubah: reload.",
+    "accessibility_alternative": "Klik/tap atau Tab dan Enter/Space; status pasangan diumumkan aria-live; tanpa drag; layout bertumpuk di mobile.",
+    "publication_status": "published",
+    "display_order": 1,
+    "illustration_asset_id": "ASSET-C04"
+  },
+  {
+    "id": "CH-E02-01",
+    "world_id": "WORLD-ENGLISH",
+    "lesson_id": "LES-E02",
+    "name": "Temukan pasangan: Colors: warna di sekitar kita",
+    "type": "matching",
+    "learning_objective": "Aku bisa mengenali lima kosakata warna bahasa Inggris.",
+    "instructions": "Pilih satu kartu di kiri, lalu pilih pasangan yang cocok di kanan. Kalau belum cocok, coba pasangan lain. Cocokkan semua kartu jika kamu mau.",
+    "left_items": [
+      {
+        "id": "CH-E02-01-L01",
+        "text": "Merah",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E02-01-L02",
+        "text": "Biru",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E02-01-L03",
+        "text": "Kuning",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E02-01-L04",
+        "text": "Hijau",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E02-01-L05",
+        "text": "Ungu",
+        "asset_id": null
+      }
+    ],
+    "right_items": [
+      {
+        "id": "CH-E02-01-R01",
+        "text": "red",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E02-01-R02",
+        "text": "blue",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E02-01-R03",
+        "text": "yellow",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E02-01-R04",
+        "text": "green",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E02-01-R05",
+        "text": "purple",
+        "asset_id": null
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "CH-E02-01-L01",
+        "right_id": "CH-E02-01-R01"
+      },
+      {
+        "left_id": "CH-E02-01-L02",
+        "right_id": "CH-E02-01-R02"
+      },
+      {
+        "left_id": "CH-E02-01-L03",
+        "right_id": "CH-E02-01-R03"
+      },
+      {
+        "left_id": "CH-E02-01-L04",
+        "right_id": "CH-E02-01-R04"
+      },
+      {
+        "left_id": "CH-E02-01-L05",
+        "right_id": "CH-E02-01-R05"
+      }
+    ],
+    "success_feedback": "Semua pasangan sudah cocok! Kamu boleh lanjut.",
+    "retry_feedback": "Belum cocok. Baca petunjuk pada kedua kartu, lalu coba lagi.",
+    "illustration_requirements": "Teks selalu tersedia. Contoh visual lesson ASSET-E02 menjadi petunjuk sebelum bermain; kartu teks dengan ikon dekoratif opsional.",
+    "completion_condition": "Seluruh pasangan unik benar, divalidasi server untuk status aktivitas. Tidak menjadi syarat skor atau kunci lesson.",
+    "interaction_behavior": "Acak urutan kanan; pilih/deselect kiri dan kanan; feedback cocok/tidak setelah validasi, pasangan benar ditandai teks dan ikon, bukan warna saja. Tombol Ulangi membuat percobaan baru. Versi challenge berubah: reload.",
+    "accessibility_alternative": "Klik/tap atau Tab dan Enter/Space; status pasangan diumumkan aria-live; tanpa drag; layout bertumpuk di mobile.",
+    "publication_status": "published",
+    "display_order": 1,
+    "illustration_asset_id": "ASSET-E02"
+  },
+  {
+    "id": "CH-E04-01",
+    "world_id": "WORLD-ENGLISH",
+    "lesson_id": "LES-E04",
+    "name": "Temukan pasangan: Daily Actions: kata kerja sehari-hari",
+    "type": "matching",
+    "learning_objective": "Aku bisa menghubungkan kata kerja Inggris dengan aktivitas sehari-hari.",
+    "instructions": "Pilih satu kartu di kiri, lalu pilih pasangan yang cocok di kanan. Kalau belum cocok, coba pasangan lain. Cocokkan semua kartu jika kamu mau.",
+    "left_items": [
+      {
+        "id": "CH-E04-01-L01",
+        "text": "Makan",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E04-01-L02",
+        "text": "Minum",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E04-01-L03",
+        "text": "Membaca",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E04-01-L04",
+        "text": "Menulis",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E04-01-L05",
+        "text": "Tidur",
+        "asset_id": null
+      }
+    ],
+    "right_items": [
+      {
+        "id": "CH-E04-01-R01",
+        "text": "eat",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E04-01-R02",
+        "text": "drink",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E04-01-R03",
+        "text": "read",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E04-01-R04",
+        "text": "write",
+        "asset_id": null
+      },
+      {
+        "id": "CH-E04-01-R05",
+        "text": "sleep",
+        "asset_id": null
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "CH-E04-01-L01",
+        "right_id": "CH-E04-01-R01"
+      },
+      {
+        "left_id": "CH-E04-01-L02",
+        "right_id": "CH-E04-01-R02"
+      },
+      {
+        "left_id": "CH-E04-01-L03",
+        "right_id": "CH-E04-01-R03"
+      },
+      {
+        "left_id": "CH-E04-01-L04",
+        "right_id": "CH-E04-01-R04"
+      },
+      {
+        "left_id": "CH-E04-01-L05",
+        "right_id": "CH-E04-01-R05"
+      }
+    ],
+    "success_feedback": "Semua pasangan sudah cocok! Kamu boleh lanjut.",
+    "retry_feedback": "Belum cocok. Baca petunjuk pada kedua kartu, lalu coba lagi.",
+    "illustration_requirements": "Teks selalu tersedia. Contoh visual lesson ASSET-E04 menjadi petunjuk sebelum bermain; kartu teks dengan ikon dekoratif opsional.",
+    "completion_condition": "Seluruh pasangan unik benar, divalidasi server untuk status aktivitas. Tidak menjadi syarat skor atau kunci lesson.",
+    "interaction_behavior": "Acak urutan kanan; pilih/deselect kiri dan kanan; feedback cocok/tidak setelah validasi, pasangan benar ditandai teks dan ikon, bukan warna saja. Tombol Ulangi membuat percobaan baru. Versi challenge berubah: reload.",
+    "accessibility_alternative": "Klik/tap atau Tab dan Enter/Space; status pasangan diumumkan aria-live; tanpa drag; layout bertumpuk di mobile.",
+    "publication_status": "published",
+    "display_order": 1,
+    "illustration_asset_id": "ASSET-E04"
+  },
+  {
+    "id": "CH-S01-01",
+    "world_id": "WORLD-SCIENCE",
+    "lesson_id": "LES-S01",
+    "name": "Temukan pasangan: Bagian tumbuhan",
+    "type": "matching",
+    "learning_objective": "Aku bisa mencocokkan empat bagian tumbuhan berbunga dengan fungsi utamanya.",
+    "instructions": "Pilih satu kartu di kiri, lalu pilih pasangan yang cocok di kanan. Kalau belum cocok, coba pasangan lain. Cocokkan semua kartu jika kamu mau.",
+    "left_items": [
+      {
+        "id": "CH-S01-01-L01",
+        "text": "Akar",
+        "asset_id": null
+      },
+      {
+        "id": "CH-S01-01-L02",
+        "text": "Batang",
+        "asset_id": null
+      },
+      {
+        "id": "CH-S01-01-L03",
+        "text": "Daun",
+        "asset_id": null
+      },
+      {
+        "id": "CH-S01-01-L04",
+        "text": "Bunga",
+        "asset_id": null
+      }
+    ],
+    "right_items": [
+      {
+        "id": "CH-S01-01-R01",
+        "text": "Menyerap air dan mineral dari tanah",
+        "asset_id": null
+      },
+      {
+        "id": "CH-S01-01-R02",
+        "text": "Menopang dan menyalurkan air",
+        "asset_id": null
+      },
+      {
+        "id": "CH-S01-01-R03",
+        "text": "Memanfaatkan cahaya untuk membuat makanan",
+        "asset_id": null
+      },
+      {
+        "id": "CH-S01-01-R04",
+        "text": "Membantu proses pembentukan biji",
+        "asset_id": null
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "CH-S01-01-L01",
+        "right_id": "CH-S01-01-R01"
+      },
+      {
+        "left_id": "CH-S01-01-L02",
+        "right_id": "CH-S01-01-R02"
+      },
+      {
+        "left_id": "CH-S01-01-L03",
+        "right_id": "CH-S01-01-R03"
+      },
+      {
+        "left_id": "CH-S01-01-L04",
+        "right_id": "CH-S01-01-R04"
+      }
+    ],
+    "success_feedback": "Semua pasangan sudah cocok! Kamu boleh lanjut.",
+    "retry_feedback": "Belum cocok. Baca petunjuk pada kedua kartu, lalu coba lagi.",
+    "illustration_requirements": "Teks selalu tersedia. Contoh visual lesson ASSET-S01 menjadi petunjuk sebelum bermain; kartu teks dengan ikon dekoratif opsional.",
+    "completion_condition": "Seluruh pasangan unik benar, divalidasi server untuk status aktivitas. Tidak menjadi syarat skor atau kunci lesson.",
+    "interaction_behavior": "Acak urutan kanan; pilih/deselect kiri dan kanan; feedback cocok/tidak setelah validasi, pasangan benar ditandai teks dan ikon, bukan warna saja. Tombol Ulangi membuat percobaan baru. Versi challenge berubah: reload.",
+    "accessibility_alternative": "Klik/tap atau Tab dan Enter/Space; status pasangan diumumkan aria-live; tanpa drag; layout bertumpuk di mobile.",
+    "publication_status": "published",
+    "display_order": 1,
+    "illustration_asset_id": "ASSET-S01"
+  },
+  {
+    "id": "CH-S04-01",
+    "world_id": "WORLD-SCIENCE",
+    "lesson_id": "LES-S04",
+    "name": "Temukan pasangan: Perubahan wujud air",
+    "type": "matching",
+    "learning_objective": "Aku bisa mengenali mencair, membeku, menguap, dan mengembun.",
+    "instructions": "Pilih satu kartu di kiri, lalu pilih pasangan yang cocok di kanan. Kalau belum cocok, coba pasangan lain. Cocokkan semua kartu jika kamu mau.",
+    "left_items": [
+      {
+        "id": "CH-S04-01-L01",
+        "text": "Padat → cair",
+        "asset_id": null
+      },
+      {
+        "id": "CH-S04-01-L02",
+        "text": "Cair → padat",
+        "asset_id": null
+      },
+      {
+        "id": "CH-S04-01-L03",
+        "text": "Cair → gas",
+        "asset_id": null
+      },
+      {
+        "id": "CH-S04-01-L04",
+        "text": "Gas → cair",
+        "asset_id": null
+      }
+    ],
+    "right_items": [
+      {
+        "id": "CH-S04-01-R01",
+        "text": "Mencair",
+        "asset_id": null
+      },
+      {
+        "id": "CH-S04-01-R02",
+        "text": "Membeku",
+        "asset_id": null
+      },
+      {
+        "id": "CH-S04-01-R03",
+        "text": "Menguap",
+        "asset_id": null
+      },
+      {
+        "id": "CH-S04-01-R04",
+        "text": "Mengembun",
+        "asset_id": null
+      }
+    ],
+    "correct_pairs": [
+      {
+        "left_id": "CH-S04-01-L01",
+        "right_id": "CH-S04-01-R01"
+      },
+      {
+        "left_id": "CH-S04-01-L02",
+        "right_id": "CH-S04-01-R02"
+      },
+      {
+        "left_id": "CH-S04-01-L03",
+        "right_id": "CH-S04-01-R03"
+      },
+      {
+        "left_id": "CH-S04-01-L04",
+        "right_id": "CH-S04-01-R04"
+      }
+    ],
+    "success_feedback": "Semua pasangan sudah cocok! Kamu boleh lanjut.",
+    "retry_feedback": "Belum cocok. Baca petunjuk pada kedua kartu, lalu coba lagi.",
+    "illustration_requirements": "Teks selalu tersedia. Contoh visual lesson ASSET-S04 menjadi petunjuk sebelum bermain; kartu teks dengan ikon dekoratif opsional.",
+    "completion_condition": "Seluruh pasangan unik benar, divalidasi server untuk status aktivitas. Tidak menjadi syarat skor atau kunci lesson.",
+    "interaction_behavior": "Acak urutan kanan; pilih/deselect kiri dan kanan; feedback cocok/tidak setelah validasi, pasangan benar ditandai teks dan ikon, bukan warna saja. Tombol Ulangi membuat percobaan baru. Versi challenge berubah: reload.",
+    "accessibility_alternative": "Klik/tap atau Tab dan Enter/Space; status pasangan diumumkan aria-live; tanpa drag; layout bertumpuk di mobile.",
+    "publication_status": "published",
+    "display_order": 1,
+    "illustration_asset_id": "ASSET-S04"
+  }
+]

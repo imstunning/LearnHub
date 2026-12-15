@@ -1,0 +1,12 @@
+flowchart TD
+ A[Text or one file] --> B{Owner and valid format/state?}
+ B -- No --> X[Field error or denied]
+ B -- Yes --> C[Append answer and commit]
+ C --> D[Admin grade with rubric]
+ D --> E{Valid and current version?}
+ E -- No --> D
+ E -- Yes --> F[Append active grade]
+ F --> G{Reopen with reason?}
+ G -- Yes --> H[Append reopen clear active grade]
+ H --> A
+ G -- No --> I[History retained]

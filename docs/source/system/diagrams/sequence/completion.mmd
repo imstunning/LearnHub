@@ -1,0 +1,19 @@
+sequenceDiagram
+ participant B as Browser
+ participant F as Routes and Filters
+ participant C as Controller
+ participant S as Domain Service
+ participant M as Model
+ participant D as MySQL
+ B->>F: POST completion and version
+ F->>C: Auth role CSRF
+ C->>S: Validate active enrollment and explicit action
+ S->>M: Lock user, insert unique progress
+ M->>D: Transaction insert / update starter flag
+ D->>M: Commit or duplicate existing
+ M->>S: Completion record
+ S->>M: Count active progress
+ M->>D: SELECT counts
+ D->>M: Counts
+ S->>C: Authoritative progress
+ C->>B: 200 complete or safe error

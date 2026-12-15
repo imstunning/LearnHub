@@ -1,0 +1,336 @@
+erDiagram
+    ROLES {
+        BIGINT_UNSIGNED id PK
+        VARCHAR code UK
+        VARCHAR label
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    CATEGORIES {
+        BIGINT_UNSIGNED id PK
+        VARCHAR name UK
+        VARCHAR slug UK
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    ASSETS {
+        BIGINT_UNSIGNED id PK
+        VARCHAR content_id UK
+        VARCHAR name
+        VARCHAR filename
+        VARCHAR alt_text
+        VARCHAR related_ref
+        JSON brief_json
+        VARCHAR storage_key UK
+        VARCHAR mime_type
+        INT_UNSIGNED byte_size
+        ENUM readiness
+        ENUM publication_status
+        SMALLINT_UNSIGNED display_order
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    LEARNING_WORLDS {
+        BIGINT_UNSIGNED id PK
+        VARCHAR content_id UK
+        BIGINT_UNSIGNED category_id FK
+        VARCHAR name
+        VARCHAR display_title
+        VARCHAR tagline
+        VARCHAR short_description
+        TEXT full_description
+        CHAR accent_color
+        BIGINT_UNSIGNED asset_id FK
+        JSON metadata_json
+        JSON starter_json
+        ENUM publication_status
+        SMALLINT_UNSIGNED display_order
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    MODULES {
+        BIGINT_UNSIGNED id PK
+        VARCHAR content_id UK
+        BIGINT_UNSIGNED world_id FK
+        VARCHAR title
+        TEXT description
+        BIGINT_UNSIGNED asset_id FK
+        ENUM publication_status
+        SMALLINT_UNSIGNED display_order
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    MATERIALS {
+        BIGINT_UNSIGNED id PK
+        VARCHAR content_id UK
+        BIGINT_UNSIGNED module_id FK
+        VARCHAR title
+        TEXT objective
+        TEXT core_concept
+        TINYINT_UNSIGNED duration_min
+        TINYINT_UNSIGNED duration_max
+        BIGINT_UNSIGNED asset_id FK
+        JSON stages_json
+        JSON metadata_json
+        VARCHAR attachment_key UK
+        VARCHAR attachment_mime
+        INT_UNSIGNED attachment_size
+        VARCHAR attachment_label
+        INT_UNSIGNED version
+        ENUM publication_status
+        SMALLINT_UNSIGNED display_order
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    USERS {
+        BIGINT_UNSIGNED id PK
+        BIGINT_UNSIGNED role_id FK
+        VARCHAR username UK
+        VARCHAR nickname
+        VARCHAR password_hash
+        ENUM status
+        BOOLEAN must_change_password
+        INT_UNSIGNED session_version
+        DATETIME onboarded_at
+        DATETIME starter_dismissed_at
+        BIGINT_UNSIGNED last_material_id FK
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    ENROLLMENTS {
+        BIGINT_UNSIGNED id PK
+        BIGINT_UNSIGNED user_id FK
+        BIGINT_UNSIGNED world_id FK
+        BIGINT_UNSIGNED last_material_id FK
+        DATETIME last_opened_at
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    QUESTIONS {
+        BIGINT_UNSIGNED id PK
+        VARCHAR content_id UK
+        BIGINT_UNSIGNED material_id FK
+        BIGINT_UNSIGNED world_id FK
+        ENUM usage
+        TEXT text
+        TEXT explanation
+        VARCHAR difficulty
+        TEXT learning_objective
+        INT_UNSIGNED version
+        ENUM publication_status
+        SMALLINT_UNSIGNED display_order
+        DATETIME created_at
+        DATETIME updated_at
+        ENUM visual_mode
+        BIGINT_UNSIGNED prompt_asset_id FK
+        VARCHAR prompt_alt_text
+    }
+    QUESTION_OPTIONS {
+        BIGINT_UNSIGNED id PK
+        VARCHAR content_id UK
+        BIGINT_UNSIGNED question_id FK
+        TEXT text
+        BOOLEAN is_correct
+        TEXT incorrect_feedback
+        TINYINT_UNSIGNED display_order
+        DATETIME created_at
+        DATETIME updated_at
+        BIGINT_UNSIGNED asset_id FK
+        VARCHAR asset_alt_text
+    }
+    QUIZZES {
+        BIGINT_UNSIGNED id PK
+        VARCHAR content_id UK
+        BIGINT_UNSIGNED world_id FK
+        VARCHAR title
+        TEXT description
+        TEXT instructions
+        JSON metadata_json
+        INT_UNSIGNED version
+        ENUM publication_status
+        SMALLINT_UNSIGNED display_order
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    QUIZ_QUESTIONS {
+        BIGINT_UNSIGNED id PK
+        BIGINT_UNSIGNED quiz_id FK
+        BIGINT_UNSIGNED question_id FK
+        SMALLINT_UNSIGNED position
+        DECIMAL weight
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    QUIZ_ATTEMPTS {
+        BIGINT_UNSIGNED id PK
+        BIGINT_UNSIGNED user_id FK
+        BIGINT_UNSIGNED quiz_id FK
+        ENUM status
+        TINYINT_UNSIGNED active_guard
+        JSON snapshot_json
+        DATETIME started_at
+        DATETIME submitted_at
+        DECIMAL score
+        INT_UNSIGNED version
+        CHAR start_key
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    QUIZ_ANSWERS {
+        BIGINT_UNSIGNED id PK
+        BIGINT_UNSIGNED attempt_id FK
+        VARCHAR snapshot_question_id
+        VARCHAR selected_option_id
+        BOOLEAN is_correct
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    ASSIGNMENTS {
+        BIGINT_UNSIGNED id PK
+        VARCHAR content_id UK
+        BIGINT_UNSIGNED world_id FK
+        VARCHAR title
+        TEXT description
+        JSON content_json
+        INT_UNSIGNED version
+        ENUM publication_status
+        SMALLINT_UNSIGNED display_order
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    SUBMISSIONS {
+        BIGINT_UNSIGNED id PK
+        BIGINT_UNSIGNED user_id FK
+        BIGINT_UNSIGNED assignment_id FK
+        ENUM status
+        BIGINT_UNSIGNED active_revision_id FK
+        BIGINT_UNSIGNED active_grade_id FK
+        INT_UNSIGNED version
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    SUBMISSION_REVISIONS {
+        BIGINT_UNSIGNED id PK
+        BIGINT_UNSIGNED submission_id FK
+        INT_UNSIGNED sequence_no
+        ENUM kind
+        BIGINT_UNSIGNED actor_id FK
+        BIGINT_UNSIGNED answer_revision_id FK
+        TEXT answer_text
+        VARCHAR file_key UK
+        VARCHAR file_mime
+        INT_UNSIGNED file_size
+        VARCHAR file_label
+        JSON assignment_snapshot
+        DECIMAL score
+        JSON rubric_scores
+        TEXT feedback
+        VARCHAR reason
+        CHAR request_key
+        DATETIME created_at
+    }
+    LEARNING_PROGRESS {
+        BIGINT_UNSIGNED id PK
+        BIGINT_UNSIGNED user_id FK
+        BIGINT_UNSIGNED material_id FK
+        DATETIME completed_at
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    INTEREST_EVENTS {
+        BIGINT_UNSIGNED id PK
+        BIGINT_UNSIGNED user_id FK
+        BIGINT_UNSIGNED world_id FK
+        BIGINT_UNSIGNED material_id FK
+        ENUM kind
+        BIGINT_UNSIGNED target_guard
+        ENUM value
+        DATETIME signal_at
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    FLASHCARDS {
+        BIGINT_UNSIGNED id PK
+        VARCHAR content_id UK
+        BIGINT_UNSIGNED material_id FK
+        TEXT front
+        TEXT back
+        BIGINT_UNSIGNED asset_id FK
+        TEXT illustration_description
+        TEXT learning_objective
+        ENUM publication_status
+        SMALLINT_UNSIGNED display_order
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    CHALLENGES {
+        BIGINT_UNSIGNED id PK
+        VARCHAR content_id UK
+        BIGINT_UNSIGNED material_id FK
+        VARCHAR name
+        ENUM type
+        TEXT learning_objective
+        TEXT instructions
+        JSON payload_json
+        BIGINT_UNSIGNED asset_id FK
+        INT_UNSIGNED version
+        ENUM publication_status
+        SMALLINT_UNSIGNED display_order
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    CHALLENGE_ATTEMPTS {
+        BIGINT_UNSIGNED id PK
+        BIGINT_UNSIGNED user_id FK
+        BIGINT_UNSIGNED challenge_id FK
+        INT_UNSIGNED challenge_version
+        JSON snapshot_json
+        JSON matched_json
+        ENUM status
+        CHAR start_key
+        INT_UNSIGNED version
+        DATETIME completed_at
+        DATETIME created_at
+        DATETIME updated_at
+    }
+    CATEGORIES ||--o{ LEARNING_WORLDS : "category_id"
+    ASSETS |o--o{ LEARNING_WORLDS : "asset_id"
+    LEARNING_WORLDS ||--o{ MODULES : "world_id"
+    ASSETS |o--o{ MODULES : "asset_id"
+    MODULES ||--o{ MATERIALS : "module_id"
+    ASSETS |o--o{ MATERIALS : "asset_id"
+    ROLES ||--o{ USERS : "role_id"
+    MATERIALS |o--o{ USERS : "last_material_id"
+    USERS ||--o{ ENROLLMENTS : "user_id"
+    LEARNING_WORLDS ||--o{ ENROLLMENTS : "world_id"
+    MATERIALS |o--o{ ENROLLMENTS : "last_material_id"
+    MATERIALS |o--o{ QUESTIONS : "material_id"
+    LEARNING_WORLDS ||--o{ QUESTIONS : "world_id"
+    ASSETS |o--o{ QUESTIONS : "prompt_asset_id"
+    QUESTIONS ||--o{ QUESTION_OPTIONS : "question_id"
+    ASSETS |o--o{ QUESTION_OPTIONS : "asset_id"
+    LEARNING_WORLDS ||--o{ QUIZZES : "world_id"
+    QUIZZES ||--o{ QUIZ_QUESTIONS : "quiz_id"
+    QUESTIONS ||--o{ QUIZ_QUESTIONS : "question_id"
+    USERS ||--o{ QUIZ_ATTEMPTS : "user_id"
+    QUIZZES ||--o{ QUIZ_ATTEMPTS : "quiz_id"
+    QUIZ_ATTEMPTS ||--o{ QUIZ_ANSWERS : "attempt_id"
+    LEARNING_WORLDS ||--o{ ASSIGNMENTS : "world_id"
+    USERS ||--o{ SUBMISSIONS : "user_id"
+    ASSIGNMENTS ||--o{ SUBMISSIONS : "assignment_id"
+    SUBMISSION_REVISIONS |o--o{ SUBMISSIONS : "active_revision_id"
+    SUBMISSION_REVISIONS |o--o{ SUBMISSIONS : "active_grade_id"
+    SUBMISSIONS ||--o{ SUBMISSION_REVISIONS : "submission_id"
+    USERS |o--o{ SUBMISSION_REVISIONS : "actor_id"
+    SUBMISSION_REVISIONS |o--o{ SUBMISSION_REVISIONS : "answer_revision_id"
+    USERS ||--o{ LEARNING_PROGRESS : "user_id"
+    MATERIALS ||--o{ LEARNING_PROGRESS : "material_id"
+    USERS ||--o{ INTEREST_EVENTS : "user_id"
+    LEARNING_WORLDS ||--o{ INTEREST_EVENTS : "world_id"
+    MATERIALS |o--o{ INTEREST_EVENTS : "material_id"
+    MATERIALS ||--o{ FLASHCARDS : "material_id"
+    ASSETS |o--o{ FLASHCARDS : "asset_id"
+    MATERIALS ||--o{ CHALLENGES : "material_id"
+    ASSETS |o--o{ CHALLENGES : "asset_id"
+    USERS ||--o{ CHALLENGE_ATTEMPTS : "user_id"
+    CHALLENGES ||--o{ CHALLENGE_ATTEMPTS : "challenge_id"

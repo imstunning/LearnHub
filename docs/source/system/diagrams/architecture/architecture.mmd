@@ -1,0 +1,14 @@
+flowchart LR
+ B[Browser HTML Bootstrap JS] --> R[CI4 Explicit Routes]
+ R --> F[Filters CSRF Session Role Ownership]
+ F --> C[Controllers]
+ C --> V[Escaped Views / Safe JSON DTO]
+ V --> B
+ C --> S[Domain Services]
+ S --> X[Validation and Policies]
+ S --> M[Models / Query Builder]
+ M --> D[(MySQL InnoDB)]
+ S --> P[(Private file storage)]
+ S --> L[Sanitized server logs]
+ Seed[Offline migration and seed plan] --> D
+ Test[Isolated test environment] --> TD[(Test database)]

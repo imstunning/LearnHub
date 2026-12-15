@@ -1,0 +1,1991 @@
+[
+  {
+    "id": "Q-C01-01",
+    "lesson_id": "LES-C01",
+    "world_id": "WORLD-CODING",
+    "usage": "practice",
+    "text": "Perintah mana yang paling jelas untuk maju satu kotak?",
+    "options": [
+      {
+        "id": "Q-C01-01-A",
+        "text": "Pergi ke sana",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C01-01-B",
+        "text": "Maju 1 langkah",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C01-01-C",
+        "text": "Lakukan sesuatu",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C01-01-D",
+        "text": "Jalan sesukamu",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-C01-01-B",
+    "explanation": "Maju 1 langkah menyebut tindakan dan jumlah langkah.",
+    "incorrect_feedback": {
+      "Q-C01-01-A": "Belum tepat. Maju 1 langkah menyebut tindakan dan jumlah langkah. Coba lagi jika mau.",
+      "Q-C01-01-C": "Belum tepat. Maju 1 langkah menyebut tindakan dan jumlah langkah. Coba lagi jika mau.",
+      "Q-C01-01-D": "Belum tepat. Maju 1 langkah menyebut tindakan dan jumlah langkah. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa memilih instruksi yang jelas untuk robot.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-C01-02",
+    "lesson_id": "LES-C01",
+    "world_id": "WORLD-CODING",
+    "usage": "practice",
+    "text": "Apa yang terjadi ketika robot menerima Belok kanan?",
+    "options": [
+      {
+        "id": "Q-C01-02-A",
+        "text": "Pindah dua kotak",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C01-02-B",
+        "text": "Berhenti selamanya",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C01-02-C",
+        "text": "Mengubah arah hadap ke kanan",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C01-02-D",
+        "text": "Menghadap kiri",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-C01-02-C",
+    "explanation": "Belok hanya mengubah arah hadap, bukan lokasi.",
+    "incorrect_feedback": {
+      "Q-C01-02-A": "Belum tepat. Belok hanya mengubah arah hadap, bukan lokasi. Coba lagi jika mau.",
+      "Q-C01-02-B": "Belum tepat. Belok hanya mengubah arah hadap, bukan lokasi. Coba lagi jika mau.",
+      "Q-C01-02-D": "Belum tepat. Belok hanya mengubah arah hadap, bukan lokasi. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa memilih instruksi yang jelas untuk robot.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-C01-01",
+    "lesson_id": "LES-C01",
+    "world_id": "WORLD-CODING",
+    "usage": "quiz",
+    "text": "Robot menghadap atas dan menerima Maju 1 langkah. Di mana robot berada?",
+    "options": [
+      {
+        "id": "QF-C01-01-A",
+        "text": "Satu kotak di atas posisi awal",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C01-01-B",
+        "text": "Satu kotak di bawah",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C01-01-C",
+        "text": "Di kotak sama menghadap kanan",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C01-01-D",
+        "text": "Dua kotak di atas",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "QF-C01-01-A",
+    "explanation": "Maju mengikuti arah hadap sebanyak satu kotak.",
+    "incorrect_feedback": {
+      "QF-C01-01-B": "Belum tepat. Maju mengikuti arah hadap sebanyak satu kotak.",
+      "QF-C01-01-C": "Belum tepat. Maju mengikuti arah hadap sebanyak satu kotak.",
+      "QF-C01-01-D": "Belum tepat. Maju mengikuti arah hadap sebanyak satu kotak."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa memilih instruksi yang jelas untuk robot.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-C01-02",
+    "lesson_id": "LES-C01",
+    "world_id": "WORLD-CODING",
+    "usage": "quiz",
+    "text": "Robot harus tetap di tempat tetapi menghadap ke kiri dari arah awal. Pilih perintah.",
+    "options": [
+      {
+        "id": "QF-C01-02-A",
+        "text": "Maju 1 langkah",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C01-02-B",
+        "text": "Berhenti",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C01-02-C",
+        "text": "Belok kanan",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C01-02-D",
+        "text": "Belok kiri",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "QF-C01-02-D",
+    "explanation": "Belok kiri mengubah arah hadap tanpa pindah kotak.",
+    "incorrect_feedback": {
+      "QF-C01-02-A": "Belum tepat. Belok kiri mengubah arah hadap tanpa pindah kotak.",
+      "QF-C01-02-B": "Belum tepat. Belok kiri mengubah arah hadap tanpa pindah kotak.",
+      "QF-C01-02-C": "Belum tepat. Belok kiri mengubah arah hadap tanpa pindah kotak."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa memilih instruksi yang jelas untuk robot.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-C02-01",
+    "lesson_id": "LES-C02",
+    "world_id": "WORLD-CODING",
+    "usage": "practice",
+    "text": "Apa arti algoritma dalam pelajaran ini?",
+    "options": [
+      {
+        "id": "Q-C02-01-A",
+        "text": "Warna komputer",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C02-01-B",
+        "text": "Nama robot",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C02-01-C",
+        "text": "Serangkaian langkah untuk menyelesaikan tugas",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C02-01-D",
+        "text": "Satu gambar tanpa petunjuk",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-C02-01-C",
+    "explanation": "Algoritma memuat langkah jelas untuk mencapai tujuan.",
+    "incorrect_feedback": {
+      "Q-C02-01-A": "Belum tepat. Algoritma memuat langkah jelas untuk mencapai tujuan. Coba lagi jika mau.",
+      "Q-C02-01-B": "Belum tepat. Algoritma memuat langkah jelas untuk mencapai tujuan. Coba lagi jika mau.",
+      "Q-C02-01-D": "Belum tepat. Algoritma memuat langkah jelas untuk mencapai tujuan. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali urutan langkah untuk menyelesaikan tugas.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-C02-02",
+    "lesson_id": "LES-C02",
+    "world_id": "WORLD-CODING",
+    "usage": "practice",
+    "text": "Tas masih tertutup. Apa yang dilakukan sebelum memasukkan buku?",
+    "options": [
+      {
+        "id": "Q-C02-02-A",
+        "text": "Buka tas",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C02-02-B",
+        "text": "Tutup tas",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C02-02-C",
+        "text": "Simpan tas di lemari",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C02-02-D",
+        "text": "Hitung warna buku",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-C02-02-A",
+    "explanation": "Tas perlu dibuka dahulu agar buku dapat dimasukkan.",
+    "incorrect_feedback": {
+      "Q-C02-02-B": "Belum tepat. Tas perlu dibuka dahulu agar buku dapat dimasukkan. Coba lagi jika mau.",
+      "Q-C02-02-C": "Belum tepat. Tas perlu dibuka dahulu agar buku dapat dimasukkan. Coba lagi jika mau.",
+      "Q-C02-02-D": "Belum tepat. Tas perlu dibuka dahulu agar buku dapat dimasukkan. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali urutan langkah untuk menyelesaikan tugas.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-C02-01",
+    "lesson_id": "LES-C02",
+    "world_id": "WORLD-CODING",
+    "usage": "quiz",
+    "text": "Tas tertutup dan buku di meja. Urutan mana yang mencapai tujuan buku di tas tertutup?",
+    "options": [
+      {
+        "id": "QF-C02-01-A",
+        "text": "Masukkan buku, tutup, buka",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C02-01-B",
+        "text": "Tutup, masukkan, buka",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C02-01-C",
+        "text": "Buka, tutup, masukkan",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C02-01-D",
+        "text": "Buka, masukkan, tutup",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "QF-C02-01-D",
+    "explanation": "Urutan ini membuat tas terbuka saat buku dimasukkan lalu menutupnya.",
+    "incorrect_feedback": {
+      "QF-C02-01-A": "Belum tepat. Urutan ini membuat tas terbuka saat buku dimasukkan lalu menutupnya.",
+      "QF-C02-01-B": "Belum tepat. Urutan ini membuat tas terbuka saat buku dimasukkan lalu menutupnya.",
+      "QF-C02-01-C": "Belum tepat. Urutan ini membuat tas terbuka saat buku dimasukkan lalu menutupnya."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali urutan langkah untuk menyelesaikan tugas.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-C03-01",
+    "lesson_id": "LES-C03",
+    "world_id": "WORLD-CODING",
+    "usage": "practice",
+    "text": "Pada contoh bintang = 3, apa nama variabelnya?",
+    "options": [
+      {
+        "id": "Q-C03-01-A",
+        "text": "3",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C03-01-B",
+        "text": "Riko",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C03-01-C",
+        "text": "bintang",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C03-01-D",
+        "text": "energi",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-C03-01-C",
+    "explanation": "Nama variabel adalah bintang; 3 adalah nilai.",
+    "incorrect_feedback": {
+      "Q-C03-01-A": "Belum tepat. Nama variabel adalah bintang; 3 adalah nilai. Coba lagi jika mau.",
+      "Q-C03-01-B": "Belum tepat. Nama variabel adalah bintang; 3 adalah nilai. Coba lagi jika mau.",
+      "Q-C03-01-D": "Belum tepat. Nama variabel adalah bintang; 3 adalah nilai. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa membaca nilai terbaru dari variabel bernama.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-C03-02",
+    "lesson_id": "LES-C03",
+    "world_id": "WORLD-CODING",
+    "usage": "practice",
+    "text": "Nilai bintang mula-mula 2, kemudian diganti 4. Apa nilai terbaru?",
+    "options": [
+      {
+        "id": "Q-C03-02-A",
+        "text": "2",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C03-02-B",
+        "text": "4",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C03-02-C",
+        "text": "6",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C03-02-D",
+        "text": "bintang",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-C03-02-B",
+    "explanation": "Nilai lama diganti dengan 4, bukan dijumlahkan.",
+    "incorrect_feedback": {
+      "Q-C03-02-A": "Belum tepat. Nilai lama diganti dengan 4, bukan dijumlahkan. Coba lagi jika mau.",
+      "Q-C03-02-C": "Belum tepat. Nilai lama diganti dengan 4, bukan dijumlahkan. Coba lagi jika mau.",
+      "Q-C03-02-D": "Belum tepat. Nilai lama diganti dengan 4, bukan dijumlahkan. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa membaca nilai terbaru dari variabel bernama.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-C03-01",
+    "lesson_id": "LES-C03",
+    "world_id": "WORLD-CODING",
+    "usage": "quiz",
+    "text": "Energi berisi 5. Program menggantinya menjadi 1. Apa yang dibaca sekarang?",
+    "options": [
+      {
+        "id": "QF-C03-01-A",
+        "text": "5",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C03-01-B",
+        "text": "6",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C03-01-C",
+        "text": "energi",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C03-01-D",
+        "text": "1",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "QF-C03-01-D",
+    "explanation": "Variabel menyimpan nilai terbaru, yaitu 1.",
+    "incorrect_feedback": {
+      "QF-C03-01-A": "Belum tepat. Variabel menyimpan nilai terbaru, yaitu 1.",
+      "QF-C03-01-B": "Belum tepat. Variabel menyimpan nilai terbaru, yaitu 1.",
+      "QF-C03-01-C": "Belum tepat. Variabel menyimpan nilai terbaru, yaitu 1."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa membaca nilai terbaru dari variabel bernama.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-C04-01",
+    "lesson_id": "LES-C04",
+    "world_id": "WORLD-CODING",
+    "usage": "practice",
+    "text": "Kondisi \"pintu terbuka\" salah. Menurut aturan, robot harus apa?",
+    "options": [
+      {
+        "id": "Q-C04-01-A",
+        "text": "Maju",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C04-01-B",
+        "text": "Belok kiri",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C04-01-C",
+        "text": "Tunggu",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C04-01-D",
+        "text": "Mengganti warna",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-C04-01-C",
+    "explanation": "Jika pintu tidak terbuka, aturan memilih tunggu.",
+    "incorrect_feedback": {
+      "Q-C04-01-A": "Belum tepat. Jika pintu tidak terbuka, aturan memilih tunggu. Coba lagi jika mau.",
+      "Q-C04-01-B": "Belum tepat. Jika pintu tidak terbuka, aturan memilih tunggu. Coba lagi jika mau.",
+      "Q-C04-01-D": "Belum tepat. Jika pintu tidak terbuka, aturan memilih tunggu. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa memilih aksi berdasarkan kondisi benar atau salah.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-C04-02",
+    "lesson_id": "LES-C04",
+    "world_id": "WORLD-CODING",
+    "usage": "practice",
+    "text": "Dalam \"jika pintu terbuka, maka maju\", mana kondisinya?",
+    "options": [
+      {
+        "id": "Q-C04-02-A",
+        "text": "Maju",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C04-02-B",
+        "text": "Pintu terbuka",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C04-02-C",
+        "text": "Robot",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-C04-02-D",
+        "text": "Kotak",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-C04-02-B",
+    "explanation": "Pintu terbuka adalah keadaan yang diperiksa.",
+    "incorrect_feedback": {
+      "Q-C04-02-A": "Belum tepat. Pintu terbuka adalah keadaan yang diperiksa. Coba lagi jika mau.",
+      "Q-C04-02-C": "Belum tepat. Pintu terbuka adalah keadaan yang diperiksa. Coba lagi jika mau.",
+      "Q-C04-02-D": "Belum tepat. Pintu terbuka adalah keadaan yang diperiksa. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa memilih aksi berdasarkan kondisi benar atau salah.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-C04-01",
+    "lesson_id": "LES-C04",
+    "world_id": "WORLD-CODING",
+    "usage": "quiz",
+    "text": "Aturan lampu virtual: jika hijau, jalan; jika tidak, berhenti. Lampu merah. Aksinya?",
+    "options": [
+      {
+        "id": "QF-C04-01-A",
+        "text": "Jalan",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C04-01-B",
+        "text": "Ganti lampu",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C04-01-C",
+        "text": "Belok",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-C04-01-D",
+        "text": "Berhenti",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "QF-C04-01-D",
+    "explanation": "Lampu merah bukan hijau, sehingga cabang jika tidak adalah berhenti.",
+    "incorrect_feedback": {
+      "QF-C04-01-A": "Belum tepat. Lampu merah bukan hijau, sehingga cabang jika tidak adalah berhenti.",
+      "QF-C04-01-B": "Belum tepat. Lampu merah bukan hijau, sehingga cabang jika tidak adalah berhenti.",
+      "QF-C04-01-C": "Belum tepat. Lampu merah bukan hijau, sehingga cabang jika tidak adalah berhenti."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa memilih aksi berdasarkan kondisi benar atau salah.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-E01-01",
+    "lesson_id": "LES-E01",
+    "world_id": "WORLD-ENGLISH",
+    "usage": "practice",
+    "text": "Kamu bertemu teman pada pagi hari. Sapaan khusus yang cocok?",
+    "options": [
+      {
+        "id": "Q-E01-01-A",
+        "text": "Goodbye",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E01-01-B",
+        "text": "Good morning",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E01-01-C",
+        "text": "Good night",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E01-01-D",
+        "text": "Good evening",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-E01-01-B",
+    "explanation": "Good morning digunakan untuk menyapa pada pagi hari.",
+    "incorrect_feedback": {
+      "Q-E01-01-A": "Belum tepat. Good morning digunakan untuk menyapa pada pagi hari. Coba lagi jika mau.",
+      "Q-E01-01-C": "Belum tepat. Good morning digunakan untuk menyapa pada pagi hari. Coba lagi jika mau.",
+      "Q-E01-01-D": "Belum tepat. Good morning digunakan untuk menyapa pada pagi hari. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa memilih sapaan bahasa Inggris sesuai situasi.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-E01-02",
+    "lesson_id": "LES-E01",
+    "world_id": "WORLD-ENGLISH",
+    "usage": "practice",
+    "text": "Apa ungkapan untuk berpisah setelah belajar?",
+    "options": [
+      {
+        "id": "Q-E01-02-A",
+        "text": "Good morning",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E01-02-B",
+        "text": "Hello",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E01-02-C",
+        "text": "Goodbye",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E01-02-D",
+        "text": "Good afternoon",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-E01-02-C",
+    "explanation": "Goodbye berarti sampai jumpa saat berpisah.",
+    "incorrect_feedback": {
+      "Q-E01-02-A": "Belum tepat. Goodbye berarti sampai jumpa saat berpisah. Coba lagi jika mau.",
+      "Q-E01-02-B": "Belum tepat. Goodbye berarti sampai jumpa saat berpisah. Coba lagi jika mau.",
+      "Q-E01-02-D": "Belum tepat. Goodbye berarti sampai jumpa saat berpisah. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa memilih sapaan bahasa Inggris sesuai situasi.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-E01-01",
+    "lesson_id": "LES-E01",
+    "world_id": "WORLD-ENGLISH",
+    "usage": "quiz",
+    "text": "Kamu baru bertemu teman pada malam hari. Sapaan yang tepat?",
+    "options": [
+      {
+        "id": "QF-E01-01-A",
+        "text": "Good evening",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-E01-01-B",
+        "text": "Good night",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-E01-01-C",
+        "text": "Good morning",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-E01-01-D",
+        "text": "Goodbye",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "QF-E01-01-A",
+    "explanation": "Good evening menyapa orang saat malam; good night biasanya untuk tidur atau berpisah.",
+    "incorrect_feedback": {
+      "QF-E01-01-B": "Belum tepat. Good evening menyapa orang saat malam; good night biasanya untuk tidur atau berpisah.",
+      "QF-E01-01-C": "Belum tepat. Good evening menyapa orang saat malam; good night biasanya untuk tidur atau berpisah.",
+      "QF-E01-01-D": "Belum tepat. Good evening menyapa orang saat malam; good night biasanya untuk tidur atau berpisah."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa memilih sapaan bahasa Inggris sesuai situasi.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-E01-02",
+    "lesson_id": "LES-E01",
+    "world_id": "WORLD-ENGLISH",
+    "usage": "quiz",
+    "text": "Ungkapan umum untuk menyapa teman tanpa menyebut waktu adalah ...",
+    "options": [
+      {
+        "id": "QF-E01-02-A",
+        "text": "Good night",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-E01-02-B",
+        "text": "Goodbye",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-E01-02-C",
+        "text": "Hello",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-E01-02-D",
+        "text": "Good morning",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "QF-E01-02-C",
+    "explanation": "Hello dapat digunakan ketika bertemu tanpa menentukan waktu.",
+    "incorrect_feedback": {
+      "QF-E01-02-A": "Belum tepat. Hello dapat digunakan ketika bertemu tanpa menentukan waktu.",
+      "QF-E01-02-B": "Belum tepat. Hello dapat digunakan ketika bertemu tanpa menentukan waktu.",
+      "QF-E01-02-D": "Belum tepat. Hello dapat digunakan ketika bertemu tanpa menentukan waktu."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa memilih sapaan bahasa Inggris sesuai situasi.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-E02-01",
+    "lesson_id": "LES-E02",
+    "world_id": "WORLD-ENGLISH",
+    "usage": "practice",
+    "text": "Apa bahasa Inggris untuk kuning?",
+    "options": [
+      {
+        "id": "Q-E02-01-A",
+        "text": "green",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E02-01-B",
+        "text": "red",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E02-01-C",
+        "text": "yellow",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E02-01-D",
+        "text": "purple",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-E02-01-C",
+    "explanation": "Yellow berarti kuning.",
+    "incorrect_feedback": {
+      "Q-E02-01-A": "Belum tepat. Yellow berarti kuning. Coba lagi jika mau.",
+      "Q-E02-01-B": "Belum tepat. Yellow berarti kuning. Coba lagi jika mau.",
+      "Q-E02-01-D": "Belum tepat. Yellow berarti kuning. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali lima kosakata warna bahasa Inggris.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": "ASSET-QUIZ-YELLOW",
+    "prompt_alt_text": "Warna kuning"
+  },
+  {
+    "id": "Q-E02-02",
+    "lesson_id": "LES-E02",
+    "world_id": "WORLD-ENGLISH",
+    "usage": "practice",
+    "text": "A blue bag. Pilih gambar yang cocok.",
+    "options": [
+      {
+        "id": "Q-E02-02-A",
+        "text": "Tas hijau",
+        "display_order": 1,
+        "asset_id": "ASSET-QUIZ-BAG-HIJAU",
+        "asset_alt_text": "Tas hijau"
+      },
+      {
+        "id": "Q-E02-02-B",
+        "text": "Tas biru",
+        "display_order": 2,
+        "asset_id": "ASSET-QUIZ-BAG-BIRU",
+        "asset_alt_text": "Tas biru"
+      },
+      {
+        "id": "Q-E02-02-C",
+        "text": "Tas ungu",
+        "display_order": 3,
+        "asset_id": "ASSET-QUIZ-BAG-UNGU",
+        "asset_alt_text": "Tas ungu"
+      },
+      {
+        "id": "Q-E02-02-D",
+        "text": "Tas merah",
+        "display_order": 4,
+        "asset_id": "ASSET-QUIZ-BAG-MERAH",
+        "asset_alt_text": "Tas merah"
+      }
+    ],
+    "correct_option_id": "Q-E02-02-B",
+    "explanation": "Blue berarti biru, bag berarti tas.",
+    "incorrect_feedback": {
+      "Q-E02-02-A": "Belum tepat. Blue berarti biru, bag berarti tas. Coba lagi jika mau.",
+      "Q-E02-02-C": "Belum tepat. Blue berarti biru, bag berarti tas. Coba lagi jika mau.",
+      "Q-E02-02-D": "Belum tepat. Blue berarti biru, bag berarti tas. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali lima kosakata warna bahasa Inggris.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "image",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-E02-01",
+    "lesson_id": "LES-E02",
+    "world_id": "WORLD-ENGLISH",
+    "usage": "quiz",
+    "text": "Sebuah pensil diberi label ungu. Pilih kata Inggris yang cocok.",
+    "options": [
+      {
+        "id": "QF-E02-01-A",
+        "text": "red",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-E02-01-B",
+        "text": "green",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-E02-01-C",
+        "text": "blue",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-E02-01-D",
+        "text": "purple",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "QF-E02-01-D",
+    "explanation": "Purple berarti ungu.",
+    "incorrect_feedback": {
+      "QF-E02-01-A": "Belum tepat. Purple berarti ungu.",
+      "QF-E02-01-B": "Belum tepat. Purple berarti ungu.",
+      "QF-E02-01-C": "Belum tepat. Purple berarti ungu."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali lima kosakata warna bahasa Inggris.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": "ASSET-QUIZ-PURPLE-PENCIL",
+    "prompt_alt_text": "Pensil berwarna ungu"
+  },
+  {
+    "id": "Q-E03-01",
+    "lesson_id": "LES-E03",
+    "world_id": "WORLD-ENGLISH",
+    "usage": "practice",
+    "text": "Apa bahasa Inggris kelinci?",
+    "options": [
+      {
+        "id": "Q-E03-01-A",
+        "text": "fish",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E03-01-B",
+        "text": "cat",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E03-01-C",
+        "text": "dog",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E03-01-D",
+        "text": "rabbit",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-E03-01-D",
+    "explanation": "Rabbit berarti kelinci.",
+    "incorrect_feedback": {
+      "Q-E03-01-A": "Belum tepat. Rabbit berarti kelinci. Coba lagi jika mau.",
+      "Q-E03-01-B": "Belum tepat. Rabbit berarti kelinci. Coba lagi jika mau.",
+      "Q-E03-01-C": "Belum tepat. Rabbit berarti kelinci. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali lima nama hewan dalam bahasa Inggris.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": "ASSET-ANIMAL-RABBIT",
+    "prompt_alt_text": "Ilustrasi kelinci"
+  },
+  {
+    "id": "Q-E03-02",
+    "lesson_id": "LES-E03",
+    "world_id": "WORLD-ENGLISH",
+    "usage": "practice",
+    "text": "This is a bird. Pilih gambar yang cocok.",
+    "options": [
+      {
+        "id": "Q-E03-02-A",
+        "text": "Ini seekor ikan.",
+        "display_order": 1,
+        "asset_id": "ASSET-ANIMAL-FISH",
+        "asset_alt_text": "Ini seekor ikan."
+      },
+      {
+        "id": "Q-E03-02-B",
+        "text": "Ini seekor burung.",
+        "display_order": 2,
+        "asset_id": "ASSET-ANIMAL-BIRD",
+        "asset_alt_text": "Ini seekor burung."
+      },
+      {
+        "id": "Q-E03-02-C",
+        "text": "Ini seekor kucing.",
+        "display_order": 3,
+        "asset_id": "ASSET-ANIMAL-CAT",
+        "asset_alt_text": "Ini seekor kucing."
+      },
+      {
+        "id": "Q-E03-02-D",
+        "text": "Ini seekor anjing.",
+        "display_order": 4,
+        "asset_id": "ASSET-ANIMAL-DOG",
+        "asset_alt_text": "Ini seekor anjing."
+      }
+    ],
+    "correct_option_id": "Q-E03-02-B",
+    "explanation": "Bird berarti burung.",
+    "incorrect_feedback": {
+      "Q-E03-02-A": "Belum tepat. Bird berarti burung. Coba lagi jika mau.",
+      "Q-E03-02-C": "Belum tepat. Bird berarti burung. Coba lagi jika mau.",
+      "Q-E03-02-D": "Belum tepat. Bird berarti burung. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali lima nama hewan dalam bahasa Inggris.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "image",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-E03-01",
+    "lesson_id": "LES-E03",
+    "world_id": "WORLD-ENGLISH",
+    "usage": "quiz",
+    "text": "Kartu bertuliskan dog. Gambar mana yang cocok?",
+    "options": [
+      {
+        "id": "QF-E03-01-A",
+        "text": "Anjing",
+        "display_order": 1,
+        "asset_id": "ASSET-ANIMAL-DOG",
+        "asset_alt_text": "Anjing"
+      },
+      {
+        "id": "QF-E03-01-B",
+        "text": "Kucing",
+        "display_order": 2,
+        "asset_id": "ASSET-ANIMAL-CAT",
+        "asset_alt_text": "Kucing"
+      },
+      {
+        "id": "QF-E03-01-C",
+        "text": "Kelinci",
+        "display_order": 3,
+        "asset_id": "ASSET-ANIMAL-RABBIT",
+        "asset_alt_text": "Kelinci"
+      },
+      {
+        "id": "QF-E03-01-D",
+        "text": "Ikan",
+        "display_order": 4,
+        "asset_id": "ASSET-ANIMAL-FISH",
+        "asset_alt_text": "Ikan"
+      }
+    ],
+    "correct_option_id": "QF-E03-01-A",
+    "explanation": "Dog berarti anjing.",
+    "incorrect_feedback": {
+      "QF-E03-01-B": "Belum tepat. Dog berarti anjing.",
+      "QF-E03-01-C": "Belum tepat. Dog berarti anjing.",
+      "QF-E03-01-D": "Belum tepat. Dog berarti anjing."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali lima nama hewan dalam bahasa Inggris.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "image",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-E04-01",
+    "lesson_id": "LES-E04",
+    "world_id": "WORLD-ENGLISH",
+    "usage": "practice",
+    "text": "Apa bahasa Inggris untuk membaca?",
+    "options": [
+      {
+        "id": "Q-E04-01-A",
+        "text": "sleep",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E04-01-B",
+        "text": "read",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E04-01-C",
+        "text": "write",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E04-01-D",
+        "text": "drink",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-E04-01-B",
+    "explanation": "Read berarti membaca.",
+    "incorrect_feedback": {
+      "Q-E04-01-A": "Belum tepat. Read berarti membaca. Coba lagi jika mau.",
+      "Q-E04-01-C": "Belum tepat. Read berarti membaca. Coba lagi jika mau.",
+      "Q-E04-01-D": "Belum tepat. Read berarti membaca. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa menghubungkan kata kerja Inggris dengan aktivitas sehari-hari.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-E04-02",
+    "lesson_id": "LES-E04",
+    "world_id": "WORLD-ENGLISH",
+    "usage": "practice",
+    "text": "I write. berarti ...",
+    "options": [
+      {
+        "id": "Q-E04-02-A",
+        "text": "Aku menulis.",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E04-02-B",
+        "text": "Aku makan.",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E04-02-C",
+        "text": "Aku tidur.",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-E04-02-D",
+        "text": "Aku minum.",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-E04-02-A",
+    "explanation": "Write berarti menulis.",
+    "incorrect_feedback": {
+      "Q-E04-02-B": "Belum tepat. Write berarti menulis. Coba lagi jika mau.",
+      "Q-E04-02-C": "Belum tepat. Write berarti menulis. Coba lagi jika mau.",
+      "Q-E04-02-D": "Belum tepat. Write berarti menulis. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa menghubungkan kata kerja Inggris dengan aktivitas sehari-hari.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-E04-01",
+    "lesson_id": "LES-E04",
+    "world_id": "WORLD-ENGLISH",
+    "usage": "quiz",
+    "text": "Maskot akan tidur. Kata kerja yang sesuai?",
+    "options": [
+      {
+        "id": "QF-E04-01-A",
+        "text": "eat",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-E04-01-B",
+        "text": "read",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-E04-01-C",
+        "text": "sleep",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-E04-01-D",
+        "text": "write",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "QF-E04-01-C",
+    "explanation": "Sleep berarti tidur.",
+    "incorrect_feedback": {
+      "QF-E04-01-A": "Belum tepat. Sleep berarti tidur.",
+      "QF-E04-01-B": "Belum tepat. Sleep berarti tidur.",
+      "QF-E04-01-D": "Belum tepat. Sleep berarti tidur."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa menghubungkan kata kerja Inggris dengan aktivitas sehari-hari.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-S01-01",
+    "lesson_id": "LES-S01",
+    "world_id": "WORLD-SCIENCE",
+    "usage": "practice",
+    "text": "Bagian yang menyerap air dan mineral dari tanah pada contoh?",
+    "options": [
+      {
+        "id": "Q-S01-01-A",
+        "text": "Daun",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S01-01-B",
+        "text": "Bunga",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S01-01-C",
+        "text": "Akar",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S01-01-D",
+        "text": "Batang",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-S01-01-C",
+    "explanation": "Akar pada tanaman contoh menyerap air dan mineral.",
+    "incorrect_feedback": {
+      "Q-S01-01-A": "Belum tepat. Akar pada tanaman contoh menyerap air dan mineral. Coba lagi jika mau.",
+      "Q-S01-01-B": "Belum tepat. Akar pada tanaman contoh menyerap air dan mineral. Coba lagi jika mau.",
+      "Q-S01-01-D": "Belum tepat. Akar pada tanaman contoh menyerap air dan mineral. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mencocokkan empat bagian tumbuhan berbunga dengan fungsi utamanya.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-S01-02",
+    "lesson_id": "LES-S01",
+    "world_id": "WORLD-SCIENCE",
+    "usage": "practice",
+    "text": "Bagian mana yang biasanya menggunakan cahaya untuk membuat makanan?",
+    "options": [
+      {
+        "id": "Q-S01-02-A",
+        "text": "Batang",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S01-02-B",
+        "text": "Akar",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S01-02-C",
+        "text": "Bunga",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S01-02-D",
+        "text": "Daun",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-S01-02-D",
+    "explanation": "Daun biasanya menjadi tempat utama tumbuhan membuat gula dengan bantuan cahaya.",
+    "incorrect_feedback": {
+      "Q-S01-02-A": "Belum tepat. Daun biasanya menjadi tempat utama tumbuhan membuat gula dengan bantuan cahaya. Coba lagi jika mau.",
+      "Q-S01-02-B": "Belum tepat. Daun biasanya menjadi tempat utama tumbuhan membuat gula dengan bantuan cahaya. Coba lagi jika mau.",
+      "Q-S01-02-C": "Belum tepat. Daun biasanya menjadi tempat utama tumbuhan membuat gula dengan bantuan cahaya. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mencocokkan empat bagian tumbuhan berbunga dengan fungsi utamanya.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-S01-01",
+    "lesson_id": "LES-S01",
+    "world_id": "WORLD-SCIENCE",
+    "usage": "quiz",
+    "text": "Bagian apa yang menopang tanaman dan menyalurkan air dari akar?",
+    "options": [
+      {
+        "id": "QF-S01-01-A",
+        "text": "Bunga",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-S01-01-B",
+        "text": "Batang",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-S01-01-C",
+        "text": "Daun",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-S01-01-D",
+        "text": "Biji",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "QF-S01-01-B",
+    "explanation": "Batang menopang tumbuhan dan menyalurkan air.",
+    "incorrect_feedback": {
+      "QF-S01-01-A": "Belum tepat. Batang menopang tumbuhan dan menyalurkan air.",
+      "QF-S01-01-C": "Belum tepat. Batang menopang tumbuhan dan menyalurkan air.",
+      "QF-S01-01-D": "Belum tepat. Batang menopang tumbuhan dan menyalurkan air."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mencocokkan empat bagian tumbuhan berbunga dengan fungsi utamanya.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-S02-01",
+    "lesson_id": "LES-S02",
+    "world_id": "WORLD-SCIENCE",
+    "usage": "practice",
+    "text": "Apa yang dimaksud habitat?",
+    "options": [
+      {
+        "id": "Q-S02-01-A",
+        "text": "Nama makanan hewan",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S02-01-B",
+        "text": "Lingkungan tempat makhluk hidup tinggal",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S02-01-C",
+        "text": "Warna hewan",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S02-01-D",
+        "text": "Ukuran hewan",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-S02-01-B",
+    "explanation": "Habitat adalah lingkungan yang menyediakan kebutuhan hidup.",
+    "incorrect_feedback": {
+      "Q-S02-01-A": "Belum tepat. Habitat adalah lingkungan yang menyediakan kebutuhan hidup. Coba lagi jika mau.",
+      "Q-S02-01-C": "Belum tepat. Habitat adalah lingkungan yang menyediakan kebutuhan hidup. Coba lagi jika mau.",
+      "Q-S02-01-D": "Belum tepat. Habitat adalah lingkungan yang menyediakan kebutuhan hidup. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali habitat yang sesuai untuk contoh hewan tertentu.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-S02-02",
+    "lesson_id": "LES-S02",
+    "world_id": "WORLD-SCIENCE",
+    "usage": "practice",
+    "text": "Contoh habitat ikan badut pada materi adalah ...",
+    "options": [
+      {
+        "id": "Q-S02-02-A",
+        "text": "Gurun",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S02-02-B",
+        "text": "Sabana",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S02-02-C",
+        "text": "Terumbu karang laut",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S02-02-D",
+        "text": "Puncak gunung bersalju",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-S02-02-C",
+    "explanation": "Ikan badut pada contoh hidup di lingkungan terumbu karang laut.",
+    "incorrect_feedback": {
+      "Q-S02-02-A": "Belum tepat. Ikan badut pada contoh hidup di lingkungan terumbu karang laut. Coba lagi jika mau.",
+      "Q-S02-02-B": "Belum tepat. Ikan badut pada contoh hidup di lingkungan terumbu karang laut. Coba lagi jika mau.",
+      "Q-S02-02-D": "Belum tepat. Ikan badut pada contoh hidup di lingkungan terumbu karang laut. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali habitat yang sesuai untuk contoh hewan tertentu.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-S02-01",
+    "lesson_id": "LES-S02",
+    "world_id": "WORLD-SCIENCE",
+    "usage": "quiz",
+    "text": "Hewan contoh yang cocok dengan sabana berpohon adalah ...",
+    "options": [
+      {
+        "id": "QF-S02-01-A",
+        "text": "Ikan badut",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-S02-01-B",
+        "text": "Unta dromedari",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-S02-01-C",
+        "text": "Kucing rumah",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-S02-01-D",
+        "text": "Jerapah",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "QF-S02-01-D",
+    "explanation": "Jerapah mencari daun di sabana berpohon, sesuai contoh materi.",
+    "incorrect_feedback": {
+      "QF-S02-01-A": "Belum tepat. Jerapah mencari daun di sabana berpohon, sesuai contoh materi.",
+      "QF-S02-01-B": "Belum tepat. Jerapah mencari daun di sabana berpohon, sesuai contoh materi.",
+      "QF-S02-01-C": "Belum tepat. Jerapah mencari daun di sabana berpohon, sesuai contoh materi."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali habitat yang sesuai untuk contoh hewan tertentu.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-S03-01",
+    "lesson_id": "LES-S03",
+    "world_id": "WORLD-SCIENCE",
+    "usage": "practice",
+    "text": "Planet ke-3 dari Matahari adalah ...",
+    "options": [
+      {
+        "id": "Q-S03-01-A",
+        "text": "Mars",
+        "display_order": 1,
+        "asset_id": "ASSET-QUIZ-PLANET-MARS",
+        "asset_alt_text": "Mars"
+      },
+      {
+        "id": "Q-S03-01-B",
+        "text": "Bumi",
+        "display_order": 2,
+        "asset_id": "ASSET-QUIZ-PLANET-BUMI",
+        "asset_alt_text": "Bumi"
+      },
+      {
+        "id": "Q-S03-01-C",
+        "text": "Venus",
+        "display_order": 3,
+        "asset_id": "ASSET-QUIZ-PLANET-VENUS",
+        "asset_alt_text": "Venus"
+      },
+      {
+        "id": "Q-S03-01-D",
+        "text": "Jupiter",
+        "display_order": 4,
+        "asset_id": "ASSET-QUIZ-PLANET-JUPITER",
+        "asset_alt_text": "Jupiter"
+      }
+    ],
+    "correct_option_id": "Q-S03-01-B",
+    "explanation": "Bumi berada setelah Merkurius dan Venus.",
+    "incorrect_feedback": {
+      "Q-S03-01-A": "Belum tepat. Bumi berada setelah Merkurius dan Venus. Coba lagi jika mau.",
+      "Q-S03-01-C": "Belum tepat. Bumi berada setelah Merkurius dan Venus. Coba lagi jika mau.",
+      "Q-S03-01-D": "Belum tepat. Bumi berada setelah Merkurius dan Venus. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali delapan planet dan urutannya dari Matahari.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "image_label",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-S03-02",
+    "lesson_id": "LES-S03",
+    "world_id": "WORLD-SCIENCE",
+    "usage": "practice",
+    "text": "Ada berapa planet utama di tata surya?",
+    "options": [
+      {
+        "id": "Q-S03-02-A",
+        "text": "7",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S03-02-B",
+        "text": "9",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S03-02-C",
+        "text": "10",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S03-02-D",
+        "text": "8",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-S03-02-D",
+    "explanation": "Ada delapan planet utama; Pluto termasuk planet katai.",
+    "incorrect_feedback": {
+      "Q-S03-02-A": "Belum tepat. Ada delapan planet utama; Pluto termasuk planet katai. Coba lagi jika mau.",
+      "Q-S03-02-B": "Belum tepat. Ada delapan planet utama; Pluto termasuk planet katai. Coba lagi jika mau.",
+      "Q-S03-02-C": "Belum tepat. Ada delapan planet utama; Pluto termasuk planet katai. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali delapan planet dan urutannya dari Matahari.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-S03-01",
+    "lesson_id": "LES-S03",
+    "world_id": "WORLD-SCIENCE",
+    "usage": "quiz",
+    "text": "Planet mana yang berada tepat setelah Jupiter dalam urutan dari Matahari?",
+    "options": [
+      {
+        "id": "QF-S03-01-A",
+        "text": "Saturnus",
+        "display_order": 1,
+        "asset_id": "ASSET-QUIZ-PLANET-SATURNUS",
+        "asset_alt_text": "Saturnus"
+      },
+      {
+        "id": "QF-S03-01-B",
+        "text": "Mars",
+        "display_order": 2,
+        "asset_id": "ASSET-QUIZ-PLANET-MARS",
+        "asset_alt_text": "Mars"
+      },
+      {
+        "id": "QF-S03-01-C",
+        "text": "Bumi",
+        "display_order": 3,
+        "asset_id": "ASSET-QUIZ-PLANET-BUMI",
+        "asset_alt_text": "Bumi"
+      },
+      {
+        "id": "QF-S03-01-D",
+        "text": "Neptunus",
+        "display_order": 4,
+        "asset_id": "ASSET-QUIZ-PLANET-NEPTUNUS",
+        "asset_alt_text": "Neptunus"
+      }
+    ],
+    "correct_option_id": "QF-S03-01-A",
+    "explanation": "Jupiter urutan ke-5, Saturnus ke-6.",
+    "incorrect_feedback": {
+      "QF-S03-01-B": "Belum tepat. Jupiter urutan ke-5, Saturnus ke-6.",
+      "QF-S03-01-C": "Belum tepat. Jupiter urutan ke-5, Saturnus ke-6.",
+      "QF-S03-01-D": "Belum tepat. Jupiter urutan ke-5, Saturnus ke-6."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali delapan planet dan urutannya dari Matahari.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "image_label",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-S03-02",
+    "lesson_id": "LES-S03",
+    "world_id": "WORLD-SCIENCE",
+    "usage": "quiz",
+    "text": "Manakah yang paling jauh dari Matahari di antara delapan planet?",
+    "options": [
+      {
+        "id": "QF-S03-02-A",
+        "text": "Merkurius",
+        "display_order": 1,
+        "asset_id": "ASSET-QUIZ-PLANET-MERKURIUS",
+        "asset_alt_text": "Merkurius"
+      },
+      {
+        "id": "QF-S03-02-B",
+        "text": "Bumi",
+        "display_order": 2,
+        "asset_id": "ASSET-QUIZ-PLANET-BUMI",
+        "asset_alt_text": "Bumi"
+      },
+      {
+        "id": "QF-S03-02-C",
+        "text": "Neptunus",
+        "display_order": 3,
+        "asset_id": "ASSET-QUIZ-PLANET-NEPTUNUS",
+        "asset_alt_text": "Neptunus"
+      },
+      {
+        "id": "QF-S03-02-D",
+        "text": "Venus",
+        "display_order": 4,
+        "asset_id": "ASSET-QUIZ-PLANET-VENUS",
+        "asset_alt_text": "Venus"
+      }
+    ],
+    "correct_option_id": "QF-S03-02-C",
+    "explanation": "Neptunus adalah planet kedelapan dan terjauh dari Matahari di antara delapan planet.",
+    "incorrect_feedback": {
+      "QF-S03-02-A": "Belum tepat. Neptunus adalah planet kedelapan dan terjauh dari Matahari di antara delapan planet.",
+      "QF-S03-02-B": "Belum tepat. Neptunus adalah planet kedelapan dan terjauh dari Matahari di antara delapan planet.",
+      "QF-S03-02-D": "Belum tepat. Neptunus adalah planet kedelapan dan terjauh dari Matahari di antara delapan planet."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali delapan planet dan urutannya dari Matahari.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "image_label",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-S04-01",
+    "lesson_id": "LES-S04",
+    "world_id": "WORLD-SCIENCE",
+    "usage": "practice",
+    "text": "Es berubah menjadi air cair. Perubahannya disebut ...",
+    "options": [
+      {
+        "id": "Q-S04-01-A",
+        "text": "Menguap",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S04-01-B",
+        "text": "Mengembun",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S04-01-C",
+        "text": "Membeku",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S04-01-D",
+        "text": "Mencair",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-S04-01-D",
+    "explanation": "Mencair adalah perubahan dari padat menjadi cair.",
+    "incorrect_feedback": {
+      "Q-S04-01-A": "Belum tepat. Mencair adalah perubahan dari padat menjadi cair. Coba lagi jika mau.",
+      "Q-S04-01-B": "Belum tepat. Mencair adalah perubahan dari padat menjadi cair. Coba lagi jika mau.",
+      "Q-S04-01-C": "Belum tepat. Mencair adalah perubahan dari padat menjadi cair. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali mencair, membeku, menguap, dan mengembun.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "Q-S04-02",
+    "lesson_id": "LES-S04",
+    "world_id": "WORLD-SCIENCE",
+    "usage": "practice",
+    "text": "Tetes air terbentuk dari uap air di udara pada permukaan gelas dingin. Ini disebut ...",
+    "options": [
+      {
+        "id": "Q-S04-02-A",
+        "text": "Mengembun",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S04-02-B",
+        "text": "Membeku",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S04-02-C",
+        "text": "Mencair",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "Q-S04-02-D",
+        "text": "Menguap",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "Q-S04-02-A",
+    "explanation": "Mengembun adalah perubahan gas menjadi cair.",
+    "incorrect_feedback": {
+      "Q-S04-02-B": "Belum tepat. Mengembun adalah perubahan gas menjadi cair. Coba lagi jika mau.",
+      "Q-S04-02-C": "Belum tepat. Mengembun adalah perubahan gas menjadi cair. Coba lagi jika mau.",
+      "Q-S04-02-D": "Belum tepat. Mengembun adalah perubahan gas menjadi cair. Coba lagi jika mau."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali mencair, membeku, menguap, dan mengembun.",
+    "publication_status": "published",
+    "display_order": 2,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  },
+  {
+    "id": "QF-S04-01",
+    "lesson_id": "LES-S04",
+    "world_id": "WORLD-SCIENCE",
+    "usage": "quiz",
+    "text": "Kain basah mengering karena sebagian air berubah menjadi uap air. Ini disebut ...",
+    "options": [
+      {
+        "id": "QF-S04-01-A",
+        "text": "Membeku",
+        "display_order": 1,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-S04-01-B",
+        "text": "Menguap",
+        "display_order": 2,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-S04-01-C",
+        "text": "Mengembun",
+        "display_order": 3,
+        "asset_id": null,
+        "asset_alt_text": null
+      },
+      {
+        "id": "QF-S04-01-D",
+        "text": "Mencair",
+        "display_order": 4,
+        "asset_id": null,
+        "asset_alt_text": null
+      }
+    ],
+    "correct_option_id": "QF-S04-01-B",
+    "explanation": "Menguap adalah perubahan air cair menjadi gas dan dapat terjadi tanpa mendidih.",
+    "incorrect_feedback": {
+      "QF-S04-01-A": "Belum tepat. Menguap adalah perubahan air cair menjadi gas dan dapat terjadi tanpa mendidih.",
+      "QF-S04-01-C": "Belum tepat. Menguap adalah perubahan air cair menjadi gas dan dapat terjadi tanpa mendidih.",
+      "QF-S04-01-D": "Belum tepat. Menguap adalah perubahan air cair menjadi gas dan dapat terjadi tanpa mendidih."
+    },
+    "difficulty": "dasar",
+    "learning_objective": "Aku bisa mengenali mencair, membeku, menguap, dan mengembun.",
+    "publication_status": "published",
+    "display_order": 1,
+    "visual_mode": "text",
+    "prompt_asset_id": null,
+    "prompt_alt_text": null
+  }
+]

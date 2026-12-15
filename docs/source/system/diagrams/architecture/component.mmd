@@ -1,0 +1,21 @@
+flowchart TB
+ A[AccountController] --> B[AccountService]
+ C[Catalog and LessonController] --> D[LearningService]
+ E[ActivityController] --> F[ActivityService]
+ G[QuizController] --> H[QuizService]
+ I[AssignmentController] --> J[SubmissionService]
+ K[DiscoveryController] --> L[DiscoveryService]
+ M[AdminContentController] --> N[PublicationService]
+ O[AdminReportController] --> P[ReportingService]
+ B --> R[Models]
+ D --> R
+ F --> R
+ H --> R
+ J --> R
+ L --> R
+ N --> R
+ P --> R
+ J --> Q[FileService]
+ N --> Q
+ R --> DB[(MySQL)]
+ Q --> FS[(Private storage)]

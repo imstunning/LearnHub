@@ -1,0 +1,9 @@
+stateDiagram-v2
+ [*] --> InProgress: start snapshot
+ InProgress --> InProgress: save or resume
+ InProgress --> Submitted: submit and grade
+ Submitted --> Submitted: repeated submit
+ Submitted --> [*]
+ note right of Submitted
+ Retake creates a new attempt.
+ end note

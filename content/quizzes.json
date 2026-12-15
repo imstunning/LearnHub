@@ -1,0 +1,134 @@
+[
+  {
+    "id": "QUIZ-CODING",
+    "world_id": "WORLD-CODING",
+    "title": "Coding Adventure Quiz",
+    "description": "Coba lima pertanyaan berdasarkan empat lesson yang sudah tersedia.",
+    "instructions": "Pilih satu jawaban per soal. Tidak ada timer. Kamu boleh kembali memeriksa jawaban sebelum Kirim kuis. Jawaban yang kosong dihitung salah. Pembahasan muncul setelah kirim.",
+    "learning_objectives": [
+      "Mengenali instruksi yang jelas",
+      "Menjelaskan urutan algoritma",
+      "Membaca nilai variabel sederhana",
+      "Memilih aksi berdasarkan kondisi"
+    ],
+    "question_refs": [
+      {
+        "question_id": "QF-C01-01",
+        "display_order": 1,
+        "weight": 20
+      },
+      {
+        "question_id": "QF-C01-02",
+        "display_order": 2,
+        "weight": 20
+      },
+      {
+        "question_id": "QF-C02-01",
+        "display_order": 3,
+        "weight": 20
+      },
+      {
+        "question_id": "QF-C03-01",
+        "display_order": 4,
+        "weight": 20
+      },
+      {
+        "question_id": "QF-C04-01",
+        "display_order": 5,
+        "weight": 20
+      }
+    ],
+    "max_score": 100,
+    "scoring": "20 poin per jawaban benar; penilaian backend pada submit, snapshot saat start; tidak dipakai untuk minat atau mengunci akses.",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "QUIZ-ENGLISH",
+    "world_id": "WORLD-ENGLISH",
+    "title": "English Adventure Quiz",
+    "description": "Coba lima pertanyaan berdasarkan empat lesson yang sudah tersedia.",
+    "instructions": "Pilih satu jawaban per soal. Tidak ada timer. Kamu boleh kembali memeriksa jawaban sebelum Kirim kuis. Jawaban yang kosong dihitung salah. Pembahasan muncul setelah kirim.",
+    "learning_objectives": [
+      "Memilih sapaan sesuai situasi",
+      "Mengenali lima kata warna",
+      "Mengenali lima nama hewan",
+      "Mengenali kata kerja sehari-hari"
+    ],
+    "question_refs": [
+      {
+        "question_id": "QF-E01-01",
+        "display_order": 1,
+        "weight": 20
+      },
+      {
+        "question_id": "QF-E01-02",
+        "display_order": 2,
+        "weight": 20
+      },
+      {
+        "question_id": "QF-E02-01",
+        "display_order": 3,
+        "weight": 20
+      },
+      {
+        "question_id": "QF-E03-01",
+        "display_order": 4,
+        "weight": 20
+      },
+      {
+        "question_id": "QF-E04-01",
+        "display_order": 5,
+        "weight": 20
+      }
+    ],
+    "max_score": 100,
+    "scoring": "20 poin per jawaban benar; penilaian backend pada submit, snapshot saat start; tidak dipakai untuk minat atau mengunci akses.",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "QUIZ-SCIENCE",
+    "world_id": "WORLD-SCIENCE",
+    "title": "Little Scientist Quiz",
+    "description": "Coba lima pertanyaan berdasarkan empat lesson yang sudah tersedia.",
+    "instructions": "Pilih satu jawaban per soal. Tidak ada timer. Kamu boleh kembali memeriksa jawaban sebelum Kirim kuis. Jawaban yang kosong dihitung salah. Pembahasan muncul setelah kirim.",
+    "learning_objectives": [
+      "Menghubungkan bagian tumbuhan dan fungsi",
+      "Mengenali habitat contoh hewan",
+      "Menyebut urutan delapan planet",
+      "Mengenali perubahan wujud air"
+    ],
+    "question_refs": [
+      {
+        "question_id": "QF-S01-01",
+        "display_order": 1,
+        "weight": 20
+      },
+      {
+        "question_id": "QF-S02-01",
+        "display_order": 2,
+        "weight": 20
+      },
+      {
+        "question_id": "QF-S03-01",
+        "display_order": 3,
+        "weight": 20
+      },
+      {
+        "question_id": "QF-S03-02",
+        "display_order": 4,
+        "weight": 20
+      },
+      {
+        "question_id": "QF-S04-01",
+        "display_order": 5,
+        "weight": 20
+      }
+    ],
+    "max_score": 100,
+    "scoring": "20 poin per jawaban benar; penilaian backend pada submit, snapshot saat start; tidak dipakai untuk minat atau mengunci akses.",
+    "publication_status": "published",
+    "display_order": 1
+  }
+]

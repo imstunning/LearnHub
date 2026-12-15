@@ -1,0 +1,19 @@
+sequenceDiagram
+ participant B as Browser
+ participant F as Routes and Filters
+ participant C as Controller
+ participant S as Domain Service
+ participant M as Model
+ participant D as MySQL
+ participant P as Private Storage
+ B->>F: POST multipart answer / request key
+ F->>C: Auth CSRF owner
+ C->>S: Validate answer and file
+ S->>P: Stage private file with generated key
+ S->>M: Lock submission, append answer snapshot
+ M->>D: Begin transaction and update pointers
+ S->>P: Promote staged file before commit
+ S->>M: Commit transaction
+ M->>D: Commit or rollback
+ S->>P: On failure remove orphan / retry cleanup
+ C->>B: 201 or safe error

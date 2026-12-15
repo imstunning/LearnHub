@@ -1,0 +1,14 @@
+@startuml
+start
+|Visitor|
+:Enter credentials;
+|System|
+:Validate CSRF, throttle, verify hash and active state;
+:If invalid return generic error, else rotate session;
+:If must change allow only password page/logout;
+|Explorer|
+:Change password if required, login again;
+|System|
+:Route to onboarding or role dashboard;
+stop
+@enduml

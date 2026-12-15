@@ -1,0 +1,22 @@
+flowchart LR
+ E[Explorer] --> P1((1 Account and access))
+ A[Admin] --> P1
+ P1 <--> D1[(D1 Users / roles)]
+ E <--> P2((2 Learning and activities))
+ A <--> P2
+ P2 <--> D2[(D2 Content and assets)]
+ P2 <--> D3[(D3 Enrollment / progress / challenge attempts)]
+ E <--> P3((3 Assessment and assignments))
+ A <--> P3
+ P3 <--> D2
+ P3 <--> D4[(D4 Quiz and submission histories)]
+ P3 <--> D6[(D6 Private files)]
+ E <--> P4((4 Discovery))
+ P4 <--> D5[(D5 Interest state)]
+ D3 --> P4
+ D2 --> P4
+ A <--> P5((5 Reporting))
+ D1 --> P5
+ D2 --> P5
+ D3 --> P5
+ D4 --> P5

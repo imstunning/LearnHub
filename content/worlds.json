@@ -1,0 +1,152 @@
+[
+  {
+    "id": "WORLD-CODING",
+    "name": "Coding Adventure",
+    "display_title": "Petualangan Coding",
+    "tagline": "Satu langkah, satu penemuan!",
+    "short_description": "Beri instruksi, susun langkah, dan pecahkan teka-teki logika.",
+    "full_description": "Bersama maskot, jelajahi bagaimana komputer mengikuti instruksi, menyusun langkah, menyimpan informasi, dan memilih aksi. Tidak perlu mengetik kode.",
+    "objectives": [
+      "Mengenali instruksi yang jelas",
+      "Menjelaskan urutan algoritma",
+      "Membaca nilai variabel sederhana",
+      "Memilih aksi berdasarkan kondisi"
+    ],
+    "target_level": "Pemula usia 9–12 tahun (SD kelas 4–6)",
+    "duration_minutes": {
+      "min": 20,
+      "max": 40,
+      "excludes": "kuis, tugas, pengulangan"
+    },
+    "module_ids": [
+      "MOD-C01",
+      "MOD-C02"
+    ],
+    "lesson_ids": [
+      "LES-C01",
+      "LES-C02",
+      "LES-C03",
+      "LES-C04"
+    ],
+    "outcomes": [
+      "Mengenali instruksi yang jelas",
+      "Menjelaskan urutan algoritma",
+      "Membaca nilai variabel sederhana",
+      "Memilih aksi berdasarkan kondisi"
+    ],
+    "activity_types": [
+      "flashcard",
+      "matching"
+    ],
+    "accent_color": "#7864DB",
+    "asset_id": "ASSET-WORLD-C",
+    "illustration_concept": "Robot bulat, kartu panah, kotak nilai dan jalan bercabang",
+    "mascot_concept": "Maskot LearnHub yang sama; memakai aksesori tematik sederhana.",
+    "discovery_starter_id": "START-C",
+    "assignment_id": "ASG-CODING",
+    "interest_rationale": "Anak dapat mencoba apakah ia menikmati menyusun langkah dan memecahkan teka-teki.",
+    "category_suggestion": "Teknologi",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "WORLD-ENGLISH",
+    "name": "English Adventure",
+    "display_title": "Petualangan Bahasa Inggris",
+    "tagline": "Kata kecil, cerita besar!",
+    "short_description": "Sapa teman, kenali warna, hewan, dan aktivitas dalam bahasa Inggris.",
+    "full_description": "Jelajahi kata dan ungkapan yang sering ditemui sehari-hari melalui gambar, kartu, dan percakapan singkat.",
+    "objectives": [
+      "Memilih sapaan sesuai situasi",
+      "Mengenali lima kata warna",
+      "Mengenali lima nama hewan",
+      "Mengenali kata kerja sehari-hari"
+    ],
+    "target_level": "Pemula usia 9–12 tahun (SD kelas 4–6)",
+    "duration_minutes": {
+      "min": 20,
+      "max": 40,
+      "excludes": "kuis, tugas, pengulangan"
+    },
+    "module_ids": [
+      "MOD-E01",
+      "MOD-E02"
+    ],
+    "lesson_ids": [
+      "LES-E01",
+      "LES-E02",
+      "LES-E03",
+      "LES-E04"
+    ],
+    "outcomes": [
+      "Memilih sapaan sesuai situasi",
+      "Mengenali lima kata warna",
+      "Mengenali lima nama hewan",
+      "Mengenali kata kerja sehari-hari"
+    ],
+    "activity_types": [
+      "flashcard",
+      "matching"
+    ],
+    "accent_color": "#FFDA79",
+    "asset_id": "ASSET-WORLD-E",
+    "illustration_concept": "Gelembung percakapan, pensil warna, hewan dan buku",
+    "mascot_concept": "Maskot LearnHub yang sama; memakai aksesori tematik sederhana.",
+    "discovery_starter_id": "START-E",
+    "assignment_id": "ASG-ENGLISH",
+    "interest_rationale": "Anak dapat mengeksplorasi rasa ingin tahu terhadap bahasa dan komunikasi.",
+    "category_suggestion": "Bahasa",
+    "publication_status": "published",
+    "display_order": 2
+  },
+  {
+    "id": "WORLD-SCIENCE",
+    "name": "Little Scientist",
+    "display_title": "Ilmuwan Cilik",
+    "tagline": "Amati, tanyakan, temukan!",
+    "short_description": "Kenali tumbuhan, rumah hewan, planet, dan perubahan wujud air.",
+    "full_description": "Lihat dunia dengan rasa ingin tahu: dari tanaman di kebun hingga planet di tata surya dan air di sekitar kita. Semua aktivitas berbasis layar.",
+    "objectives": [
+      "Menghubungkan bagian tumbuhan dan fungsi",
+      "Mengenali habitat contoh hewan",
+      "Menyebut urutan delapan planet",
+      "Mengenali perubahan wujud air"
+    ],
+    "target_level": "Pemula usia 9–12 tahun (SD kelas 4–6)",
+    "duration_minutes": {
+      "min": 20,
+      "max": 40,
+      "excludes": "kuis, tugas, pengulangan"
+    },
+    "module_ids": [
+      "MOD-S01",
+      "MOD-S02"
+    ],
+    "lesson_ids": [
+      "LES-S01",
+      "LES-S02",
+      "LES-S03",
+      "LES-S04"
+    ],
+    "outcomes": [
+      "Menghubungkan bagian tumbuhan dan fungsi",
+      "Mengenali habitat contoh hewan",
+      "Menyebut urutan delapan planet",
+      "Mengenali perubahan wujud air"
+    ],
+    "activity_types": [
+      "flashcard",
+      "matching"
+    ],
+    "accent_color": "#CDEBC3",
+    "asset_id": "ASSET-WORLD-S",
+    "illustration_concept": "Tanaman, habitat, planet dan tetesan air",
+    "mascot_concept": "Maskot LearnHub yang sama; memakai aksesori tematik sederhana.",
+    "discovery_starter_id": "START-S",
+    "assignment_id": "ASG-SCIENCE",
+    "interest_rationale": "Anak dapat melihat apakah ia menikmati mengamati dan menjelaskan fenomena alam.",
+    "category_suggestion": "Sains",
+    "publication_status": "published",
+    "display_order": 3
+  }
+]

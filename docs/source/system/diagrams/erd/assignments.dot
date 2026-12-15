@@ -1,0 +1,18 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", splines=polyline, overlap=false];
+node [shape=box, style="rounded,filled", fillcolor="#F0ECFF", fontname="Helvetica", fontsize=10];
+edge [fontname="Helvetica", fontsize=8, color="#59546D"];
+users [label="users\nPK id"];
+learning_worlds [label="learning_worlds\nPK id"];
+assignments [label="assignments\nPK id"];
+submissions [label="submissions\nPK id"];
+submission_revisions [label="submission_revisions\nPK id"];
+learning_worlds -> assignments [label="world_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+users -> submissions [label="user_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+assignments -> submissions [label="assignment_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+submission_revisions -> submissions [label="active_revision_id",taillabel="0..1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+submission_revisions -> submissions [label="active_grade_id",taillabel="0..1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+submissions -> submission_revisions [label="submission_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+users -> submission_revisions [label="actor_id",taillabel="0..1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+submission_revisions -> submission_revisions [label="answer_revision_id",taillabel="0..1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+}

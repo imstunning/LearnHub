@@ -1,0 +1,8 @@
+stateDiagram-v2
+ [*] --> NotEnrolled
+ NotEnrolled --> Enrolled: explicit start
+ state Enrolled {
+ [*] --> Incomplete
+ Incomplete --> Completed: Adventure Complete
+ Completed --> Completed: repeat completion
+ }

@@ -1,0 +1,7 @@
+stateDiagram-v2
+ [*] --> InProgress: start snapshot
+ InProgress --> InProgress: validate pair
+ InProgress --> Completed: all pairs correct
+ InProgress --> Stale: version mismatch
+ Stale --> [*]: reload / new attempt
+ Completed --> [*]: retry creates new attempt

@@ -1,0 +1,27 @@
+flowchart LR
+ E[Explorer] --> P21((2.1 Verify enrollment and content))
+ D2[(D2 Content)] --> P21
+ P21 <--> D3[(D3 Enrollment and progress)]
+ P21 --> P22((2.2 Render lesson / validate activity))
+ E --> P22
+ D2 --> P22
+ P22 --> D3
+ E --> P23((2.3 Save completion))
+ P23 --> D3
+ E --> P31((3.1 Start and snapshot quiz))
+ D2 --> P31
+ P31 --> D4[(D4 Quiz / submission histories)]
+ E --> P32((3.2 Save answers and grade))
+ P32 <--> D4
+ P32 --> E
+ E --> P33((3.3 Submit answer/file))
+ P33 --> D4
+ P33 --> D6[(D6 Private files)]
+ A[Admin] --> P34((3.4 Grade or reopen))
+ P34 <--> D4
+ E --> P41((4.1 Set or remove signal))
+ P41 <--> D5[(D5 Interest state)]
+ D5 --> P42((4.2 Select eligible activities))
+ D3 --> P42
+ D2 --> P42
+ P42 --> E

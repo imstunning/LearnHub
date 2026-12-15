@@ -1,0 +1,15 @@
+@startuml
+start
+|Admin|
+:Create or edit draft;
+|System|
+:Validate safe fields, IDs, dependencies;
+|Admin|
+:Request publish/archive/delete;
+|System|
+:Check references and optimistic version;
+:Commit valid chain or return error, preserve snapshots;
+|Admin|
+:Review visible content;
+stop
+@enduml

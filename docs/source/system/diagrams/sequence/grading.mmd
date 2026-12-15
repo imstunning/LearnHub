@@ -1,0 +1,15 @@
+sequenceDiagram
+ participant B as Browser
+ participant F as Routes and Filters
+ participant C as Controller
+ participant S as Domain Service
+ participant M as Model
+ participant D as MySQL
+ B->>F: POST grade/reopen + version
+ F->>C: Admin and CSRF
+ C->>S: Validate rubric snapshot or reason
+ S->>M: Lock submission and active answer
+ M->>D: Append event and update pointers transaction
+ D->>M: Commit or conflict
+ S->>C: Status and active grade
+ C->>B: 303 / 200 or 409

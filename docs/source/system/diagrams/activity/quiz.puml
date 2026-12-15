@@ -1,0 +1,18 @@
+@startuml
+start
+|Explorer|
+:Start or resume quiz;
+|System|
+:Lock and create/retrieve snapshot, no key in DTO;
+|Explorer|
+:Choose answer, close/reopen browser if desired;
+|System|
+:Autosave confirmed answer and version, resume same snapshot;
+|Explorer|
+:Submit;
+|System|
+:Lock attempt, grade snapshot, blank wrong, commit once;
+|Explorer|
+:Review or retake if quiz active;
+stop
+@enduml

@@ -1,0 +1,14 @@
+flowchart TD
+ A[Catalog and world] --> B{Active lessons?}
+ B -- No --> X[Empty state]
+ B -- Yes --> C[Explicit enroll idempotent]
+ C --> D[Load lesson and save opened via POST]
+ D --> E[Discover then Learn then Example]
+ E --> F[Flashcard or Matching]
+ F --> G[Quick Check with retry]
+ G --> H[Optional feedback or skip]
+ H --> I[Adventure Complete]
+ I --> J{Backend commit?}
+ J -- No --> K[Retry or reload on conflict]
+ K --> I
+ J -- Yes --> L[Progress and optional next]

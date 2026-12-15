@@ -1,0 +1,1 @@
+<?= $this->include('components/lh_head') ?><body><a class="lh-skip" href="#main">Lewati navigasi</a><div class="lh-dev-banner">LearnHub · Development preview, bukan aplikasi produksi</div><?= $this->include('components/lh_navigation') ?><main id="main" class="lh-wrap"><?= $this->renderSection('content') ?></main><?= $this->include('components/lh_footer') ?>

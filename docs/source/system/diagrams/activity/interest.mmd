@@ -1,0 +1,11 @@
+flowchart TD
+ A[Feedback or preference] --> B{Action}
+ B -- Skip --> E[No signal write]
+ B -- Edit --> C[Upsert effective state]
+ B -- Delete --> D[Delete target or all world signals]
+ C --> F[Read remaining state and active lessons]
+ D --> F
+ E --> F
+ F --> G[Exclude negatives and finished]
+ G --> H[Max 3 distinct worlds and reasons]
+ H --> I[Map and free choice]

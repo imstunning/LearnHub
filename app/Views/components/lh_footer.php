@@ -1,0 +1,1 @@
+<footer class="lh-footer">LearnHub · Little explorers, endless possibilities.</footer><script src="<?= esc(base_url('assets/vendor/bootstrap/bootstrap.bundle.min.js'),'attr') ?>" defer></script><script src="<?= esc(base_url('assets/js/design-preview.js'),'attr') ?>" defer></script></body></html>

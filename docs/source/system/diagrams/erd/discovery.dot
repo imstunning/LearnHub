@@ -1,0 +1,23 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", splines=polyline, overlap=false];
+node [shape=box, style="rounded,filled", fillcolor="#F0ECFF", fontname="Helvetica", fontsize=10];
+edge [fontname="Helvetica", fontsize=8, color="#59546D"];
+users [label="users\nPK id"];
+learning_worlds [label="learning_worlds\nPK id"];
+modules [label="modules\nPK id"];
+materials [label="materials\nPK id"];
+enrollments [label="enrollments\nPK id"];
+learning_progress [label="learning_progress\nPK id"];
+interest_events [label="interest_events\nPK id"];
+materials -> users [label="last_material_id",taillabel="0..1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+learning_worlds -> modules [label="world_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+modules -> materials [label="module_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+users -> enrollments [label="user_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+learning_worlds -> enrollments [label="world_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+materials -> enrollments [label="last_material_id",taillabel="0..1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+users -> learning_progress [label="user_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+materials -> learning_progress [label="material_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+users -> interest_events [label="user_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+learning_worlds -> interest_events [label="world_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+materials -> interest_events [label="material_id",taillabel="0..1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+}

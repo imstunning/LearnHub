@@ -1,0 +1,272 @@
+[
+  {
+    "id": "Q-E02-01",
+    "source": "lesson-les-e02-5.html",
+    "old_text": "Apa bahasa Inggris untuk kuning?",
+    "new_text": "Apa bahasa Inggris untuk kuning?",
+    "mode": "text",
+    "prompt_asset_id": "ASSET-QUIZ-YELLOW",
+    "options": [
+      {
+        "id": "Q-E02-01-A",
+        "asset_id": null,
+        "alt_text": null
+      },
+      {
+        "id": "Q-E02-01-B",
+        "asset_id": null,
+        "alt_text": null
+      },
+      {
+        "id": "Q-E02-01-C",
+        "asset_id": null,
+        "alt_text": null
+      },
+      {
+        "id": "Q-E02-01-D",
+        "asset_id": null,
+        "alt_text": null
+      }
+    ]
+  },
+  {
+    "id": "Q-E02-02",
+    "source": "lesson-les-e02-5.html",
+    "old_text": "A blue bag artinya ...",
+    "new_text": "A blue bag. Pilih gambar yang cocok.",
+    "mode": "image",
+    "prompt_asset_id": null,
+    "options": [
+      {
+        "id": "Q-E02-02-A",
+        "asset_id": "ASSET-QUIZ-BAG-HIJAU",
+        "alt_text": "Tas hijau"
+      },
+      {
+        "id": "Q-E02-02-B",
+        "asset_id": "ASSET-QUIZ-BAG-BIRU",
+        "alt_text": "Tas biru"
+      },
+      {
+        "id": "Q-E02-02-C",
+        "asset_id": "ASSET-QUIZ-BAG-UNGU",
+        "alt_text": "Tas ungu"
+      },
+      {
+        "id": "Q-E02-02-D",
+        "asset_id": "ASSET-QUIZ-BAG-MERAH",
+        "alt_text": "Tas merah"
+      }
+    ]
+  },
+  {
+    "id": "Q-E03-01",
+    "source": "lesson-les-e03-5.html",
+    "old_text": "Apa bahasa Inggris kelinci?",
+    "new_text": "Apa bahasa Inggris kelinci?",
+    "mode": "text",
+    "prompt_asset_id": "ASSET-ANIMAL-RABBIT",
+    "options": [
+      {
+        "id": "Q-E03-01-A",
+        "asset_id": null,
+        "alt_text": null
+      },
+      {
+        "id": "Q-E03-01-B",
+        "asset_id": null,
+        "alt_text": null
+      },
+      {
+        "id": "Q-E03-01-C",
+        "asset_id": null,
+        "alt_text": null
+      },
+      {
+        "id": "Q-E03-01-D",
+        "asset_id": null,
+        "alt_text": null
+      }
+    ]
+  },
+  {
+    "id": "Q-E03-02",
+    "source": "lesson-les-e03-5.html",
+    "old_text": "This is a bird. artinya ...",
+    "new_text": "This is a bird. Pilih gambar yang cocok.",
+    "mode": "image",
+    "prompt_asset_id": null,
+    "options": [
+      {
+        "id": "Q-E03-02-A",
+        "asset_id": "ASSET-ANIMAL-FISH",
+        "alt_text": "Ini seekor ikan."
+      },
+      {
+        "id": "Q-E03-02-B",
+        "asset_id": "ASSET-ANIMAL-BIRD",
+        "alt_text": "Ini seekor burung."
+      },
+      {
+        "id": "Q-E03-02-C",
+        "asset_id": "ASSET-ANIMAL-CAT",
+        "alt_text": "Ini seekor kucing."
+      },
+      {
+        "id": "Q-E03-02-D",
+        "asset_id": "ASSET-ANIMAL-DOG",
+        "alt_text": "Ini seekor anjing."
+      }
+    ]
+  },
+  {
+    "id": "Q-S03-01",
+    "source": "lesson-les-s03-5.html",
+    "old_text": "Planet ke-3 dari Matahari adalah ...",
+    "new_text": "Planet ke-3 dari Matahari adalah ...",
+    "mode": "image_label",
+    "prompt_asset_id": null,
+    "options": [
+      {
+        "id": "Q-S03-01-A",
+        "asset_id": "ASSET-QUIZ-PLANET-MARS",
+        "alt_text": "Mars"
+      },
+      {
+        "id": "Q-S03-01-B",
+        "asset_id": "ASSET-QUIZ-PLANET-BUMI",
+        "alt_text": "Bumi"
+      },
+      {
+        "id": "Q-S03-01-C",
+        "asset_id": "ASSET-QUIZ-PLANET-VENUS",
+        "alt_text": "Venus"
+      },
+      {
+        "id": "Q-S03-01-D",
+        "asset_id": "ASSET-QUIZ-PLANET-JUPITER",
+        "alt_text": "Jupiter"
+      }
+    ]
+  },
+  {
+    "id": "QF-E02-01",
+    "source": "quiz-english.html",
+    "old_text": "Sebuah pensil diberi label ungu. Pilih kata Inggris yang cocok.",
+    "new_text": "Sebuah pensil diberi label ungu. Pilih kata Inggris yang cocok.",
+    "mode": "text",
+    "prompt_asset_id": "ASSET-QUIZ-PURPLE-PENCIL",
+    "options": [
+      {
+        "id": "QF-E02-01-A",
+        "asset_id": null,
+        "alt_text": null
+      },
+      {
+        "id": "QF-E02-01-B",
+        "asset_id": null,
+        "alt_text": null
+      },
+      {
+        "id": "QF-E02-01-C",
+        "asset_id": null,
+        "alt_text": null
+      },
+      {
+        "id": "QF-E02-01-D",
+        "asset_id": null,
+        "alt_text": null
+      }
+    ]
+  },
+  {
+    "id": "QF-E03-01",
+    "source": "quiz-english.html",
+    "old_text": "Kartu bertuliskan dog. Gambar mana yang cocok?",
+    "new_text": "Kartu bertuliskan dog. Gambar mana yang cocok?",
+    "mode": "image",
+    "prompt_asset_id": null,
+    "options": [
+      {
+        "id": "QF-E03-01-A",
+        "asset_id": "ASSET-ANIMAL-DOG",
+        "alt_text": "Anjing"
+      },
+      {
+        "id": "QF-E03-01-B",
+        "asset_id": "ASSET-ANIMAL-CAT",
+        "alt_text": "Kucing"
+      },
+      {
+        "id": "QF-E03-01-C",
+        "asset_id": "ASSET-ANIMAL-RABBIT",
+        "alt_text": "Kelinci"
+      },
+      {
+        "id": "QF-E03-01-D",
+        "asset_id": "ASSET-ANIMAL-FISH",
+        "alt_text": "Ikan"
+      }
+    ]
+  },
+  {
+    "id": "QF-S03-01",
+    "source": "quiz-science.html",
+    "old_text": "Planet mana yang berada tepat setelah Jupiter dalam urutan dari Matahari?",
+    "new_text": "Planet mana yang berada tepat setelah Jupiter dalam urutan dari Matahari?",
+    "mode": "image_label",
+    "prompt_asset_id": null,
+    "options": [
+      {
+        "id": "QF-S03-01-A",
+        "asset_id": "ASSET-QUIZ-PLANET-SATURNUS",
+        "alt_text": "Saturnus"
+      },
+      {
+        "id": "QF-S03-01-B",
+        "asset_id": "ASSET-QUIZ-PLANET-MARS",
+        "alt_text": "Mars"
+      },
+      {
+        "id": "QF-S03-01-C",
+        "asset_id": "ASSET-QUIZ-PLANET-BUMI",
+        "alt_text": "Bumi"
+      },
+      {
+        "id": "QF-S03-01-D",
+        "asset_id": "ASSET-QUIZ-PLANET-NEPTUNUS",
+        "alt_text": "Neptunus"
+      }
+    ]
+  },
+  {
+    "id": "QF-S03-02",
+    "source": "quiz-science.html",
+    "old_text": "Manakah yang paling jauh dari Matahari di antara delapan planet?",
+    "new_text": "Manakah yang paling jauh dari Matahari di antara delapan planet?",
+    "mode": "image_label",
+    "prompt_asset_id": null,
+    "options": [
+      {
+        "id": "QF-S03-02-A",
+        "asset_id": "ASSET-QUIZ-PLANET-MERKURIUS",
+        "alt_text": "Merkurius"
+      },
+      {
+        "id": "QF-S03-02-B",
+        "asset_id": "ASSET-QUIZ-PLANET-BUMI",
+        "alt_text": "Bumi"
+      },
+      {
+        "id": "QF-S03-02-C",
+        "asset_id": "ASSET-QUIZ-PLANET-NEPTUNUS",
+        "alt_text": "Neptunus"
+      },
+      {
+        "id": "QF-S03-02-D",
+        "asset_id": "ASSET-QUIZ-PLANET-VENUS",
+        "alt_text": "Venus"
+      }
+    ]
+  }
+]

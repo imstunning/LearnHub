@@ -1,0 +1,49 @@
+<?php
+namespace App\Database\Migrations;
+
+use CodeIgniter\Database\Migration;
+
+final class CreateQuizzes extends Migration
+{
+    public function up()
+    {
+        $this->requireDatabase();
+        $this->db->query("SET time_zone = '+00:00'");
+        $this->db->query(<<<'SQL'
+CREATE TABLE `quizzes` (
+  `id` BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  `content_id` VARCHAR(64) NOT NULL,
+  `world_id` BIGINT UNSIGNED NOT NULL,
+  `title` VARCHAR(160) NOT NULL,
+  `description` TEXT NOT NULL,
+  `instructions` TEXT NOT NULL,
+  `metadata_json` JSON NOT NULL,
+  `version` INT UNSIGNED NOT NULL DEFAULT 1,
+  `publication_status` ENUM('draft','published','archived') NOT NULL DEFAULT 'draft',
+  `display_order` SMALLINT UNSIGNED NOT NULL DEFAULT 1,
+  `created_at` DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6),
+  `updated_at` DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6),
+  CONSTRAINT `fk_quizzes_world_id` FOREIGN KEY (`world_id`) REFERENCES `learning_worlds` (`id`) ON DELETE RESTRICT ON UPDATE RESTRICT,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `uq_quizzes_1` (`content_id`),
+  UNIQUE KEY `uq_quizzes_2` (`world_id`, `display_order`),
+  KEY `ix_quizzes_3` (`world_id`, `publication_status`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
+SQL);
+    }
+
+    public function down()
+    {
+        $this->requireDatabase(true);
+        $this->db->query('DROP TABLE `quizzes`');
+    }
+
+    private function requireDatabase(bool $rollback = false): void
+    {
+        $name = $this->db->query('SELECT DATABASE() AS db')->getRowArray()['db'] ?? '';
+        $expected = ENVIRONMENT === 'testing' ? 'learnhub_test' : 'learnhub_db';
+        if (!in_array(ENVIRONMENT, ['development','testing'], true) || $name !== $expected || ($rollback && ENVIRONMENT !== 'testing')) {
+            throw new \RuntimeException('Migration restricted to designated local DB; rollback only on isolated testing DB.');
+        }
+    }
+}

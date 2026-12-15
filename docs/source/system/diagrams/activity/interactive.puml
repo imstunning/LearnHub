@@ -1,0 +1,16 @@
+@startuml
+start
+|Explorer|
+:Choose flashcard or matching;
+|System|
+:Load authorized active card data or start matching snapshot;
+|Explorer|
+:Flip card or choose left/right items;
+|System|
+:For matching validate pair and version in transaction;
+|Explorer|
+:Retry wrong pair or continue, keyboard supported;
+|System|
+:Persist matching completion only when all correct, no formal score;
+stop
+@enduml

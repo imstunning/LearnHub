@@ -1,0 +1,29 @@
+digraph G {
+graph [rankdir=LR, bgcolor="white", splines=polyline, overlap=false];
+node [shape=box, style="rounded,filled", fillcolor="#F0ECFF", fontname="Helvetica", fontsize=10];
+edge [fontname="Helvetica", fontsize=8, color="#59546D"];
+users [label="users\nPK id"];
+learning_worlds [label="learning_worlds\nPK id"];
+materials [label="materials\nPK id"];
+questions [label="questions\nPK id"];
+question_options [label="question_options\nPK id"];
+quizzes [label="quizzes\nPK id"];
+quiz_questions [label="quiz_questions\nPK id"];
+quiz_attempts [label="quiz_attempts\nPK id"];
+quiz_answers [label="quiz_answers\nPK id"];
+challenges [label="challenges\nPK id"];
+challenge_attempts [label="challenge_attempts\nPK id"];
+materials -> users [label="last_material_id",taillabel="0..1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+materials -> questions [label="material_id",taillabel="0..1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+learning_worlds -> questions [label="world_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+questions -> question_options [label="question_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+learning_worlds -> quizzes [label="world_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+quizzes -> quiz_questions [label="quiz_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+questions -> quiz_questions [label="question_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+users -> quiz_attempts [label="user_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+quizzes -> quiz_attempts [label="quiz_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+quiz_attempts -> quiz_answers [label="attempt_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+materials -> challenges [label="material_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+users -> challenge_attempts [label="user_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+challenges -> challenge_attempts [label="challenge_id",taillabel="1",headlabel="0..*",dir=both,arrowtail=none,arrowhead=crow];
+}

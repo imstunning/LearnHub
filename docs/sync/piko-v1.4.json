@@ -1,0 +1,239 @@
+{
+  "version": "1.4",
+  "changes": [
+    {
+      "id": "ASSET-E01",
+      "path": "assets/lessons/english-e01-example.svg",
+      "before": {
+        "sha256": "6293e86d70869912c823382a7c294238ded52309831f40cd8ed186a7b7509e54",
+        "byte_size": 2882,
+        "alt_text": "Dua anak menyapa di pagi hari, menyapa saat malam, lalu melambaikan tangan saat berpisah.",
+        "description": "Tiga panel suasana matahari pagi, langit malam dan lambaian perpisahan; waktu diberi label teks.",
+        "license_note": "Aset orisinal proposal LearnHub dari paket UI/UX; review hak penggunaan sebelum distribusi publik."
+      },
+      "after": {
+        "sha256": "428ec0a570bbf3e6b0c4fbc3f152a3d6de4c5eb37a1eabbe5d6d9c92661f90a4",
+        "byte_size": 266015,
+        "alt_text": "Tiga panel: matahari pagi, bulan malam, dan Piko untuk salam perpisahan Goodbye.",
+        "description": "Tiga panel berlabel Good morning, Good evening dan Goodbye.",
+        "license_note": "Desain Piko hasil generasi AI yang dipilih pengguna; ilustrasi lain pada SVG komposit tetap dari paket LearnHub. Review hak penggunaan sebelum distribusi publik."
+      }
+    },
+    {
+      "id": "ASSET-MASCOT-BASE",
+      "path": "assets/mascot/mascot-base.svg",
+      "before": {
+        "sha256": "f27ced9399e8b0b159d3c6931e8dca6aa1f35bfa1c5066269c740f53a5f17344",
+        "byte_size": 1236,
+        "alt_text": "Maskot kompas berbentuk bintang empat arah.",
+        "description": "Kompas kecil berwajah ramah, badan bulat seperti bintang empat arah, tanpa menyerupai maskot produk lain.",
+        "license_note": "Aset orisinal proposal LearnHub dari paket UI/UX; review hak penggunaan sebelum distribusi publik."
+      },
+      "after": {
+        "sha256": "37d7cc470f21f86f2412e25e37a9dee20402cdfeee837bfcb8a6e38868f1558c",
+        "byte_size": 264368,
+        "alt_text": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu.",
+        "description": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu.",
+        "license_note": "Desain Piko hasil generasi AI yang dipilih pengguna; ilustrasi lain pada SVG komposit tetap dari paket LearnHub. Review hak penggunaan sebelum distribusi publik."
+      }
+    },
+    {
+      "id": "ASSET-MASCOT-WAVE",
+      "path": "assets/mascot/mascot-wave.svg",
+      "before": {
+        "sha256": "0029d792c3019aaf76911b4ecc0b747f3c07ef65a7b7be27564aea29e37b63f9",
+        "byte_size": 1235,
+        "alt_text": "Maskot melambaikan tangan.",
+        "description": "Kompas melambaikan tangan, postur terbuka.",
+        "license_note": "Aset orisinal proposal LearnHub dari paket UI/UX; review hak penggunaan sebelum distribusi publik."
+      },
+      "after": {
+        "sha256": "37d7cc470f21f86f2412e25e37a9dee20402cdfeee837bfcb8a6e38868f1558c",
+        "byte_size": 264368,
+        "alt_text": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu.",
+        "description": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu.",
+        "license_note": "Desain Piko hasil generasi AI yang dipilih pengguna; ilustrasi lain pada SVG komposit tetap dari paket LearnHub. Review hak penggunaan sebelum distribusi publik."
+      }
+    },
+    {
+      "id": "ASSET-MASCOT-THINK",
+      "path": "assets/mascot/mascot-think.svg",
+      "before": {
+        "sha256": "74304f894dd9ca232dba0165bc0b6f733ae8c50c4ff901bff3bfb4534f72129d",
+        "byte_size": 1365,
+        "alt_text": "Maskot menunjuk kartu petunjuk.",
+        "description": "Kompas menunjuk kartu dengan tanda tanya kecil; ekspresi tenang.",
+        "license_note": "Aset orisinal proposal LearnHub dari paket UI/UX; review hak penggunaan sebelum distribusi publik."
+      },
+      "after": {
+        "sha256": "45c10aa98602e1857563d6d25d523cdcd8e6332cdbef77b3dfbc88ea7b3103b6",
+        "byte_size": 264496,
+        "alt_text": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu. Tanda tanya sebagai petunjuk.",
+        "description": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu. Tanda tanya sebagai petunjuk.",
+        "license_note": "Desain Piko hasil generasi AI yang dipilih pengguna; ilustrasi lain pada SVG komposit tetap dari paket LearnHub. Review hak penggunaan sebelum distribusi publik."
+      }
+    },
+    {
+      "id": "ASSET-MASCOT-COMPLETE",
+      "path": "assets/mascot/mascot-celebration.svg",
+      "before": {
+        "sha256": "069652ec648727c449199e54e17de03eedfbc582054b7ee9dc1081163a912349",
+        "byte_size": 1408,
+        "alt_text": "Maskot tersenyum dengan bintang kecil.",
+        "description": "Kompas tersenyum dengan satu bintang dekoratif, tanpa confetti wajib.",
+        "license_note": "Aset orisinal proposal LearnHub dari paket UI/UX; review hak penggunaan sebelum distribusi publik."
+      },
+      "after": {
+        "sha256": "0102af244df1fbf7c6c0795f540645d5271d84ff60270e10167898ab5b17d74e",
+        "byte_size": 264540,
+        "alt_text": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu. Bintang kecil sebagai apresiasi.",
+        "description": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu. Bintang kecil sebagai apresiasi.",
+        "license_note": "Desain Piko hasil generasi AI yang dipilih pengguna; ilustrasi lain pada SVG komposit tetap dari paket LearnHub. Review hak penggunaan sebelum distribusi publik."
+      }
+    },
+    {
+      "id": "ASSET-CARD-E01",
+      "path": "assets/activities/flashcard-e01-frame.svg",
+      "before": {
+        "sha256": "a7191ae5b0ac52d27171b8c3c805c763a873651fffe86f65eec8f184980a0967",
+        "byte_size": 3296,
+        "alt_text": "Bingkai kartu belajar.",
+        "description": "Frame dua sisi dengan motif kecil dari ASSET-E01; teks kartu ditampilkan sebagai HTML.",
+        "license_note": "Aset orisinal proposal LearnHub dari paket UI/UX; review hak penggunaan sebelum distribusi publik."
+      },
+      "after": {
+        "sha256": "87703fde5d7c4c22926a6ed8db1f4a36d36dd8aecfb14b4c6f22a0e0397a2402",
+        "byte_size": 266429,
+        "alt_text": "Bingkai kartu belajar.",
+        "description": "Frame dua sisi dengan motif kecil dari ASSET-E01; teks kartu ditampilkan sebagai HTML.",
+        "license_note": "Desain Piko hasil generasi AI yang dipilih pengguna; ilustrasi lain pada SVG komposit tetap dari paket LearnHub. Review hak penggunaan sebelum distribusi publik."
+      }
+    },
+    {
+      "id": "NEW-HERO",
+      "path": "assets/common/hero-explore.svg",
+      "before": {
+        "sha256": "00f126804194677b7975e87c78148c7649ddee1829b23dbb7cc125183fc0618e",
+        "byte_size": 3656,
+        "alt_text": "hero explore",
+        "description": "hero explore",
+        "license_note": "Aset orisinal proposal LearnHub dari paket UI/UX; review hak penggunaan sebelum distribusi publik."
+      },
+      "after": {
+        "sha256": "49ed766dadb2e43536bd024d2bd22342058c9429ad30b37a3b8b92d38836c36f",
+        "byte_size": 266787,
+        "alt_text": "hero explore",
+        "description": "hero explore",
+        "license_note": "Desain Piko hasil generasi AI yang dipilih pengguna; ilustrasi lain pada SVG komposit tetap dari paket LearnHub. Review hak penggunaan sebelum distribusi publik."
+      }
+    },
+    {
+      "id": "NEW-MASCOT-CURIOUS",
+      "path": "assets/mascot/mascot-curious.svg",
+      "before": {
+        "sha256": "74304f894dd9ca232dba0165bc0b6f733ae8c50c4ff901bff3bfb4534f72129d",
+        "byte_size": 1365,
+        "alt_text": "mascot curious",
+        "description": "mascot curious",
+        "license_note": "Aset orisinal proposal LearnHub dari paket UI/UX; review hak penggunaan sebelum distribusi publik."
+      },
+      "after": {
+        "sha256": "45c10aa98602e1857563d6d25d523cdcd8e6332cdbef77b3dfbc88ea7b3103b6",
+        "byte_size": 264496,
+        "alt_text": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu. Tanda tanya sebagai petunjuk.",
+        "description": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu. Tanda tanya sebagai petunjuk.",
+        "license_note": "Desain Piko hasil generasi AI yang dipilih pengguna; ilustrasi lain pada SVG komposit tetap dari paket LearnHub. Review hak penggunaan sebelum distribusi publik."
+      }
+    },
+    {
+      "id": "NEW-MASCOT-ENCOURAGE",
+      "path": "assets/mascot/mascot-encourage.svg",
+      "before": {
+        "sha256": "6b28dfc6797431fce67a4e2bc4dae01b7023eea27aba13b55bcca1fc445024dc",
+        "byte_size": 1409,
+        "alt_text": "mascot encourage",
+        "description": "mascot encourage",
+        "license_note": "Aset orisinal proposal LearnHub dari paket UI/UX; review hak penggunaan sebelum distribusi publik."
+      },
+      "after": {
+        "sha256": "0102af244df1fbf7c6c0795f540645d5271d84ff60270e10167898ab5b17d74e",
+        "byte_size": 264540,
+        "alt_text": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu. Bintang kecil sebagai penyemangat.",
+        "description": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu. Bintang kecil sebagai penyemangat.",
+        "license_note": "Desain Piko hasil generasi AI yang dipilih pengguna; ilustrasi lain pada SVG komposit tetap dari paket LearnHub. Review hak penggunaan sebelum distribusi publik."
+      }
+    },
+    {
+      "id": "NEW-MASCOT-EXPLAIN",
+      "path": "assets/mascot/mascot-explain.svg",
+      "before": {
+        "sha256": "0029d792c3019aaf76911b4ecc0b747f3c07ef65a7b7be27564aea29e37b63f9",
+        "byte_size": 1235,
+        "alt_text": "mascot explain",
+        "description": "mascot explain",
+        "license_note": "Aset orisinal proposal LearnHub dari paket UI/UX; review hak penggunaan sebelum distribusi publik."
+      },
+      "after": {
+        "sha256": "37d7cc470f21f86f2412e25e37a9dee20402cdfeee837bfcb8a6e38868f1558c",
+        "byte_size": 264368,
+        "alt_text": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu.",
+        "description": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu.",
+        "license_note": "Desain Piko hasil generasi AI yang dipilih pengguna; ilustrasi lain pada SVG komposit tetap dari paket LearnHub. Review hak penggunaan sebelum distribusi publik."
+      }
+    },
+    {
+      "id": "NEW-MASCOT-EXPLORE",
+      "path": "assets/mascot/mascot-explore.svg",
+      "before": {
+        "sha256": "5046b4887a44f264f8101d816ddd07843cc8595d6d1c00721f2bef716572cd56",
+        "byte_size": 1438,
+        "alt_text": "mascot explore",
+        "description": "mascot explore",
+        "license_note": "Aset orisinal proposal LearnHub dari paket UI/UX; review hak penggunaan sebelum distribusi publik."
+      },
+      "after": {
+        "sha256": "68b31d843cba205e11e0e8694d26936d65dc337cab4523d2c7ea1d6489206e40",
+        "byte_size": 264569,
+        "alt_text": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu. Kaca pembesar.",
+        "description": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu. Kaca pembesar.",
+        "license_note": "Desain Piko hasil generasi AI yang dipilih pengguna; ilustrasi lain pada SVG komposit tetap dari paket LearnHub. Review hak penggunaan sebelum distribusi publik."
+      }
+    },
+    {
+      "id": "NEW-MASCOT-READ",
+      "path": "assets/mascot/mascot-read.svg",
+      "before": {
+        "sha256": "e025669f62a71bafdc23be77da9b693800c17e55556ee434a7c3839d64415c92",
+        "byte_size": 1457,
+        "alt_text": "mascot read",
+        "description": "mascot read",
+        "license_note": "Aset orisinal proposal LearnHub dari paket UI/UX; review hak penggunaan sebelum distribusi publik."
+      },
+      "after": {
+        "sha256": "463c4c5229823e8238b0b4441a8927e26f08a78c8b60babc8b27c0439ba6b113",
+        "byte_size": 264589,
+        "alt_text": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu. Buku kecil.",
+        "description": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu. Buku kecil.",
+        "license_note": "Desain Piko hasil generasi AI yang dipilih pengguna; ilustrasi lain pada SVG komposit tetap dari paket LearnHub. Review hak penggunaan sebelum distribusi publik."
+      }
+    },
+    {
+      "id": "NEW-MASCOT-WAIT",
+      "path": "assets/mascot/mascot-wait.svg",
+      "before": {
+        "sha256": "8159741e57c488534a292c15a1bca7f325b581baae4418f593446f89936001fb",
+        "byte_size": 1446,
+        "alt_text": "mascot wait",
+        "description": "mascot wait",
+        "license_note": "Aset orisinal proposal LearnHub dari paket UI/UX; review hak penggunaan sebelum distribusi publik."
+      },
+      "after": {
+        "sha256": "b6794871b19fe88397a12a7f01d76929cc95dda9baa3da2f1194e2c419224205",
+        "byte_size": 264577,
+        "alt_text": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu. Ikon elipsis.",
+        "description": "Piko berwarna kuning dengan kepala kompas membulat, wajah krem, badan kecil, dan aksen ungu. Ikon elipsis.",
+        "license_note": "Desain Piko hasil generasi AI yang dipilih pengguna; ilustrasi lain pada SVG komposit tetap dari paket LearnHub. Review hak penggunaan sebelum distribusi publik."
+      }
+    }
+  ]
+}

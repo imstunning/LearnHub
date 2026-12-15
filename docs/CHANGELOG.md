@@ -1,0 +1,10 @@
+# Step 05 — Changelog
+
+## Initialization v1.0
+- Overlay CI4 resmi: setup aman folder baru, env contoh, panduan macOS, Git additions.
+- 22 tabel/23 migration dari data dictionary, plus 5 kolom visual dan 2 FK; updated ERD dan schema JSON.
+- Data JSON sinkron UI/UX v1.3, 9 soal visual, 5 kartu Animals, 73 SVG; stable ID dan kunci dipertahankan.
+- Seeder non-overwriting berbasis katalog, validasi internal, account CLI lokal tanpa password default, smoke read-only.
+- Tiga layout, tokens Fredoka/Nunito, CSS dan development-only preview; Bootstrap/font fetch lokal.
+- Unit/feature/database test foundation. Validasi statis dilakukan; belum runtime framework atau MySQL.
+- Tidak mengubah PRD asli, scope P0/P1, atau implementasi fitur production.

@@ -1,0 +1,49 @@
+erDiagram
+    users {
+        bigint id PK
+        bigint role_id FK
+        bigint last_material_id FK
+    }
+    learning_worlds {
+        bigint id PK
+        bigint category_id FK
+        bigint asset_id FK
+    }
+    modules {
+        bigint id PK
+        bigint world_id FK
+        bigint asset_id FK
+    }
+    materials {
+        bigint id PK
+        bigint module_id FK
+        bigint asset_id FK
+    }
+    enrollments {
+        bigint id PK
+        bigint user_id FK
+        bigint world_id FK
+        bigint last_material_id FK
+    }
+    learning_progress {
+        bigint id PK
+        bigint user_id FK
+        bigint material_id FK
+    }
+    interest_events {
+        bigint id PK
+        bigint user_id FK
+        bigint world_id FK
+        bigint material_id FK
+    }
+    materials o|--o{ users : "last_material_id"
+    learning_worlds ||--o{ modules : "world_id"
+    modules ||--o{ materials : "module_id"
+    users ||--o{ enrollments : "user_id"
+    learning_worlds ||--o{ enrollments : "world_id"
+    materials o|--o{ enrollments : "last_material_id"
+    users ||--o{ learning_progress : "user_id"
+    materials ||--o{ learning_progress : "material_id"
+    users ||--o{ interest_events : "user_id"
+    learning_worlds ||--o{ interest_events : "world_id"
+    materials o|--o{ interest_events : "material_id"

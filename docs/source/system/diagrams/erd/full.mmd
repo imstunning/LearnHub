@@ -1,0 +1,329 @@
+erDiagram
+    roles {
+        bigint id PK
+        varchar code UK
+        varchar label
+        datetime created_at
+        datetime updated_at
+    }
+    users {
+        bigint id PK
+        bigint role_id FK
+        varchar username UK
+        varchar nickname
+        varchar password_hash
+        enum status
+        boolean must_change_password
+        int session_version
+        datetime onboarded_at
+        datetime starter_dismissed_at
+        bigint last_material_id FK
+        datetime created_at
+        datetime updated_at
+    }
+    categories {
+        bigint id PK
+        varchar name UK
+        varchar slug UK
+        datetime created_at
+        datetime updated_at
+    }
+    assets {
+        bigint id PK
+        varchar content_id UK
+        varchar name
+        varchar filename
+        varchar alt_text
+        varchar related_ref
+        json brief_json
+        varchar storage_key UK
+        varchar mime_type
+        int byte_size
+        enum readiness
+        enum publication_status
+        smallint display_order
+        datetime created_at
+        datetime updated_at
+    }
+    learning_worlds {
+        bigint id PK
+        varchar content_id UK
+        bigint category_id FK
+        varchar name
+        varchar display_title
+        varchar tagline
+        varchar short_description
+        text full_description
+        char accent_color
+        bigint asset_id FK
+        json metadata_json
+        json starter_json
+        enum publication_status
+        smallint display_order
+        datetime created_at
+        datetime updated_at
+    }
+    modules {
+        bigint id PK
+        varchar content_id UK
+        bigint world_id FK
+        varchar title
+        text description
+        bigint asset_id FK
+        enum publication_status
+        smallint display_order
+        datetime created_at
+        datetime updated_at
+    }
+    materials {
+        bigint id PK
+        varchar content_id UK
+        bigint module_id FK
+        varchar title
+        text objective
+        text core_concept
+        tinyint duration_min
+        tinyint duration_max
+        bigint asset_id FK
+        json stages_json
+        json metadata_json
+        varchar attachment_key UK
+        varchar attachment_mime
+        int attachment_size
+        varchar attachment_label
+        int version
+        enum publication_status
+        smallint display_order
+        datetime created_at
+        datetime updated_at
+    }
+    enrollments {
+        bigint id PK
+        bigint user_id FK
+        bigint world_id FK
+        bigint last_material_id FK
+        datetime last_opened_at
+        datetime created_at
+        datetime updated_at
+    }
+    questions {
+        bigint id PK
+        varchar content_id UK
+        bigint material_id FK
+        bigint world_id FK
+        enum usage
+        text text
+        text explanation
+        varchar difficulty
+        text learning_objective
+        int version
+        enum publication_status
+        smallint display_order
+        datetime created_at
+        datetime updated_at
+    }
+    question_options {
+        bigint id PK
+        varchar content_id UK
+        bigint question_id FK
+        text text
+        boolean is_correct
+        text incorrect_feedback
+        tinyint display_order
+        datetime created_at
+        datetime updated_at
+    }
+    quizzes {
+        bigint id PK
+        varchar content_id UK
+        bigint world_id FK
+        varchar title
+        text description
+        text instructions
+        json metadata_json
+        int version
+        enum publication_status
+        smallint display_order
+        datetime created_at
+        datetime updated_at
+    }
+    quiz_questions {
+        bigint id PK
+        bigint quiz_id FK
+        bigint question_id FK
+        smallint position
+        decimal weight
+        datetime created_at
+        datetime updated_at
+    }
+    quiz_attempts {
+        bigint id PK
+        bigint user_id FK
+        bigint quiz_id FK
+        enum status
+        tinyint active_guard
+        json snapshot_json
+        datetime started_at
+        datetime submitted_at
+        decimal score
+        int version
+        char start_key
+        datetime created_at
+        datetime updated_at
+    }
+    quiz_answers {
+        bigint id PK
+        bigint attempt_id FK
+        varchar snapshot_question_id
+        varchar selected_option_id
+        boolean is_correct
+        datetime created_at
+        datetime updated_at
+    }
+    assignments {
+        bigint id PK
+        varchar content_id UK
+        bigint world_id FK
+        varchar title
+        text description
+        json content_json
+        int version
+        enum publication_status
+        smallint display_order
+        datetime created_at
+        datetime updated_at
+    }
+    submissions {
+        bigint id PK
+        bigint user_id FK
+        bigint assignment_id FK
+        enum status
+        bigint active_revision_id FK
+        bigint active_grade_id FK
+        int version
+        datetime created_at
+        datetime updated_at
+    }
+    submission_revisions {
+        bigint id PK
+        bigint submission_id FK
+        int sequence_no
+        enum kind
+        bigint actor_id FK
+        bigint answer_revision_id FK
+        text answer_text
+        varchar file_key UK
+        varchar file_mime
+        int file_size
+        varchar file_label
+        json assignment_snapshot
+        decimal score
+        json rubric_scores
+        text feedback
+        varchar reason
+        char request_key
+        datetime created_at
+    }
+    learning_progress {
+        bigint id PK
+        bigint user_id FK
+        bigint material_id FK
+        datetime completed_at
+        datetime created_at
+        datetime updated_at
+    }
+    interest_events {
+        bigint id PK
+        bigint user_id FK
+        bigint world_id FK
+        bigint material_id FK
+        enum kind
+        bigint target_guard
+        enum value
+        datetime signal_at
+        datetime created_at
+        datetime updated_at
+    }
+    flashcards {
+        bigint id PK
+        varchar content_id UK
+        bigint material_id FK
+        text front
+        text back
+        bigint asset_id FK
+        text illustration_description
+        text learning_objective
+        enum publication_status
+        smallint display_order
+        datetime created_at
+        datetime updated_at
+    }
+    challenges {
+        bigint id PK
+        varchar content_id UK
+        bigint material_id FK
+        varchar name
+        enum type
+        text learning_objective
+        text instructions
+        json payload_json
+        bigint asset_id FK
+        int version
+        enum publication_status
+        smallint display_order
+        datetime created_at
+        datetime updated_at
+    }
+    challenge_attempts {
+        bigint id PK
+        bigint user_id FK
+        bigint challenge_id FK
+        int challenge_version
+        json snapshot_json
+        json matched_json
+        enum status
+        char start_key
+        int version
+        datetime completed_at
+        datetime created_at
+        datetime updated_at
+    }
+    roles ||--o{ users : "role_id"
+    materials o|--o{ users : "last_material_id"
+    categories ||--o{ learning_worlds : "category_id"
+    assets o|--o{ learning_worlds : "asset_id"
+    learning_worlds ||--o{ modules : "world_id"
+    assets o|--o{ modules : "asset_id"
+    modules ||--o{ materials : "module_id"
+    assets o|--o{ materials : "asset_id"
+    users ||--o{ enrollments : "user_id"
+    learning_worlds ||--o{ enrollments : "world_id"
+    materials o|--o{ enrollments : "last_material_id"
+    materials o|--o{ questions : "material_id"
+    learning_worlds ||--o{ questions : "world_id"
+    questions ||--o{ question_options : "question_id"
+    learning_worlds ||--o{ quizzes : "world_id"
+    quizzes ||--o{ quiz_questions : "quiz_id"
+    questions ||--o{ quiz_questions : "question_id"
+    users ||--o{ quiz_attempts : "user_id"
+    quizzes ||--o{ quiz_attempts : "quiz_id"
+    quiz_attempts ||--o{ quiz_answers : "attempt_id"
+    learning_worlds ||--o{ assignments : "world_id"
+    users ||--o{ submissions : "user_id"
+    assignments ||--o{ submissions : "assignment_id"
+    submission_revisions o|--o{ submissions : "active_revision_id"
+    submission_revisions o|--o{ submissions : "active_grade_id"
+    submissions ||--o{ submission_revisions : "submission_id"
+    users o|--o{ submission_revisions : "actor_id"
+    submission_revisions o|--o{ submission_revisions : "answer_revision_id"
+    users ||--o{ learning_progress : "user_id"
+    materials ||--o{ learning_progress : "material_id"
+    users ||--o{ interest_events : "user_id"
+    learning_worlds ||--o{ interest_events : "world_id"
+    materials o|--o{ interest_events : "material_id"
+    materials ||--o{ flashcards : "material_id"
+    assets o|--o{ flashcards : "asset_id"
+    materials ||--o{ challenges : "material_id"
+    assets o|--o{ challenges : "asset_id"
+    users ||--o{ challenge_attempts : "user_id"
+    challenges ||--o{ challenge_attempts : "challenge_id"

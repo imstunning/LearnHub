@@ -1,0 +1,20 @@
+# LearnHub additions
+/.env
+/.env.*
+!/.env.example
+/vendor/
+/writable/logs/*
+/writable/cache/*
+/writable/session/*
+/writable/uploads/*
+/writable/private/*
+!/writable/logs/index.html
+!/writable/cache/index.html
+!/writable/session/index.html
+!/writable/uploads/index.html
+.DS_Store
+.phpunit.result.cache
+.phpunit.cache/
+coverage/
+*.sql
+!docs/schema/*.sql.example

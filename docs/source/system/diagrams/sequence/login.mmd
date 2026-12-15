@@ -1,0 +1,17 @@
+sequenceDiagram
+ participant B as Browser
+ participant F as Routes and Filters
+ participant C as Controller
+ participant S as Domain Service
+ participant M as Model
+ participant D as MySQL
+ B->>F: POST username and password
+ F->>C: CSRF + throttle
+ C->>S: Authenticate credentials
+ S->>M: Find user by username
+ M->>D: Select user role and hash
+ D->>M: Account record
+ M->>S: Internal account
+ S->>S: Verify hash, rotate session, save session version
+ S->>C: Gate first change or dashboard
+ C->>B: 303 or generic failure

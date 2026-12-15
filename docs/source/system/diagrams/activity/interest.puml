@@ -1,0 +1,12 @@
+@startuml
+start
+|Explorer|
+:Choose feedback, edit/delete or skip;
+|System|
+:Validate ownership and target, update/delete effective state only;
+:Read active unfinished lessons and current signals, exclude negative auto;
+:Return up to three suggestions with reason;
+|Explorer|
+:Choose activity freely or return catalog;
+stop
+@enduml

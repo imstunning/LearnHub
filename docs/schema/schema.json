@@ -1,0 +1,2591 @@
+{
+  "roles": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "code",
+        "type": "VARCHAR(24)",
+        "key": "UQ",
+        "nullable": false,
+        "default": "none",
+        "example": "explorer",
+        "description": "Allowlist explorer/admin"
+      },
+      {
+        "name": "label",
+        "type": "VARCHAR(80)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Explorer",
+        "description": "Nama tampilan"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [],
+    "indexes": []
+  },
+  "users": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "role_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:roles.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Role server; admin awal via setup privat"
+      },
+      {
+        "name": "username",
+        "type": "VARCHAR(40)",
+        "key": "UQ",
+        "nullable": false,
+        "default": "none",
+        "example": "explorer01",
+        "description": "Lowercase ASCII 3–40; trim"
+      },
+      {
+        "name": "nickname",
+        "type": "VARCHAR(40)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Bintang",
+        "description": "1–40 karakter; bukan identitas wajib"
+      },
+      {
+        "name": "password_hash",
+        "type": "VARCHAR(255)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "[hash]",
+        "description": "PHP password_hash; internal"
+      },
+      {
+        "name": "status",
+        "type": "ENUM(active,inactive,deleting)",
+        "key": "-",
+        "nullable": false,
+        "default": "active",
+        "example": "active",
+        "description": "deleting memblokir akses dan dapat diulang purge"
+      },
+      {
+        "name": "must_change_password",
+        "type": "BOOLEAN",
+        "key": "-",
+        "nullable": false,
+        "default": "true",
+        "example": "true",
+        "description": "Gate pertama/reset"
+      },
+      {
+        "name": "session_version",
+        "type": "INT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Naik saat revoke seluruh sesi"
+      },
+      {
+        "name": "onboarded_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "NULL",
+        "description": "Onboarding selesai"
+      },
+      {
+        "name": "starter_dismissed_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "NULL",
+        "description": "Skip atau completion pertama"
+      },
+      {
+        "name": "last_material_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:materials.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1",
+        "description": "Terakhir dibuka global; boleh null"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [],
+    "indexes": [
+      [
+        "role_id",
+        "status"
+      ]
+    ]
+  },
+  "categories": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "name",
+        "type": "VARCHAR(80)",
+        "key": "UQ",
+        "nullable": false,
+        "default": "none",
+        "example": "Teknologi",
+        "description": "Nama unik case-insensitive"
+      },
+      {
+        "name": "slug",
+        "type": "VARCHAR(80)",
+        "key": "UQ",
+        "nullable": false,
+        "default": "none",
+        "example": "teknologi",
+        "description": "Slug stabil"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [],
+    "indexes": []
+  },
+  "assets": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "content_id",
+        "type": "VARCHAR(64)",
+        "key": "UQ",
+        "nullable": false,
+        "default": "none",
+        "example": "ASSET-C01",
+        "description": "ID stabil; uppercase ASCII, immutable"
+      },
+      {
+        "name": "name",
+        "type": "VARCHAR(120)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "coding-c01-robot-instruction",
+        "description": "Nama aset"
+      },
+      {
+        "name": "filename",
+        "type": "VARCHAR(160)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "world-coding.svg",
+        "description": "Nama rencana, basename aman"
+      },
+      {
+        "name": "alt_text",
+        "type": "VARCHAR(500)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Robot pada jalur kotak",
+        "description": "Wajib jika ilustratif; dekoratif dapat alt kosong sesuai konteks"
+      },
+      {
+        "name": "related_ref",
+        "type": "VARCHAR(64)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "LES-C01",
+        "description": "Referensi brief, bukan FK polymorphic; validasi saat seed"
+      },
+      {
+        "name": "brief_json",
+        "type": "JSON",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "{\"format\":\"SVG\"}",
+        "description": "Purpose, description, composition, required_text, format, priority, reusability"
+      },
+      {
+        "name": "storage_key",
+        "type": "VARCHAR(255)",
+        "key": "UQ",
+        "nullable": true,
+        "default": "NULL",
+        "example": "illustrations/abc.png",
+        "description": "File nyata opsional; key internal aman"
+      },
+      {
+        "name": "mime_type",
+        "type": "VARCHAR(100)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "image/png",
+        "description": "Hanya jika file tersedia"
+      },
+      {
+        "name": "byte_size",
+        "type": "INT UNSIGNED",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1234",
+        "description": "Ukuran file aktual"
+      },
+      {
+        "name": "readiness",
+        "type": "ENUM(planned,ready)",
+        "key": "-",
+        "nullable": false,
+        "default": "planned",
+        "example": "planned",
+        "description": "Ready hanya setelah file valid"
+      },
+      {
+        "name": "publication_status",
+        "type": "ENUM(draft,published,archived)",
+        "key": "-",
+        "nullable": false,
+        "default": "draft",
+        "example": "published",
+        "description": "Status lokal; chain parent berlaku"
+      },
+      {
+        "name": "display_order",
+        "type": "SMALLINT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Urutan positif"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [],
+    "indexes": [
+      [
+        "readiness",
+        "publication_status"
+      ]
+    ]
+  },
+  "learning_worlds": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "content_id",
+        "type": "VARCHAR(64)",
+        "key": "UQ",
+        "nullable": false,
+        "default": "none",
+        "example": "WORLD-CODING",
+        "description": "ID stabil; uppercase ASCII, immutable"
+      },
+      {
+        "name": "category_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:categories.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Kategori wajib"
+      },
+      {
+        "name": "name",
+        "type": "VARCHAR(120)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Coding Adventure",
+        "description": "Nama world"
+      },
+      {
+        "name": "display_title",
+        "type": "VARCHAR(120)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Petualangan Coding",
+        "description": "Judul UI"
+      },
+      {
+        "name": "tagline",
+        "type": "VARCHAR(200)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Satu langkah",
+        "description": "Tagline"
+      },
+      {
+        "name": "short_description",
+        "type": "VARCHAR(500)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Belajar logika",
+        "description": "Card"
+      },
+      {
+        "name": "full_description",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Jelajahi instruksi",
+        "description": "Detail"
+      },
+      {
+        "name": "accent_color",
+        "type": "CHAR(7)",
+        "key": "-",
+        "nullable": false,
+        "default": "#7864DB",
+        "example": "#7864DB",
+        "description": "Hex #RRGGBB"
+      },
+      {
+        "name": "asset_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:assets.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1",
+        "description": "Ilustrasi"
+      },
+      {
+        "name": "metadata_json",
+        "type": "JSON",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "{\"objectives\":[]}",
+        "description": "Tujuan, level, durasi, outcome, konsep visual dan rationale"
+      },
+      {
+        "name": "starter_json",
+        "type": "JSON",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "{\"id\":\"START-C\"}",
+        "description": "Referensi lesson/activity stabil, copy starter dan status; bukan engine baru"
+      },
+      {
+        "name": "publication_status",
+        "type": "ENUM(draft,published,archived)",
+        "key": "-",
+        "nullable": false,
+        "default": "draft",
+        "example": "published",
+        "description": "Status lokal; chain parent berlaku"
+      },
+      {
+        "name": "display_order",
+        "type": "SMALLINT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Urutan positif"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "display_order"
+      ]
+    ],
+    "indexes": [
+      [
+        "category_id",
+        "publication_status"
+      ]
+    ]
+  },
+  "modules": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "content_id",
+        "type": "VARCHAR(64)",
+        "key": "UQ",
+        "nullable": false,
+        "default": "none",
+        "example": "MOD-C01",
+        "description": "ID stabil; uppercase ASCII, immutable"
+      },
+      {
+        "name": "world_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:learning_worlds.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Parent world"
+      },
+      {
+        "name": "title",
+        "type": "VARCHAR(160)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Cara Komputer Bekerja",
+        "description": "Judul"
+      },
+      {
+        "name": "description",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Dua penemuan",
+        "description": "Deskripsi"
+      },
+      {
+        "name": "asset_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:assets.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1",
+        "description": "Ilustrasi"
+      },
+      {
+        "name": "publication_status",
+        "type": "ENUM(draft,published,archived)",
+        "key": "-",
+        "nullable": false,
+        "default": "draft",
+        "example": "published",
+        "description": "Status lokal; chain parent berlaku"
+      },
+      {
+        "name": "display_order",
+        "type": "SMALLINT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Urutan positif"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "world_id",
+        "display_order"
+      ]
+    ],
+    "indexes": [
+      [
+        "world_id",
+        "publication_status",
+        "display_order"
+      ]
+    ]
+  },
+  "materials": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "content_id",
+        "type": "VARCHAR(64)",
+        "key": "UQ",
+        "nullable": false,
+        "default": "none",
+        "example": "LES-C01",
+        "description": "ID stabil; uppercase ASCII, immutable"
+      },
+      {
+        "name": "module_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:modules.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Parent module"
+      },
+      {
+        "name": "title",
+        "type": "VARCHAR(160)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Instruksi komputer",
+        "description": "Judul"
+      },
+      {
+        "name": "objective",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Memilih instruksi",
+        "description": "Tujuan"
+      },
+      {
+        "name": "core_concept",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Instruksi jelas",
+        "description": "Satu konsep"
+      },
+      {
+        "name": "duration_min",
+        "type": "TINYINT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "5",
+        "example": "5",
+        "description": "Estimasi bukan timer"
+      },
+      {
+        "name": "duration_max",
+        "type": "TINYINT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "10",
+        "example": "10",
+        "description": ">= min"
+      },
+      {
+        "name": "asset_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:assets.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1",
+        "description": "Ilustrasi"
+      },
+      {
+        "name": "stages_json",
+        "type": "JSON",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "[{\"order\":1}]",
+        "description": "7 stage allowlist; referensi content ID, bukan kunci formal"
+      },
+      {
+        "name": "metadata_json",
+        "type": "JSON",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "{\"language\":\"id\"}",
+        "description": "Source, metadata admin, prerequisite refs, backend notes"
+      },
+      {
+        "name": "attachment_key",
+        "type": "VARCHAR(255)",
+        "key": "UQ",
+        "nullable": true,
+        "default": "NULL",
+        "example": "materials/abc.pdf",
+        "description": "Private; satu lampiran"
+      },
+      {
+        "name": "attachment_mime",
+        "type": "VARCHAR(100)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "application/pdf",
+        "description": "Nullable bersama key"
+      },
+      {
+        "name": "attachment_size",
+        "type": "INT UNSIGNED",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1200",
+        "description": "<=5242880"
+      },
+      {
+        "name": "attachment_label",
+        "type": "VARCHAR(160)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "Materi.pdf",
+        "description": "Nama tampilan aman"
+      },
+      {
+        "name": "version",
+        "type": "INT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Optimistic locking perubahan lesson"
+      },
+      {
+        "name": "publication_status",
+        "type": "ENUM(draft,published,archived)",
+        "key": "-",
+        "nullable": false,
+        "default": "draft",
+        "example": "published",
+        "description": "Status lokal; chain parent berlaku"
+      },
+      {
+        "name": "display_order",
+        "type": "SMALLINT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Urutan positif"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "module_id",
+        "display_order"
+      ]
+    ],
+    "indexes": [
+      [
+        "module_id",
+        "publication_status",
+        "display_order"
+      ]
+    ]
+  },
+  "enrollments": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "user_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:users.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Explorer pemilik"
+      },
+      {
+        "name": "world_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:learning_worlds.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "World"
+      },
+      {
+        "name": "last_material_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:materials.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1",
+        "description": "Lesson terakhir di world; validasi chain"
+      },
+      {
+        "name": "last_opened_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "NULL",
+        "description": "UTC waktu akses"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "user_id",
+        "world_id"
+      ]
+    ],
+    "indexes": [
+      [
+        "user_id",
+        "last_opened_at"
+      ]
+    ]
+  },
+  "questions": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "content_id",
+        "type": "VARCHAR(64)",
+        "key": "UQ",
+        "nullable": false,
+        "default": "none",
+        "example": "Q-C01-01",
+        "description": "ID stabil; uppercase ASCII, immutable"
+      },
+      {
+        "name": "material_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:materials.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1",
+        "description": "Wajib untuk practice; quiz-only bisa null"
+      },
+      {
+        "name": "world_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:learning_worlds.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "World scope; jika material ada harus sama"
+      },
+      {
+        "name": "usage",
+        "type": "ENUM(practice,quiz,both)",
+        "key": "-",
+        "nullable": false,
+        "default": "practice",
+        "example": "practice",
+        "description": "Pemilihan bank"
+      },
+      {
+        "name": "text",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Perintah mana?",
+        "description": "Pertanyaan"
+      },
+      {
+        "name": "explanation",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Maju satu langkah",
+        "description": "Internal sebelum formal submit"
+      },
+      {
+        "name": "difficulty",
+        "type": "VARCHAR(32)",
+        "key": "-",
+        "nullable": false,
+        "default": "dasar",
+        "example": "dasar",
+        "description": "Allowlist dasar/menengah atau label yang disetujui"
+      },
+      {
+        "name": "learning_objective",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Memilih instruksi",
+        "description": "Tujuan"
+      },
+      {
+        "name": "version",
+        "type": "INT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Naik saat soal/opsi berubah"
+      },
+      {
+        "name": "publication_status",
+        "type": "ENUM(draft,published,archived)",
+        "key": "-",
+        "nullable": false,
+        "default": "draft",
+        "example": "published",
+        "description": "Status lokal; chain parent berlaku"
+      },
+      {
+        "name": "display_order",
+        "type": "SMALLINT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Urutan positif"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      },
+      {
+        "name": "visual_mode",
+        "type": "ENUM(text,image,image_label)",
+        "key": "-",
+        "nullable": false,
+        "default": "text",
+        "example": "image",
+        "description": "Mode pilihan jawaban"
+      },
+      {
+        "name": "prompt_asset_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:assets.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1",
+        "description": "Ilustrasi prompt"
+      },
+      {
+        "name": "prompt_alt_text",
+        "type": "VARCHAR(500)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "Pensil ungu",
+        "description": "Alt sesuai konteks pertanyaan"
+      }
+    ],
+    "unique": [],
+    "indexes": [
+      [
+        "material_id",
+        "usage",
+        "publication_status"
+      ],
+      [
+        "world_id",
+        "publication_status"
+      ]
+    ]
+  },
+  "question_options": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "content_id",
+        "type": "VARCHAR(64)",
+        "key": "UQ",
+        "nullable": false,
+        "default": "none",
+        "example": "Q-C01-01-A",
+        "description": "ID stabil"
+      },
+      {
+        "name": "question_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:questions.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Parent"
+      },
+      {
+        "name": "text",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Maju 1 langkah",
+        "description": "Teks opsi unik per soal"
+      },
+      {
+        "name": "is_correct",
+        "type": "BOOLEAN",
+        "key": "-",
+        "nullable": false,
+        "default": "false",
+        "example": "true",
+        "description": "Internal; tepat satu saat publish"
+      },
+      {
+        "name": "incorrect_feedback",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "Coba lagi",
+        "description": "Feedback practice salah"
+      },
+      {
+        "name": "display_order",
+        "type": "TINYINT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "1–4 ketika published"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      },
+      {
+        "name": "asset_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:assets.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1",
+        "description": "Aset opsi"
+      },
+      {
+        "name": "asset_alt_text",
+        "type": "VARCHAR(500)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "Anjing",
+        "description": "Nama aksesibel opsi"
+      }
+    ],
+    "unique": [
+      [
+        "question_id",
+        "display_order"
+      ]
+    ],
+    "indexes": [
+      [
+        "question_id",
+        "is_correct"
+      ]
+    ]
+  },
+  "quizzes": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "content_id",
+        "type": "VARCHAR(64)",
+        "key": "UQ",
+        "nullable": false,
+        "default": "none",
+        "example": "QUIZ-CODING",
+        "description": "ID stabil; uppercase ASCII, immutable"
+      },
+      {
+        "name": "world_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:learning_worlds.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "World"
+      },
+      {
+        "name": "title",
+        "type": "VARCHAR(160)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Coding Adventure Quiz",
+        "description": "Judul"
+      },
+      {
+        "name": "description",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Lima soal",
+        "description": "Deskripsi"
+      },
+      {
+        "name": "instructions",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Pilih jawaban",
+        "description": "Instruksi"
+      },
+      {
+        "name": "metadata_json",
+        "type": "JSON",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "{\"max_score\":100}",
+        "description": "Learning objectives dan scoring description"
+      },
+      {
+        "name": "version",
+        "type": "INT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Naik bila daftar/definisi berubah"
+      },
+      {
+        "name": "publication_status",
+        "type": "ENUM(draft,published,archived)",
+        "key": "-",
+        "nullable": false,
+        "default": "draft",
+        "example": "published",
+        "description": "Status lokal; chain parent berlaku"
+      },
+      {
+        "name": "display_order",
+        "type": "SMALLINT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Urutan positif"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "world_id",
+        "display_order"
+      ]
+    ],
+    "indexes": [
+      [
+        "world_id",
+        "publication_status"
+      ]
+    ]
+  },
+  "quiz_questions": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "quiz_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:quizzes.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Quiz"
+      },
+      {
+        "name": "question_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:questions.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Soal eligible"
+      },
+      {
+        "name": "position",
+        "type": "SMALLINT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Urutan unik"
+      },
+      {
+        "name": "weight",
+        "type": "DECIMAL(7,4)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "20.0000",
+        "description": "Bobot informatif setara 100/n; grading dari jumlah benar/n"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "quiz_id",
+        "question_id"
+      ],
+      [
+        "quiz_id",
+        "position"
+      ]
+    ],
+    "indexes": [
+      [
+        "question_id"
+      ]
+    ]
+  },
+  "quiz_attempts": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "user_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:users.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Pemilik"
+      },
+      {
+        "name": "quiz_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:quizzes.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Quiz asal"
+      },
+      {
+        "name": "status",
+        "type": "ENUM(in_progress,submitted)",
+        "key": "-",
+        "nullable": false,
+        "default": "in_progress",
+        "example": "in_progress",
+        "description": "Final tidak dapat diubah"
+      },
+      {
+        "name": "active_guard",
+        "type": "TINYINT UNSIGNED",
+        "key": "generated",
+        "nullable": true,
+        "default": "derived",
+        "example": "1",
+        "description": "1 jika in_progress, NULL jika submitted"
+      },
+      {
+        "name": "snapshot_json",
+        "type": "JSON",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "{\"questions\":[]}",
+        "description": "Teks, opsi teracak, kunci, penjelasan, label; private immutable"
+      },
+      {
+        "name": "started_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu start"
+      },
+      {
+        "name": "submitted_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "NULL",
+        "description": "Waktu submit"
+      },
+      {
+        "name": "score",
+        "type": "DECIMAL(5,2)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "60.00",
+        "description": "0–100 hanya submitted"
+      },
+      {
+        "name": "version",
+        "type": "INT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Revision autosave/submit"
+      },
+      {
+        "name": "start_key",
+        "type": "CHAR(36)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "UUID",
+        "description": "Idempotency start/retake per user"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "user_id",
+        "quiz_id",
+        "active_guard"
+      ],
+      [
+        "user_id",
+        "start_key"
+      ]
+    ],
+    "indexes": [
+      [
+        "quiz_id",
+        "status",
+        "submitted_at"
+      ],
+      [
+        "user_id",
+        "status"
+      ]
+    ]
+  },
+  "quiz_answers": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "attempt_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:quiz_attempts.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Attempt"
+      },
+      {
+        "name": "snapshot_question_id",
+        "type": "VARCHAR(64)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "QF-C01-01",
+        "description": "ID dalam snapshot; bukan FK bank aktif"
+      },
+      {
+        "name": "selected_option_id",
+        "type": "VARCHAR(64)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "QF-C01-01-A",
+        "description": "ID opsi milik snapshot; null kosong"
+      },
+      {
+        "name": "is_correct",
+        "type": "BOOLEAN",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "true",
+        "description": "Diisi saat submit saja"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "attempt_id",
+        "snapshot_question_id"
+      ]
+    ],
+    "indexes": []
+  },
+  "assignments": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "content_id",
+        "type": "VARCHAR(64)",
+        "key": "UQ",
+        "nullable": false,
+        "default": "none",
+        "example": "ASG-CODING",
+        "description": "ID stabil; uppercase ASCII, immutable"
+      },
+      {
+        "name": "world_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:learning_worlds.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "World"
+      },
+      {
+        "name": "title",
+        "type": "VARCHAR(160)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Petunjuk Robot",
+        "description": "Judul"
+      },
+      {
+        "name": "description",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Buat algoritma",
+        "description": "Deskripsi"
+      },
+      {
+        "name": "content_json",
+        "type": "JSON",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "{\"rubric\":[]}",
+        "description": "Instruksi, tujuan, format, rubrik, contoh, feedback dan safety"
+      },
+      {
+        "name": "version",
+        "type": "INT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Versi definisi"
+      },
+      {
+        "name": "publication_status",
+        "type": "ENUM(draft,published,archived)",
+        "key": "-",
+        "nullable": false,
+        "default": "draft",
+        "example": "published",
+        "description": "Status lokal; chain parent berlaku"
+      },
+      {
+        "name": "display_order",
+        "type": "SMALLINT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Urutan positif"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "world_id",
+        "display_order"
+      ]
+    ],
+    "indexes": [
+      [
+        "world_id",
+        "publication_status"
+      ]
+    ]
+  },
+  "submissions": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "user_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:users.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Pemilik"
+      },
+      {
+        "name": "assignment_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:assignments.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Tugas"
+      },
+      {
+        "name": "status",
+        "type": "ENUM(submitted,graded,reopened)",
+        "key": "-",
+        "nullable": false,
+        "default": "submitted",
+        "example": "submitted",
+        "description": "Tidak ada row sebelum kirim"
+      },
+      {
+        "name": "active_revision_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:submission_revisions.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1",
+        "description": "Versi jawaban aktif; null saat pembuatan transaksi saja atau reopened"
+      },
+      {
+        "name": "active_grade_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:submission_revisions.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "2",
+        "description": "Event grade aktif hanya graded"
+      },
+      {
+        "name": "version",
+        "type": "INT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Optimistic locking"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "user_id",
+        "assignment_id"
+      ]
+    ],
+    "indexes": [
+      [
+        "assignment_id",
+        "status"
+      ]
+    ]
+  },
+  "submission_revisions": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "submission_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:submissions.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Induk"
+      },
+      {
+        "name": "sequence_no",
+        "type": "INT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Urutan event"
+      },
+      {
+        "name": "kind",
+        "type": "ENUM(answer,grade,reopen)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "answer",
+        "description": "Jenis event"
+      },
+      {
+        "name": "actor_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:users.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1",
+        "description": "Pemilik atau admin; null jika admin dihapus"
+      },
+      {
+        "name": "answer_revision_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:submission_revisions.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1",
+        "description": "Grade/reopen menunjuk event answer pada induk sama"
+      },
+      {
+        "name": "answer_text",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "Buka tas",
+        "description": "Jawaban teks max 5000 karakter"
+      },
+      {
+        "name": "file_key",
+        "type": "VARCHAR(255)",
+        "key": "UQ",
+        "nullable": true,
+        "default": "NULL",
+        "example": "submissions/abc.pdf",
+        "description": "Private satu file per answer"
+      },
+      {
+        "name": "file_mime",
+        "type": "VARCHAR(100)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "application/pdf",
+        "description": "Tipe valid"
+      },
+      {
+        "name": "file_size",
+        "type": "INT UNSIGNED",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1024",
+        "description": "<=5242880"
+      },
+      {
+        "name": "file_label",
+        "type": "VARCHAR(160)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "Jawaban.pdf",
+        "description": "Nama aman"
+      },
+      {
+        "name": "assignment_snapshot",
+        "type": "JSON",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "{\"rubric\":[]}",
+        "description": "Saat answer; definisi dan rubrik versi aktif"
+      },
+      {
+        "name": "score",
+        "type": "DECIMAL(5,2)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "80.00",
+        "description": "Grade saja 0–100"
+      },
+      {
+        "name": "rubric_scores",
+        "type": "JSON",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "[30,35,10,5]",
+        "description": "Grade saja; sesuai snapshot dan total"
+      },
+      {
+        "name": "feedback",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "Langkah jelas",
+        "description": "Grade saja; konstruktif"
+      },
+      {
+        "name": "reason",
+        "type": "VARCHAR(500)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "Revisi urutan",
+        "description": "Reopen atau koreksi grade wajib"
+      },
+      {
+        "name": "request_key",
+        "type": "CHAR(36)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "UUID",
+        "description": "Idempotency event"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu event immutable"
+      }
+    ],
+    "unique": [
+      [
+        "submission_id",
+        "sequence_no"
+      ],
+      [
+        "submission_id",
+        "request_key"
+      ]
+    ],
+    "indexes": [
+      [
+        "submission_id",
+        "kind"
+      ]
+    ]
+  },
+  "learning_progress": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "user_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:users.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Explorer"
+      },
+      {
+        "name": "material_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:materials.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Lesson stabil"
+      },
+      {
+        "name": "completed_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Completion pertama; tidak di-reset"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "user_id",
+        "material_id"
+      ]
+    ],
+    "indexes": [
+      [
+        "material_id",
+        "completed_at"
+      ]
+    ]
+  },
+  "interest_events": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "user_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:users.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Pemilik"
+      },
+      {
+        "name": "world_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:learning_worlds.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "World scope"
+      },
+      {
+        "name": "material_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:materials.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1",
+        "description": "Null untuk direct; cocok world untuk feedback"
+      },
+      {
+        "name": "kind",
+        "type": "ENUM(preference,feedback)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "feedback",
+        "description": "Jenis sinyal"
+      },
+      {
+        "name": "target_guard",
+        "type": "BIGINT UNSIGNED",
+        "key": "generated",
+        "nullable": false,
+        "default": "derived",
+        "example": "1",
+        "description": "COALESCE(material_id,0)"
+      },
+      {
+        "name": "value",
+        "type": "ENUM(want_try,love,like,not_interested)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "love",
+        "description": "Allowlist sesuai kind"
+      },
+      {
+        "name": "signal_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu pilihan terbaru"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "user_id",
+        "world_id",
+        "kind",
+        "target_guard"
+      ]
+    ],
+    "indexes": [
+      [
+        "user_id",
+        "world_id",
+        "signal_at"
+      ]
+    ]
+  },
+  "flashcards": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "content_id",
+        "type": "VARCHAR(64)",
+        "key": "UQ",
+        "nullable": false,
+        "default": "none",
+        "example": "FC-C01-01",
+        "description": "ID stabil; uppercase ASCII, immutable"
+      },
+      {
+        "name": "material_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:materials.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Lesson"
+      },
+      {
+        "name": "front",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Hello",
+        "description": "Teks depan"
+      },
+      {
+        "name": "back",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Halo",
+        "description": "Teks belakang"
+      },
+      {
+        "name": "asset_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:assets.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1",
+        "description": "Ilustrasi opsional"
+      },
+      {
+        "name": "illustration_description",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "Panel visual",
+        "description": "Brief"
+      },
+      {
+        "name": "learning_objective",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Mengenal sapaan",
+        "description": "Tujuan"
+      },
+      {
+        "name": "publication_status",
+        "type": "ENUM(draft,published,archived)",
+        "key": "-",
+        "nullable": false,
+        "default": "draft",
+        "example": "published",
+        "description": "Status lokal; chain parent berlaku"
+      },
+      {
+        "name": "display_order",
+        "type": "SMALLINT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Urutan positif"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "material_id",
+        "display_order"
+      ]
+    ],
+    "indexes": [
+      [
+        "material_id",
+        "publication_status"
+      ]
+    ]
+  },
+  "challenges": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "content_id",
+        "type": "VARCHAR(64)",
+        "key": "UQ",
+        "nullable": false,
+        "default": "none",
+        "example": "CH-C02-01",
+        "description": "ID stabil; uppercase ASCII, immutable"
+      },
+      {
+        "name": "material_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:materials.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Lesson"
+      },
+      {
+        "name": "name",
+        "type": "VARCHAR(160)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Temukan pasangan",
+        "description": "Judul"
+      },
+      {
+        "name": "type",
+        "type": "ENUM(matching,ordering,grid)",
+        "key": "-",
+        "nullable": false,
+        "default": "matching",
+        "example": "matching",
+        "description": "P0 matching saja"
+      },
+      {
+        "name": "learning_objective",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Mencocokkan",
+        "description": "Tujuan"
+      },
+      {
+        "name": "instructions",
+        "type": "TEXT",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "Pilih pasangan",
+        "description": "Instruksi"
+      },
+      {
+        "name": "payload_json",
+        "type": "JSON",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "{\"left_items\":[],\"correct_pairs\":[]}",
+        "description": "Items, pairs dan feedback; internal key"
+      },
+      {
+        "name": "asset_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:assets.id",
+        "nullable": true,
+        "default": "NULL",
+        "example": "1",
+        "description": "Ilustrasi"
+      },
+      {
+        "name": "version",
+        "type": "INT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Naik tiap konfigurasi berubah"
+      },
+      {
+        "name": "publication_status",
+        "type": "ENUM(draft,published,archived)",
+        "key": "-",
+        "nullable": false,
+        "default": "draft",
+        "example": "published",
+        "description": "Status lokal; chain parent berlaku"
+      },
+      {
+        "name": "display_order",
+        "type": "SMALLINT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Urutan positif"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "material_id",
+        "display_order"
+      ]
+    ],
+    "indexes": [
+      [
+        "material_id",
+        "publication_status"
+      ]
+    ]
+  },
+  "challenge_attempts": {
+    "columns": [
+      {
+        "name": "id",
+        "type": "BIGINT UNSIGNED",
+        "key": "PK",
+        "nullable": false,
+        "default": "AUTO",
+        "example": "1",
+        "description": "Surrogate identity"
+      },
+      {
+        "name": "user_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:users.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Explorer"
+      },
+      {
+        "name": "challenge_id",
+        "type": "BIGINT UNSIGNED",
+        "key": "FK:challenges.id",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Challenge"
+      },
+      {
+        "name": "challenge_version",
+        "type": "INT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "1",
+        "description": "Versi saat start"
+      },
+      {
+        "name": "snapshot_json",
+        "type": "JSON",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "{\"pairs\":[]}",
+        "description": "Ringkasan konfigurasi internal"
+      },
+      {
+        "name": "matched_json",
+        "type": "JSON",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "[]",
+        "description": "Pasangan tervalidasi; unik"
+      },
+      {
+        "name": "status",
+        "type": "ENUM(in_progress,completed,stale)",
+        "key": "-",
+        "nullable": false,
+        "default": "in_progress",
+        "example": "in_progress",
+        "description": "Stale jika versi berubah"
+      },
+      {
+        "name": "start_key",
+        "type": "CHAR(36)",
+        "key": "-",
+        "nullable": false,
+        "default": "none",
+        "example": "UUID",
+        "description": "Idempotency start"
+      },
+      {
+        "name": "version",
+        "type": "INT UNSIGNED",
+        "key": "-",
+        "nullable": false,
+        "default": "1",
+        "example": "1",
+        "description": "Revision mutation"
+      },
+      {
+        "name": "completed_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": true,
+        "default": "NULL",
+        "example": "NULL",
+        "description": "Selesai semua pasangan"
+      },
+      {
+        "name": "created_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu dibuat"
+      },
+      {
+        "name": "updated_at",
+        "type": "DATETIME(6)",
+        "key": "-",
+        "nullable": false,
+        "default": "UTC now",
+        "example": "2026-12-15 00:00:00",
+        "description": "Waktu perubahan"
+      }
+    ],
+    "unique": [
+      [
+        "user_id",
+        "start_key"
+      ]
+    ],
+    "indexes": [
+      [
+        "user_id",
+        "challenge_id",
+        "status"
+      ]
+    ]
+  }
+}

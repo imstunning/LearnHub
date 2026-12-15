@@ -1,0 +1,7 @@
+stateDiagram-v2
+ [*] --> Submitted: first answer
+ Submitted --> Submitted: append revision
+ Submitted --> Graded: append grade
+ Graded --> Graded: correction with reason
+ Graded --> Reopened: append reason
+ Reopened --> Submitted: new answer

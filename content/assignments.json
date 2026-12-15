@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ASG-CODING",
+    "world_id": "WORLD-CODING",
+    "title": "Petunjuk untuk robot perpustakaan",
+    "description": "Buat algoritma untuk robot fiktif yang hendak memasukkan buku ke tas virtual.",
+    "learning_objective": "Menulis langkah yang jelas, berurutan, dan aturan kondisi sederhana.",
+    "step_by_step": [
+      "Bayangkan tas tertutup dan buku di meja.",
+      "Tulis tiga instruksi berurutan agar buku masuk ke tas yang tertutup.",
+      "Tambahkan satu aturan jika tas terkunci, maka robot menunggu; jika tidak terkunci, maka robot boleh mulai.",
+      "Periksa apakah robot bisa mengikuti petunjuk tanpa menebak."
+    ],
+    "expected_deliverable": "Tiga langkah dan satu aturan jika–maka dengan alternatif; boleh teks atau diagram berlabel.",
+    "submission_format": {
+      "text": "Tulis langsung pada kolom jawaban.",
+      "file": "Satu PDF, JPEG, atau PNG; maksimal 5 MB (usulan PRD). Gambar boleh berupa ilustrasi buatan sendiri tanpa data pribadi."
+    },
+    "example_answer": "Jika tas terkunci, tunggu; jika tidak terkunci, mulai. 1. Buka tas. 2. Masukkan buku. 3. Tutup tas.",
+    "rubric": [
+      {
+        "criterion": "Kejelasan instruksi",
+        "max_points": 30,
+        "full_credit": "Tiga instruksi menyebut tindakan jelas.",
+        "partial_credit": "15: sebagian jelas.",
+        "zero_credit": "0: tidak ada instruksi yang dapat dipahami."
+      },
+      {
+        "criterion": "Urutan algoritma",
+        "max_points": 35,
+        "full_credit": "Urutan mencapai tujuan.",
+        "partial_credit": "18: satu langkah salah/hilang.",
+        "zero_credit": "0: tidak ada urutan yang relevan."
+      },
+      {
+        "criterion": "Kondisi dan aksi",
+        "max_points": 25,
+        "full_credit": "Kondisi dan dua aksi sesuai.",
+        "partial_credit": "12: kondisi atau satu aksi saja sesuai.",
+        "zero_credit": "0: tidak ada aturan yang sesuai."
+      },
+      {
+        "criterion": "Keterbacaan",
+        "max_points": 10,
+        "full_credit": "Langkah dapat diikuti.",
+        "partial_credit": "5: perlu sedikit penjelasan.",
+        "zero_credit": "0: tidak dapat dibaca."
+      }
+    ],
+    "feedback_examples": [
+      "Langkahmu sudah berurutan dengan jelas.",
+      "Coba periksa apakah tas sudah dibuka sebelum buku masuk."
+    ],
+    "safety_privacy": "Gunakan tokoh atau benda fiktif. Jangan menyertakan nama lengkap, wajah, alamat, lokasi, informasi sekolah atau kontak. Tidak wajib melakukan aktivitas fisik; jawaban teks sudah cukup. Nilai bukan label bakat.",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "ASG-ENGLISH",
+    "world_id": "WORLD-ENGLISH",
+    "title": "Kartu cerita lima kata",
+    "description": "Buat lima baris kosakata atau kartu mini dalam bahasa Inggris.",
+    "learning_objective": "Menggunakan kosakata yang telah dipelajari dalam konteks sederhana.",
+    "step_by_step": [
+      "Pilih satu sapaan, satu warna, satu hewan, dan dua kata kerja dari lesson.",
+      "Tulis masing-masing kata atau ungkapan Inggris dengan arti Indonesia.",
+      "Buat satu kalimat contoh dari lesson menggunakan salah satu kata (misalnya I read.).",
+      "Boleh menambahkan gambar fiktif, tetapi tidak wajib."
+    ],
+    "expected_deliverable": "Lima pasangan kata/arti dan satu kalimat sederhana.",
+    "submission_format": {
+      "text": "Tulis langsung pada kolom jawaban.",
+      "file": "Satu PDF, JPEG, atau PNG; maksimal 5 MB (usulan PRD). Gambar boleh berupa ilustrasi buatan sendiri tanpa data pribadi."
+    },
+    "example_answer": "Hello = halo; blue = biru; cat = kucing; read = membaca; sleep = tidur. Kalimat: I read.",
+    "rubric": [
+      {
+        "criterion": "Lima pasangan kosakata",
+        "max_points": 60,
+        "full_credit": "12 poin untuk setiap pasangan yang benar.",
+        "partial_credit": "Jumlah pasangan benar × 12.",
+        "zero_credit": "0 jika tidak ada pasangan benar."
+      },
+      {
+        "criterion": "Kategori yang diminta",
+        "max_points": 20,
+        "full_credit": "Empat kategori hadir; dua kata kerja.",
+        "partial_credit": "4 poin per slot kategori yang terpenuhi (maksimal 20).",
+        "zero_credit": "0 jika tidak ada kategori sesuai."
+      },
+      {
+        "criterion": "Kalimat sederhana",
+        "max_points": 15,
+        "full_credit": "Kalimat dapat dipahami dan memakai kata lesson.",
+        "partial_credit": "8: makna dapat dipahami tetapi ada kesalahan kecil.",
+        "zero_credit": "0: tidak ada kalimat relevan."
+      },
+      {
+        "criterion": "Keterbacaan",
+        "max_points": 5,
+        "full_credit": "Semua dapat dibaca.",
+        "partial_credit": "3: sebagian dapat dibaca.",
+        "zero_credit": "0: tidak dapat dibaca."
+      }
+    ],
+    "feedback_examples": [
+      "Kata dan artinya sudah cocok.",
+      "Coba lihat lagi perbedaan read dan write."
+    ],
+    "safety_privacy": "Gunakan tokoh atau benda fiktif. Jangan menyertakan nama lengkap, wajah, alamat, lokasi, informasi sekolah atau kontak. Tidak wajib melakukan aktivitas fisik; jawaban teks sudah cukup. Nilai bukan label bakat.",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "ASG-SCIENCE",
+    "world_id": "WORLD-SCIENCE",
+    "title": "Peta tiga wujud air",
+    "description": "Buat peta mini perubahan wujud air menggunakan contoh ilustrasi, bukan eksperimen.",
+    "learning_objective": "Menghubungkan tiga wujud air dengan empat perubahan wujud yang tepat.",
+    "step_by_step": [
+      "Tulis tiga wujud air: padat, cair, gas.",
+      "Tulis atau gambar empat panah perubahan: mencair, membeku, menguap, mengembun.",
+      "Tambahkan satu contoh sehari-hari untuk dua perubahan pilihanmu.",
+      "Gunakan kata-kata sendiri; tidak perlu memanaskan air atau menyentuh benda panas."
+    ],
+    "expected_deliverable": "Tiga wujud, empat perubahan berarah, dan dua contoh yang benar.",
+    "submission_format": {
+      "text": "Tulis langsung pada kolom jawaban.",
+      "file": "Satu PDF, JPEG, atau PNG; maksimal 5 MB (usulan PRD). Gambar boleh berupa ilustrasi buatan sendiri tanpa data pribadi."
+    },
+    "example_answer": "Es (padat) → air (cair): mencair; air → es: membeku; air → uap air (gas): menguap; uap air → air: mengembun. Contoh: es mencair; kain basah mengering.",
+    "rubric": [
+      {
+        "criterion": "Tiga wujud",
+        "max_points": 15,
+        "full_credit": "5 poin per wujud benar.",
+        "partial_credit": "Jumlah wujud benar × 5.",
+        "zero_credit": "0 jika tidak ada yang benar."
+      },
+      {
+        "criterion": "Arah dan nama perubahan",
+        "max_points": 60,
+        "full_credit": "15 poin per panah benar beserta nama.",
+        "partial_credit": "Jumlah panah bernama benar × 15.",
+        "zero_credit": "0 jika tidak ada panah benar."
+      },
+      {
+        "criterion": "Contoh",
+        "max_points": 20,
+        "full_credit": "10 poin per contoh benar.",
+        "partial_credit": "10 jika satu contoh benar.",
+        "zero_credit": "0 jika tidak ada contoh benar."
+      },
+      {
+        "criterion": "Keterbacaan",
+        "max_points": 5,
+        "full_credit": "Teks atau diagram jelas.",
+        "partial_credit": "3: sebagian jelas.",
+        "zero_credit": "0: tidak dapat dibaca."
+      }
+    ],
+    "feedback_examples": [
+      "Arah panahmu membantu menjelaskan perubahan.",
+      "Periksa lagi apakah mengembun berarti gas menjadi cair."
+    ],
+    "safety_privacy": "Gunakan tokoh atau benda fiktif. Jangan menyertakan nama lengkap, wajah, alamat, lokasi, informasi sekolah atau kontak. Tidak wajib melakukan aktivitas fisik; jawaban teks sudah cukup. Nilai bukan label bakat.",
+    "publication_status": "published",
+    "display_order": 1
+  }
+]

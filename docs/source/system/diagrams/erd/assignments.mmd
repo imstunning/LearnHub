@@ -1,0 +1,36 @@
+erDiagram
+    users {
+        bigint id PK
+        bigint role_id FK
+        bigint last_material_id FK
+    }
+    learning_worlds {
+        bigint id PK
+        bigint category_id FK
+        bigint asset_id FK
+    }
+    assignments {
+        bigint id PK
+        bigint world_id FK
+    }
+    submissions {
+        bigint id PK
+        bigint user_id FK
+        bigint assignment_id FK
+        bigint active_revision_id FK
+        bigint active_grade_id FK
+    }
+    submission_revisions {
+        bigint id PK
+        bigint submission_id FK
+        bigint actor_id FK
+        bigint answer_revision_id FK
+    }
+    learning_worlds ||--o{ assignments : "world_id"
+    users ||--o{ submissions : "user_id"
+    assignments ||--o{ submissions : "assignment_id"
+    submission_revisions o|--o{ submissions : "active_revision_id"
+    submission_revisions o|--o{ submissions : "active_grade_id"
+    submissions ||--o{ submission_revisions : "submission_id"
+    users o|--o{ submission_revisions : "actor_id"
+    submission_revisions o|--o{ submission_revisions : "answer_revision_id"

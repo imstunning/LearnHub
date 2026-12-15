@@ -1,0 +1,21 @@
+sequenceDiagram
+ participant B as Browser
+ participant F as Routes and Filters
+ participant C as Controller
+ participant S as Domain Service
+ participant M as Model
+ participant D as MySQL
+ B->>F: POST start challenge / key
+ F->>C: Auth CSRF
+ C->>S: Validate enrollment and version
+ S->>M: Snapshot and store attempt
+ M->>D: Insert attempt transaction
+ C->>B: Safe items, attempt ID and version
+ B->>F: POST pair selection
+ F->>C: Auth CSRF
+ C->>S: Check owner and validate pair
+ S->>M: Lock attempt and current challenge
+ M->>D: Read snapshot/version, update matched set
+ D->>M: Commit or stale
+ S->>C: Feedback and count
+ C->>B: 200 or 409 reload

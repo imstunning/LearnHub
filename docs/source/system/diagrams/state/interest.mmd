@@ -1,0 +1,7 @@
+stateDiagram-v2
+ [*] --> Neutral
+ Neutral --> Effective: explicit choice
+ Effective --> Effective: edit
+ Effective --> Neutral: delete target
+ Neutral --> Neutral: skip
+ Effective --> Effective: skip

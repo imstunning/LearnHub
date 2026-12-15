@@ -1,0 +1,54 @@
+erDiagram
+    categories {
+        bigint id PK
+    }
+    assets {
+        bigint id PK
+    }
+    learning_worlds {
+        bigint id PK
+        bigint category_id FK
+        bigint asset_id FK
+    }
+    modules {
+        bigint id PK
+        bigint world_id FK
+        bigint asset_id FK
+    }
+    materials {
+        bigint id PK
+        bigint module_id FK
+        bigint asset_id FK
+    }
+    questions {
+        bigint id PK
+        bigint material_id FK
+        bigint world_id FK
+    }
+    question_options {
+        bigint id PK
+        bigint question_id FK
+    }
+    flashcards {
+        bigint id PK
+        bigint material_id FK
+        bigint asset_id FK
+    }
+    challenges {
+        bigint id PK
+        bigint material_id FK
+        bigint asset_id FK
+    }
+    categories ||--o{ learning_worlds : "category_id"
+    assets o|--o{ learning_worlds : "asset_id"
+    learning_worlds ||--o{ modules : "world_id"
+    assets o|--o{ modules : "asset_id"
+    modules ||--o{ materials : "module_id"
+    assets o|--o{ materials : "asset_id"
+    materials o|--o{ questions : "material_id"
+    learning_worlds ||--o{ questions : "world_id"
+    questions ||--o{ question_options : "question_id"
+    materials ||--o{ flashcards : "material_id"
+    assets o|--o{ flashcards : "asset_id"
+    materials ||--o{ challenges : "material_id"
+    assets o|--o{ challenges : "asset_id"

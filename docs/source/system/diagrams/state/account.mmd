@@ -1,0 +1,13 @@
+stateDiagram-v2
+ [*] --> MustChange: admin creates
+ MustChange --> Active: change password / revoke
+ Active --> MustChange: admin reset
+ Active --> Active: change password / revoke
+ MustChange --> Inactive: deactivate
+ Active --> Inactive: deactivate
+ Inactive --> MustChange: reactivate and reset
+ Active --> Deleting: confirmed deletion
+ MustChange --> Deleting: confirmed deletion
+ Inactive --> Deleting: confirmed deletion
+ Deleting --> Deleting: retry cleanup
+ Deleting --> [*]: purge complete

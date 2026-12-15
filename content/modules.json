@@ -1,0 +1,80 @@
+[
+  {
+    "id": "MOD-C01",
+    "world_id": "WORLD-CODING",
+    "title": "Cara Komputer Bekerja",
+    "description": "Dua penemuan: Cara Komputer Bekerja.",
+    "lesson_ids": [
+      "LES-C01",
+      "LES-C02"
+    ],
+    "asset_id": "ASSET-MOD-C01",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "MOD-C02",
+    "world_id": "WORLD-CODING",
+    "title": "Logika Dasar",
+    "description": "Dua penemuan: Logika Dasar.",
+    "lesson_ids": [
+      "LES-C03",
+      "LES-C04"
+    ],
+    "asset_id": "ASSET-MOD-C02",
+    "publication_status": "published",
+    "display_order": 2
+  },
+  {
+    "id": "MOD-E01",
+    "world_id": "WORLD-ENGLISH",
+    "title": "Hello, World!",
+    "description": "Dua penemuan: Hello, World!.",
+    "lesson_ids": [
+      "LES-E01",
+      "LES-E02"
+    ],
+    "asset_id": "ASSET-MOD-E01",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "MOD-E02",
+    "world_id": "WORLD-ENGLISH",
+    "title": "My Everyday World",
+    "description": "Dua penemuan: My Everyday World.",
+    "lesson_ids": [
+      "LES-E03",
+      "LES-E04"
+    ],
+    "asset_id": "ASSET-MOD-E02",
+    "publication_status": "published",
+    "display_order": 2
+  },
+  {
+    "id": "MOD-S01",
+    "world_id": "WORLD-SCIENCE",
+    "title": "Living Things",
+    "description": "Dua penemuan: Living Things.",
+    "lesson_ids": [
+      "LES-S01",
+      "LES-S02"
+    ],
+    "asset_id": "ASSET-MOD-S01",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "MOD-S02",
+    "world_id": "WORLD-SCIENCE",
+    "title": "Explore Nature",
+    "description": "Dua penemuan: Explore Nature.",
+    "lesson_ids": [
+      "LES-S03",
+      "LES-S04"
+    ],
+    "asset_id": "ASSET-MOD-S02",
+    "publication_status": "published",
+    "display_order": 2
+  }
+]

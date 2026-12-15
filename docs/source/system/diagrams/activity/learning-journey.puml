@@ -1,0 +1,17 @@
+@startuml
+start
+|Explorer|
+:Open catalog, choose world and explicit start;
+|System|
+:Validate published chain, unique enrollment;
+|Explorer|
+:Open lesson, Discover, Learn, Example;
+|System|
+:Render safe content, save opened pointer via POST;
+|Explorer|
+:Play, Quick Check, optional reflection;
+:Choose Adventure Complete;
+|System|
+:Validate version, insert unique completion, calculate progress;
+stop
+@enduml

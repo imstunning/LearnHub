@@ -1,0 +1,145 @@
+erDiagram
+    roles {
+        bigint id PK
+    }
+    users {
+        bigint id PK
+        bigint role_id FK
+        bigint last_material_id FK
+    }
+    categories {
+        bigint id PK
+    }
+    assets {
+        bigint id PK
+    }
+    learning_worlds {
+        bigint id PK
+        bigint category_id FK
+        bigint asset_id FK
+    }
+    modules {
+        bigint id PK
+        bigint world_id FK
+        bigint asset_id FK
+    }
+    materials {
+        bigint id PK
+        bigint module_id FK
+        bigint asset_id FK
+    }
+    enrollments {
+        bigint id PK
+        bigint user_id FK
+        bigint world_id FK
+        bigint last_material_id FK
+    }
+    questions {
+        bigint id PK
+        bigint material_id FK
+        bigint world_id FK
+    }
+    question_options {
+        bigint id PK
+        bigint question_id FK
+    }
+    quizzes {
+        bigint id PK
+        bigint world_id FK
+    }
+    quiz_questions {
+        bigint id PK
+        bigint quiz_id FK
+        bigint question_id FK
+    }
+    quiz_attempts {
+        bigint id PK
+        bigint user_id FK
+        bigint quiz_id FK
+    }
+    quiz_answers {
+        bigint id PK
+        bigint attempt_id FK
+    }
+    assignments {
+        bigint id PK
+        bigint world_id FK
+    }
+    submissions {
+        bigint id PK
+        bigint user_id FK
+        bigint assignment_id FK
+        bigint active_revision_id FK
+        bigint active_grade_id FK
+    }
+    submission_revisions {
+        bigint id PK
+        bigint submission_id FK
+        bigint actor_id FK
+        bigint answer_revision_id FK
+    }
+    learning_progress {
+        bigint id PK
+        bigint user_id FK
+        bigint material_id FK
+    }
+    interest_events {
+        bigint id PK
+        bigint user_id FK
+        bigint world_id FK
+        bigint material_id FK
+    }
+    flashcards {
+        bigint id PK
+        bigint material_id FK
+        bigint asset_id FK
+    }
+    challenges {
+        bigint id PK
+        bigint material_id FK
+        bigint asset_id FK
+    }
+    challenge_attempts {
+        bigint id PK
+        bigint user_id FK
+        bigint challenge_id FK
+    }
+    roles ||--o{ users : "role_id"
+    materials o|--o{ users : "last_material_id"
+    categories ||--o{ learning_worlds : "category_id"
+    assets o|--o{ learning_worlds : "asset_id"
+    learning_worlds ||--o{ modules : "world_id"
+    assets o|--o{ modules : "asset_id"
+    modules ||--o{ materials : "module_id"
+    assets o|--o{ materials : "asset_id"
+    users ||--o{ enrollments : "user_id"
+    learning_worlds ||--o{ enrollments : "world_id"
+    materials o|--o{ enrollments : "last_material_id"
+    materials o|--o{ questions : "material_id"
+    learning_worlds ||--o{ questions : "world_id"
+    questions ||--o{ question_options : "question_id"
+    learning_worlds ||--o{ quizzes : "world_id"
+    quizzes ||--o{ quiz_questions : "quiz_id"
+    questions ||--o{ quiz_questions : "question_id"
+    users ||--o{ quiz_attempts : "user_id"
+    quizzes ||--o{ quiz_attempts : "quiz_id"
+    quiz_attempts ||--o{ quiz_answers : "attempt_id"
+    learning_worlds ||--o{ assignments : "world_id"
+    users ||--o{ submissions : "user_id"
+    assignments ||--o{ submissions : "assignment_id"
+    submission_revisions o|--o{ submissions : "active_revision_id"
+    submission_revisions o|--o{ submissions : "active_grade_id"
+    submissions ||--o{ submission_revisions : "submission_id"
+    users o|--o{ submission_revisions : "actor_id"
+    submission_revisions o|--o{ submission_revisions : "answer_revision_id"
+    users ||--o{ learning_progress : "user_id"
+    materials ||--o{ learning_progress : "material_id"
+    users ||--o{ interest_events : "user_id"
+    learning_worlds ||--o{ interest_events : "world_id"
+    materials o|--o{ interest_events : "material_id"
+    materials ||--o{ flashcards : "material_id"
+    assets o|--o{ flashcards : "asset_id"
+    materials ||--o{ challenges : "material_id"
+    assets o|--o{ challenges : "asset_id"
+    users ||--o{ challenge_attempts : "user_id"
+    challenges ||--o{ challenge_attempts : "challenge_id"

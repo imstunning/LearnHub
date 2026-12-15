@@ -1,0 +1,27 @@
+[
+  {
+    "id": "FC-E03-01",
+    "old_asset": "ASSET-E03",
+    "new_asset": "ASSET-ANIMAL-CAT"
+  },
+  {
+    "id": "FC-E03-02",
+    "old_asset": "ASSET-E03",
+    "new_asset": "ASSET-ANIMAL-DOG"
+  },
+  {
+    "id": "FC-E03-03",
+    "old_asset": "ASSET-E03",
+    "new_asset": "ASSET-ANIMAL-BIRD"
+  },
+  {
+    "id": "FC-E03-04",
+    "old_asset": "ASSET-E03",
+    "new_asset": "ASSET-ANIMAL-FISH"
+  },
+  {
+    "id": "FC-E03-05",
+    "old_asset": "ASSET-E03",
+    "new_asset": "ASSET-ANIMAL-RABBIT"
+  }
+]

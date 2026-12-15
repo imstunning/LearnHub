@@ -1,0 +1,15 @@
+flowchart TD
+ A[Load activity] --> B{Type}
+ B -- Flashcard --> C[Flip with keyboard or tap]
+ C --> D[Next or previous]
+ D --> E[Continue without score]
+ B -- Matching --> F[Start snapshot]
+ F --> G[Select left and right]
+ G --> H{Version current?}
+ H -- No --> X[Stale reload]
+ H -- Yes --> I{Pair correct?}
+ I -- No --> G
+ I -- Yes --> J[Persist unique pair]
+ J --> K{All matched?}
+ K -- No --> G
+ K -- Yes --> E

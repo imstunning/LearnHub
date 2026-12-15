@@ -1,0 +1,20 @@
+{
+  "seed_rows": 351,
+  "mapped_field_checks": 3302,
+  "tables_with_seed_rows": 13,
+  "counts": {
+    "roles": 2,
+    "categories": 3,
+    "assets": 73,
+    "learning_worlds": 3,
+    "modules": 6,
+    "materials": 12,
+    "flashcards": 29,
+    "challenges": 7,
+    "questions": 39,
+    "question_options": 156,
+    "quizzes": 3,
+    "quiz_questions": 15,
+    "assignments": 3
+  }
+}

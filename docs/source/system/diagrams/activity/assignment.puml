@@ -1,0 +1,18 @@
+@startuml
+start
+|Explorer|
+:Read task, enter answer or upload file;
+|System|
+:Validate file and owner, stage file, append answer snapshot;
+|Admin|
+:Open submission and grade using snapshot rubric;
+|System|
+:Append grade and activate it;
+|Admin|
+:Optional reopen with reason;
+|System|
+:Clear active grade, preserve history;
+|Explorer|
+:Resubmit new answer if reopened;
+stop
+@enduml

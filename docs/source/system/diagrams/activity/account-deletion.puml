@@ -1,0 +1,13 @@
+@startuml
+start
+|Admin|
+:Confirm offline authorization and action;
+|System|
+:Lock user and revoke sessions;
+:Deactivate keeps history, delete sets deleting;
+:For delete remove private files idempotently, retry on failure;
+:Purge child data and account in DB transaction;
+|Admin|
+:Confirm final status, no restore after purge;
+stop
+@enduml

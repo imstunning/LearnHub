@@ -1,0 +1,49 @@
+@startuml
+left to right direction
+actor "Public visitor" as P
+actor Explorer as E
+actor "Admin / Educator" as A
+actor "Parent / teacher (offline)" as G
+rectangle LearnHub {
+ usecase "Login and first login" as UC01
+ usecase "Onboarding" as UC02
+ usecase "Explore and enroll" as UC03
+ usecase "Discovery Starter" as UC04
+ usecase "Seven stage learning" as UC05
+ usecase "Flashcard" as UC06
+ usecase "Matching" as UC07
+ usecase "Quick Check" as UC08
+ usecase "Quiz / resume / retake" as UC09
+ usecase "Assignment submission" as UC10
+ usecase "Interest / Discovery Map" as UC11
+ usecase "Profile and progress" as UC12
+ usecase "Account lifecycle" as UC13
+ usecase "Content CRUD and publication" as UC14
+ usecase "Grade/reopen" as UC15
+ usecase "Reporting" as UC16
+ usecase "P1 challenges" as UC17
+ usecase "Visual identity" as UC18
+}
+P -- UC01
+E -- UC02
+E -- UC03
+E -- UC04
+E -- UC05
+E -- UC06
+E -- UC07
+E -- UC08
+E -- UC09
+E -- UC10
+E -- UC11
+E -- UC12
+A -- UC13
+A -- UC14
+A -- UC15
+A -- UC16
+E -- UC17
+P -- UC18
+E -- UC18
+E -- UC01
+A -- UC01
+G .. UC13 : offline verification
+@enduml

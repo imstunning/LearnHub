@@ -1,0 +1,29 @@
+sequenceDiagram
+ participant B as Browser
+ participant F as Routes and Filters
+ participant C as Controller
+ participant S as Domain Service
+ participant M as Model
+ participant D as MySQL
+ B->>F: POST start / request key
+ F->>C: Auth CSRF
+ C->>S: Start or resume
+ S->>M: Lock user/quiz, snapshot options and key
+ M->>D: Insert attempt and blank answer rows atomically
+ D->>M: Commit
+ S->>C: Safe snapshot projection
+ C->>B: Attempt ID and shuffled options
+ B->>F: PATCH answer + version
+ F->>C: Auth CSRF
+ C->>S: Validate snapshot option and revision
+ S->>M: Lock/update answer and version
+ M->>D: Commit
+ C->>B: Saved acknowledgement
+ B->>F: POST submit + version
+ F->>C: Auth CSRF
+ C->>S: Grade authoritative snapshot
+ S->>M: Lock attempt and answers
+ M->>D: Atomic score, correctness, submitted
+ D->>M: Commit
+ S->>C: Persisted result
+ C->>B: Score and review after submit

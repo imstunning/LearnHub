@@ -1,0 +1,6 @@
+flowchart LR
+ P[Public visitor] -->|Browse / login| H((LearnHub))
+ E[Explorer] <-->|Learn, submit, feedback, progress| H
+ A[Admin / Educator] <-->|Manage, publish, grade, report| H
+ G[Parent / teacher offline] -->|Account authorization offline| A
+ H -->|Private authorized response| E

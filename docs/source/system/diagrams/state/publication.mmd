@@ -1,0 +1,6 @@
+stateDiagram-v2
+ [*] --> Draft
+ Draft --> Published: validate
+ Published --> Archived: archive
+ Archived --> Published: revalidate
+ Draft --> [*]: unreferenced delete

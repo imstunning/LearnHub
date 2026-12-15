@@ -1,0 +1,1578 @@
+[
+  {
+    "id": "LES-C01",
+    "world_id": "WORLD-CODING",
+    "module_id": "MOD-C01",
+    "title": "Instruksi komputer",
+    "objective": "Aku bisa memilih instruksi yang jelas untuk robot.",
+    "core_concept": "Instruksi yang jelas membantu komputer melakukan tindakan yang dimaksud.",
+    "duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "stages": [
+      {
+        "id": "LES-C01-ST01",
+        "order": 1,
+        "title": "Let's Discover!",
+        "hook": "Kalau robot ingin maju satu langkah, apa yang harus kita katakan?",
+        "story": "Maskot menemukan robot kecil di pintu Coding Adventure. Robot hanya bergerak sesuai perintah yang ia kenali. Ayo bantu robot membaca kartu!",
+        "objective": "Aku bisa memilih instruksi yang jelas untuk robot."
+      },
+      {
+        "id": "LES-C01-ST02",
+        "order": 2,
+        "title": "Learn Something New",
+        "paragraphs": [
+          "Instruksi adalah perintah untuk melakukan sesuatu. Ketika kita menulis program, kita memberi komputer instruksi yang dapat dimengerti oleh programnya.",
+          "Komputer tidak otomatis mengetahui apa yang kita maksud. Perintah perlu jelas dan cocok dengan aturan yang tersedia. Dalam permainan ini, robot mengenal perintah Maju 1 langkah, Belok kanan, Belok kiri, dan Berhenti.",
+          "Maju 1 langkah berarti bergerak ke satu kotak di depan robot. Belok berarti mengubah arah hadap, bukan berpindah kotak. Berhenti berarti tidak melanjutkan gerakan. Perintah \"Pergi ke sana\" belum jelas karena robot belum diberi tahu tujuan."
+        ]
+      },
+      {
+        "id": "LES-C01-ST03",
+        "order": 3,
+        "title": "See How It Works",
+        "example_title": "Robot di jalur kotak",
+        "explanation": "Robot menghadap atas. Kartu Maju 1 langkah membuat robot berpindah satu kotak ke atas. Kartu Belok kanan membuat robot tetap di kotak yang sama dan menghadap kanan.",
+        "asset_id": "ASSET-C01",
+        "expected_understanding": "Aku bisa memilih instruksi yang jelas untuk robot."
+      },
+      {
+        "id": "LES-C01-ST04",
+        "order": 4,
+        "title": "Let's Play!",
+        "activity": {
+          "id": "ACT-C01-FC",
+          "name": "Balik kartu: Instruksi komputer",
+          "type": "flashcard",
+          "learning_objective": "Aku bisa memilih instruksi yang jelas untuk robot.",
+          "instructions": "Baca sisi depan. Coba pikirkan jawabannya, lalu pilih Balik kartu. Lihat sisi belakang, lalu pilih Berikutnya. Kamu boleh mengulang kartu.",
+          "flashcard_ids": [
+            "FC-C01-01",
+            "FC-C01-02",
+            "FC-C01-03",
+            "FC-C01-04",
+            "FC-C01-05"
+          ],
+          "expected_answer": "Lihat sisi belakang setiap kartu; tidak ada skor.",
+          "success_feedback": "Kamu sudah menjelajahi kartu! Boleh mengulang atau lanjut.",
+          "retry_feedback": "Kamu bisa membalik kartu lagi kapan saja.",
+          "completion_condition": "Semua kartu telah dibuka minimal sekali untuk indikator aktivitas; tidak mengunci lesson.",
+          "interaction_behavior": "Satu kartu per tampilan, tombol Balik, Sebelumnya, Berikutnya; counter kartu. Reset kunjungan saat Ulangi. Tidak menyimpan skor.",
+          "accessibility_alternative": "Tombol native, Enter/Space, sisi aktif dibaca screen reader, tanpa animasi saat reduced motion."
+        }
+      },
+      {
+        "id": "LES-C01-ST05",
+        "order": 5,
+        "title": "Quick Check",
+        "instructions": "Pilih satu jawaban. Baca penjelasan dan coba lagi jika mau. Tidak ada nilai kuis formal.",
+        "question_ids": [
+          "Q-C01-01",
+          "Q-C01-02"
+        ]
+      },
+      {
+        "id": "LES-C01-ST06",
+        "order": 6,
+        "title": "How Was It?",
+        "prompt": "Bagaimana rasanya memberi instruksi yang jelas kepada robot?",
+        "choices": [
+          {
+            "value": "love",
+            "label": "Seru banget!"
+          },
+          {
+            "value": "like",
+            "label": "Cukup seru."
+          },
+          {
+            "value": "not_interested",
+            "label": "Belum tertarik."
+          },
+          {
+            "value": null,
+            "label": "Lewati"
+          }
+        ]
+      },
+      {
+        "id": "LES-C01-ST07",
+        "order": 7,
+        "title": "Adventure Complete!",
+        "message": "Terima kasih sudah menjelajah!",
+        "summary": "Instruksi yang jelas membantu komputer melakukan tindakan yang dimaksud.",
+        "next_activity_suggestion": "Coba lesson berikutnya jika kamu mau.",
+        "next_lesson_id": "LES-C02",
+        "complete_button": "Selesaikan materi",
+        "continue_button": "Lanjut belajar",
+        "explore_button": "Kembali ke Explore Worlds",
+        "persistence": "Simpan completion saat Selesaikan materi diterima backend; idempoten, tidak bergantung hasil atau feedback. Jika gagal, tampilkan Coba lagi."
+      }
+    ],
+    "activity_id": "ACT-C01-FC",
+    "quick_check_ids": [
+      "Q-C01-01",
+      "Q-C01-02"
+    ],
+    "formal_question_ids": [
+      "QF-C01-01",
+      "QF-C01-02"
+    ],
+    "asset_id": "ASSET-C01",
+    "prerequisite_lesson_ids": [],
+    "source_reference": "R2",
+    "admin_metadata": {
+      "language": "id",
+      "level": "pemula",
+      "age_range": "9–12",
+      "attachment": null,
+      "publication_note": "Status published adalah target data awal setelah validasi, bukan publikasi aktual."
+    },
+    "backend_requirements": "Material tujuh tahap; parent published; referensi aktivitas dan practice valid; feedback per material opsional; completion unik per user/material; no quiz attempt dari practice.",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "LES-C02",
+    "world_id": "WORLD-CODING",
+    "module_id": "MOD-C01",
+    "title": "Algoritma: urutan langkah",
+    "objective": "Aku bisa mengenali urutan langkah untuk menyelesaikan tugas.",
+    "core_concept": "Algoritma berisi langkah yang teratur untuk mencapai tujuan.",
+    "duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "stages": [
+      {
+        "id": "LES-C02-ST01",
+        "order": 1,
+        "title": "Let's Discover!",
+        "hook": "Apa yang terjadi jika kamu menutup tas sebelum memasukkan buku?",
+        "story": "Maskot akan berangkat ke perpustakaan, tetapi kartu petunjuk menyiapkan tas berantakan.",
+        "objective": "Aku bisa mengenali urutan langkah untuk menyelesaikan tugas."
+      },
+      {
+        "id": "LES-C02-ST02",
+        "order": 2,
+        "title": "Learn Something New",
+        "paragraphs": [
+          "Algoritma adalah serangkaian langkah yang jelas untuk menyelesaikan suatu tugas. Langkahnya memiliki awal dan akhir.",
+          "Urutan bisa penting. Untuk menyiapkan tas yang masih tertutup: buka tas, masukkan buku, lalu tutup tas. Kalau tas ditutup sebelum buku masuk, tugas belum selesai.",
+          "Komputer juga dapat menjalankan langkah dalam urutan yang kita tentukan. Tugas yang sama kadang punya lebih dari satu urutan yang berhasil; pilih langkah yang sesuai keadaan awal dan tujuan."
+        ]
+      },
+      {
+        "id": "LES-C02-ST03",
+        "order": 3,
+        "title": "See How It Works",
+        "example_title": "Tiga langkah menyiapkan tas",
+        "explanation": "Mulai dari tas tertutup dan buku di meja. 1. Buka tas. 2. Masukkan buku. 3. Tutup tas. Hasil: buku berada di dalam tas yang tertutup.",
+        "asset_id": "ASSET-C02",
+        "expected_understanding": "Aku bisa mengenali urutan langkah untuk menyelesaikan tugas."
+      },
+      {
+        "id": "LES-C02-ST04",
+        "order": 4,
+        "title": "Let's Play!",
+        "activity": {
+          "id": "CH-C02-01",
+          "name": "Temukan pasangan: Algoritma: urutan langkah",
+          "type": "matching",
+          "learning_objective": "Aku bisa mengenali urutan langkah untuk menyelesaikan tugas.",
+          "instructions": "Pilih satu kartu di kiri, lalu pilih pasangan yang cocok di kanan. Kalau belum cocok, coba pasangan lain. Cocokkan semua kartu jika kamu mau.",
+          "challenge_id": "CH-C02-01",
+          "expected_answer": "Lihat correct_pairs pada challenges.json (internal).",
+          "success_feedback": "Semua pasangan sudah cocok! Kamu boleh lanjut.",
+          "retry_feedback": "Belum cocok. Baca petunjuk pada kedua kartu, lalu coba lagi.",
+          "completion_condition": "Seluruh pasangan unik benar, divalidasi server untuk status aktivitas. Tidak menjadi syarat skor atau kunci lesson.",
+          "interaction_behavior": "Acak urutan kanan; pilih/deselect kiri dan kanan; feedback cocok/tidak setelah validasi, pasangan benar ditandai teks dan ikon, bukan warna saja. Tombol Ulangi membuat percobaan baru. Versi challenge berubah: reload.",
+          "accessibility_alternative": "Klik/tap atau Tab dan Enter/Space; status pasangan diumumkan aria-live; tanpa drag; layout bertumpuk di mobile."
+        }
+      },
+      {
+        "id": "LES-C02-ST05",
+        "order": 5,
+        "title": "Quick Check",
+        "instructions": "Pilih satu jawaban. Baca penjelasan dan coba lagi jika mau. Tidak ada nilai kuis formal.",
+        "question_ids": [
+          "Q-C02-01",
+          "Q-C02-02"
+        ]
+      },
+      {
+        "id": "LES-C02-ST06",
+        "order": 6,
+        "title": "How Was It?",
+        "prompt": "Apakah kamu menikmati menyusun langkah?",
+        "choices": [
+          {
+            "value": "love",
+            "label": "Seru banget!"
+          },
+          {
+            "value": "like",
+            "label": "Cukup seru."
+          },
+          {
+            "value": "not_interested",
+            "label": "Belum tertarik."
+          },
+          {
+            "value": null,
+            "label": "Lewati"
+          }
+        ]
+      },
+      {
+        "id": "LES-C02-ST07",
+        "order": 7,
+        "title": "Adventure Complete!",
+        "message": "Terima kasih sudah menjelajah!",
+        "summary": "Algoritma berisi langkah yang teratur untuk mencapai tujuan.",
+        "next_activity_suggestion": "Coba lesson berikutnya jika kamu mau.",
+        "next_lesson_id": "LES-C03",
+        "complete_button": "Selesaikan materi",
+        "continue_button": "Lanjut belajar",
+        "explore_button": "Kembali ke Explore Worlds",
+        "persistence": "Simpan completion saat Selesaikan materi diterima backend; idempoten, tidak bergantung hasil atau feedback. Jika gagal, tampilkan Coba lagi."
+      }
+    ],
+    "activity_id": "CH-C02-01",
+    "quick_check_ids": [
+      "Q-C02-01",
+      "Q-C02-02"
+    ],
+    "formal_question_ids": [
+      "QF-C02-01"
+    ],
+    "asset_id": "ASSET-C02",
+    "prerequisite_lesson_ids": [],
+    "source_reference": "R2",
+    "admin_metadata": {
+      "language": "id",
+      "level": "pemula",
+      "age_range": "9–12",
+      "attachment": null,
+      "publication_note": "Status published adalah target data awal setelah validasi, bukan publikasi aktual."
+    },
+    "backend_requirements": "Material tujuh tahap; parent published; referensi aktivitas dan practice valid; feedback per material opsional; completion unik per user/material; no quiz attempt dari practice.",
+    "publication_status": "published",
+    "display_order": 2
+  },
+  {
+    "id": "LES-C03",
+    "world_id": "WORLD-CODING",
+    "module_id": "MOD-C02",
+    "title": "Variabel: kotak informasi",
+    "objective": "Aku bisa membaca nilai terbaru dari variabel bernama.",
+    "core_concept": "Variabel memiliki nama dan nilai yang dapat berubah.",
+    "duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "stages": [
+      {
+        "id": "LES-C03-ST01",
+        "order": 1,
+        "title": "Let's Discover!",
+        "hook": "Bagaimana permainan mengingat jumlah bintang yang sudah kamu kumpulkan?",
+        "story": "Maskot mempunyai kotak berlabel bintang, energi, dan nama_robot. Ia ingin mengetahui isi kotak terbaru.",
+        "objective": "Aku bisa membaca nilai terbaru dari variabel bernama."
+      },
+      {
+        "id": "LES-C03-ST02",
+        "order": 2,
+        "title": "Learn Something New",
+        "paragraphs": [
+          "Variabel adalah tempat bernama untuk menyimpan suatu nilai dalam program. Bayangkan kotak berlabel yang bisa dibaca komputer. Label adalah nama variabel; isinya adalah nilai.",
+          "Contoh: bintang berisi 2, energi berisi 5, dan nama_robot berisi Riko. Ketiganya menyimpan informasi berbeda.",
+          "Nilai variabel dapat diganti. Jika bintang berisi 2 lalu diubah menjadi 3, nilai terbarunya adalah 3. Nama kotak tetap bintang. Analogi kotak membantu kita membayangkan nilai, bukan berarti komputer memiliki kotak sungguhan."
+        ]
+      },
+      {
+        "id": "LES-C03-ST03",
+        "order": 3,
+        "title": "See How It Works",
+        "example_title": "Kotak bintang diperbarui",
+        "explanation": "Panel awal: bintang = 2. Setelah mendapat satu bintang, program mengganti nilai menjadi 3. Saat dibaca lagi, bintang berisi 3; angka lama bukan nilai aktif.",
+        "asset_id": "ASSET-C03",
+        "expected_understanding": "Aku bisa membaca nilai terbaru dari variabel bernama."
+      },
+      {
+        "id": "LES-C03-ST04",
+        "order": 4,
+        "title": "Let's Play!",
+        "activity": {
+          "id": "CH-C03-01",
+          "name": "Temukan pasangan: Variabel: kotak informasi",
+          "type": "matching",
+          "learning_objective": "Aku bisa membaca nilai terbaru dari variabel bernama.",
+          "instructions": "Pilih satu kartu di kiri, lalu pilih pasangan yang cocok di kanan. Kalau belum cocok, coba pasangan lain. Cocokkan semua kartu jika kamu mau.",
+          "challenge_id": "CH-C03-01",
+          "expected_answer": "Lihat correct_pairs pada challenges.json (internal).",
+          "success_feedback": "Semua pasangan sudah cocok! Kamu boleh lanjut.",
+          "retry_feedback": "Belum cocok. Baca petunjuk pada kedua kartu, lalu coba lagi.",
+          "completion_condition": "Seluruh pasangan unik benar, divalidasi server untuk status aktivitas. Tidak menjadi syarat skor atau kunci lesson.",
+          "interaction_behavior": "Acak urutan kanan; pilih/deselect kiri dan kanan; feedback cocok/tidak setelah validasi, pasangan benar ditandai teks dan ikon, bukan warna saja. Tombol Ulangi membuat percobaan baru. Versi challenge berubah: reload.",
+          "accessibility_alternative": "Klik/tap atau Tab dan Enter/Space; status pasangan diumumkan aria-live; tanpa drag; layout bertumpuk di mobile."
+        }
+      },
+      {
+        "id": "LES-C03-ST05",
+        "order": 5,
+        "title": "Quick Check",
+        "instructions": "Pilih satu jawaban. Baca penjelasan dan coba lagi jika mau. Tidak ada nilai kuis formal.",
+        "question_ids": [
+          "Q-C03-01",
+          "Q-C03-02"
+        ]
+      },
+      {
+        "id": "LES-C03-ST06",
+        "order": 6,
+        "title": "How Was It?",
+        "prompt": "Bagaimana rasanya mencari isi kotak informasi?",
+        "choices": [
+          {
+            "value": "love",
+            "label": "Seru banget!"
+          },
+          {
+            "value": "like",
+            "label": "Cukup seru."
+          },
+          {
+            "value": "not_interested",
+            "label": "Belum tertarik."
+          },
+          {
+            "value": null,
+            "label": "Lewati"
+          }
+        ]
+      },
+      {
+        "id": "LES-C03-ST07",
+        "order": 7,
+        "title": "Adventure Complete!",
+        "message": "Terima kasih sudah menjelajah!",
+        "summary": "Variabel memiliki nama dan nilai yang dapat berubah.",
+        "next_activity_suggestion": "Coba lesson berikutnya jika kamu mau.",
+        "next_lesson_id": "LES-C04",
+        "complete_button": "Selesaikan materi",
+        "continue_button": "Lanjut belajar",
+        "explore_button": "Kembali ke Explore Worlds",
+        "persistence": "Simpan completion saat Selesaikan materi diterima backend; idempoten, tidak bergantung hasil atau feedback. Jika gagal, tampilkan Coba lagi."
+      }
+    ],
+    "activity_id": "CH-C03-01",
+    "quick_check_ids": [
+      "Q-C03-01",
+      "Q-C03-02"
+    ],
+    "formal_question_ids": [
+      "QF-C03-01"
+    ],
+    "asset_id": "ASSET-C03",
+    "prerequisite_lesson_ids": [],
+    "source_reference": "R2",
+    "admin_metadata": {
+      "language": "id",
+      "level": "pemula",
+      "age_range": "9–12",
+      "attachment": null,
+      "publication_note": "Status published adalah target data awal setelah validasi, bukan publikasi aktual."
+    },
+    "backend_requirements": "Material tujuh tahap; parent published; referensi aktivitas dan practice valid; feedback per material opsional; completion unik per user/material; no quiz attempt dari practice.",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "LES-C04",
+    "world_id": "WORLD-CODING",
+    "module_id": "MOD-C02",
+    "title": "Percabangan jika–maka",
+    "objective": "Aku bisa memilih aksi berdasarkan kondisi benar atau salah.",
+    "core_concept": "Percabangan memilih tindakan berdasarkan hasil pemeriksaan kondisi.",
+    "duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "stages": [
+      {
+        "id": "LES-C04-ST01",
+        "order": 1,
+        "title": "Let's Discover!",
+        "hook": "Kalau pintu virtual terbuka, bolehkah robot maju?",
+        "story": "Di ujung jalan, maskot melihat pintu virtual. Robot harus memeriksa keadaannya sebelum bergerak.",
+        "objective": "Aku bisa memilih aksi berdasarkan kondisi benar atau salah."
+      },
+      {
+        "id": "LES-C04-ST02",
+        "order": 2,
+        "title": "Learn Something New",
+        "paragraphs": [
+          "Percabangan membantu program memilih tindakan berdasarkan kondisi. Kondisi adalah pertanyaan yang jawabannya bisa benar atau salah.",
+          "Contoh aturan: jika pintu terbuka, maka maju. Jika tidak terbuka, maka tunggu. Program memeriksa kondisi sebelum memilih salah satu tindakan.",
+          "Kita dapat memakai aturan lain: jika lampu virtual hijau, maka jalan; jika tidak, berhenti. Dalam contoh ini hanya ada dua kemungkinan. Tindakan mengikuti aturan yang kita buat, bukan tebakan robot."
+        ]
+      },
+      {
+        "id": "LES-C04-ST03",
+        "order": 3,
+        "title": "See How It Works",
+        "example_title": "Pintu virtual",
+        "explanation": "Pada gambar pertama pintu terbuka: kondisi benar, robot maju. Pada gambar kedua pintu tertutup: kondisi salah, robot menunggu.",
+        "asset_id": "ASSET-C04",
+        "expected_understanding": "Aku bisa memilih aksi berdasarkan kondisi benar atau salah."
+      },
+      {
+        "id": "LES-C04-ST04",
+        "order": 4,
+        "title": "Let's Play!",
+        "activity": {
+          "id": "CH-C04-01",
+          "name": "Temukan pasangan: Percabangan jika–maka",
+          "type": "matching",
+          "learning_objective": "Aku bisa memilih aksi berdasarkan kondisi benar atau salah.",
+          "instructions": "Pilih satu kartu di kiri, lalu pilih pasangan yang cocok di kanan. Kalau belum cocok, coba pasangan lain. Cocokkan semua kartu jika kamu mau.",
+          "challenge_id": "CH-C04-01",
+          "expected_answer": "Lihat correct_pairs pada challenges.json (internal).",
+          "success_feedback": "Semua pasangan sudah cocok! Kamu boleh lanjut.",
+          "retry_feedback": "Belum cocok. Baca petunjuk pada kedua kartu, lalu coba lagi.",
+          "completion_condition": "Seluruh pasangan unik benar, divalidasi server untuk status aktivitas. Tidak menjadi syarat skor atau kunci lesson.",
+          "interaction_behavior": "Acak urutan kanan; pilih/deselect kiri dan kanan; feedback cocok/tidak setelah validasi, pasangan benar ditandai teks dan ikon, bukan warna saja. Tombol Ulangi membuat percobaan baru. Versi challenge berubah: reload.",
+          "accessibility_alternative": "Klik/tap atau Tab dan Enter/Space; status pasangan diumumkan aria-live; tanpa drag; layout bertumpuk di mobile."
+        }
+      },
+      {
+        "id": "LES-C04-ST05",
+        "order": 5,
+        "title": "Quick Check",
+        "instructions": "Pilih satu jawaban. Baca penjelasan dan coba lagi jika mau. Tidak ada nilai kuis formal.",
+        "question_ids": [
+          "Q-C04-01",
+          "Q-C04-02"
+        ]
+      },
+      {
+        "id": "LES-C04-ST06",
+        "order": 6,
+        "title": "How Was It?",
+        "prompt": "Apakah memilih tindakan berdasarkan kondisi terasa menarik?",
+        "choices": [
+          {
+            "value": "love",
+            "label": "Seru banget!"
+          },
+          {
+            "value": "like",
+            "label": "Cukup seru."
+          },
+          {
+            "value": "not_interested",
+            "label": "Belum tertarik."
+          },
+          {
+            "value": null,
+            "label": "Lewati"
+          }
+        ]
+      },
+      {
+        "id": "LES-C04-ST07",
+        "order": 7,
+        "title": "Adventure Complete!",
+        "message": "Terima kasih sudah menjelajah!",
+        "summary": "Percabangan memilih tindakan berdasarkan hasil pemeriksaan kondisi.",
+        "next_activity_suggestion": "Jika ingin, lihat kuis atau tugas world ini, atau jelajahi world lain.",
+        "next_lesson_id": null,
+        "complete_button": "Selesaikan materi",
+        "continue_button": "Lanjut belajar",
+        "explore_button": "Kembali ke Explore Worlds",
+        "persistence": "Simpan completion saat Selesaikan materi diterima backend; idempoten, tidak bergantung hasil atau feedback. Jika gagal, tampilkan Coba lagi."
+      }
+    ],
+    "activity_id": "CH-C04-01",
+    "quick_check_ids": [
+      "Q-C04-01",
+      "Q-C04-02"
+    ],
+    "formal_question_ids": [
+      "QF-C04-01"
+    ],
+    "asset_id": "ASSET-C04",
+    "prerequisite_lesson_ids": [],
+    "source_reference": "R2",
+    "admin_metadata": {
+      "language": "id",
+      "level": "pemula",
+      "age_range": "9–12",
+      "attachment": null,
+      "publication_note": "Status published adalah target data awal setelah validasi, bukan publikasi aktual."
+    },
+    "backend_requirements": "Material tujuh tahap; parent published; referensi aktivitas dan practice valid; feedback per material opsional; completion unik per user/material; no quiz attempt dari practice.",
+    "publication_status": "published",
+    "display_order": 2
+  },
+  {
+    "id": "LES-E01",
+    "world_id": "WORLD-ENGLISH",
+    "module_id": "MOD-E01",
+    "title": "Greetings: sapaan sehari-hari",
+    "objective": "Aku bisa memilih sapaan bahasa Inggris sesuai situasi.",
+    "core_concept": "Sapaan bahasa Inggris dapat dipilih sesuai waktu dan situasi.",
+    "duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "stages": [
+      {
+        "id": "LES-E01-ST01",
+        "order": 1,
+        "title": "Let's Discover!",
+        "hook": "Bagaimana menyapa teman di pagi hari dengan bahasa Inggris?",
+        "story": "Maskot bertemu teman baru pada pagi hari, lalu berpisah setelah belajar. Setiap momen punya ungkapan yang cocok.",
+        "objective": "Aku bisa memilih sapaan bahasa Inggris sesuai situasi."
+      },
+      {
+        "id": "LES-E01-ST02",
+        "order": 2,
+        "title": "Learn Something New",
+        "paragraphs": [
+          "Greeting adalah sapaan. Hello berarti halo dan bisa digunakan ketika bertemu seseorang. Hi juga berarti hai, biasanya terdengar lebih santai.",
+          "Good morning berarti selamat pagi. Good afternoon berarti selamat siang atau sore, sebelum malam. Good evening berarti selamat malam saat menyapa.",
+          "Goodbye berarti sampai jumpa ketika berpisah. Good night berarti selamat malam saat akan tidur atau berpisah pada malam hari, bukan sapaan biasa saat baru bertemu.",
+          "Contoh: \"Good morning!\" saat bertemu pagi hari. \"Hello, Riko!\" saat bertemu teman. \"Goodbye!\" saat pulang."
+        ]
+      },
+      {
+        "id": "LES-E01-ST03",
+        "order": 3,
+        "title": "See How It Works",
+        "example_title": "Sapa di waktu yang tepat",
+        "explanation": "Pagi: dua teman bertemu dan berkata Good morning! Malam: baru bertemu dan berkata Good evening! Saat berpisah: Goodbye!",
+        "asset_id": "ASSET-E01",
+        "expected_understanding": "Aku bisa memilih sapaan bahasa Inggris sesuai situasi."
+      },
+      {
+        "id": "LES-E01-ST04",
+        "order": 4,
+        "title": "Let's Play!",
+        "activity": {
+          "id": "ACT-E01-FC",
+          "name": "Balik kartu: Greetings: sapaan sehari-hari",
+          "type": "flashcard",
+          "learning_objective": "Aku bisa memilih sapaan bahasa Inggris sesuai situasi.",
+          "instructions": "Baca sisi depan. Coba pikirkan jawabannya, lalu pilih Balik kartu. Lihat sisi belakang, lalu pilih Berikutnya. Kamu boleh mengulang kartu.",
+          "flashcard_ids": [
+            "FC-E01-01",
+            "FC-E01-02",
+            "FC-E01-03",
+            "FC-E01-04",
+            "FC-E01-05",
+            "FC-E01-06"
+          ],
+          "expected_answer": "Lihat sisi belakang setiap kartu; tidak ada skor.",
+          "success_feedback": "Kamu sudah menjelajahi kartu! Boleh mengulang atau lanjut.",
+          "retry_feedback": "Kamu bisa membalik kartu lagi kapan saja.",
+          "completion_condition": "Semua kartu telah dibuka minimal sekali untuk indikator aktivitas; tidak mengunci lesson.",
+          "interaction_behavior": "Satu kartu per tampilan, tombol Balik, Sebelumnya, Berikutnya; counter kartu. Reset kunjungan saat Ulangi. Tidak menyimpan skor.",
+          "accessibility_alternative": "Tombol native, Enter/Space, sisi aktif dibaca screen reader, tanpa animasi saat reduced motion."
+        }
+      },
+      {
+        "id": "LES-E01-ST05",
+        "order": 5,
+        "title": "Quick Check",
+        "instructions": "Pilih satu jawaban. Baca penjelasan dan coba lagi jika mau. Tidak ada nilai kuis formal.",
+        "question_ids": [
+          "Q-E01-01",
+          "Q-E01-02"
+        ]
+      },
+      {
+        "id": "LES-E01-ST06",
+        "order": 6,
+        "title": "How Was It?",
+        "prompt": "Bagaimana rasanya mencoba sapaan bahasa Inggris?",
+        "choices": [
+          {
+            "value": "love",
+            "label": "Seru banget!"
+          },
+          {
+            "value": "like",
+            "label": "Cukup seru."
+          },
+          {
+            "value": "not_interested",
+            "label": "Belum tertarik."
+          },
+          {
+            "value": null,
+            "label": "Lewati"
+          }
+        ]
+      },
+      {
+        "id": "LES-E01-ST07",
+        "order": 7,
+        "title": "Adventure Complete!",
+        "message": "Terima kasih sudah menjelajah!",
+        "summary": "Sapaan bahasa Inggris dapat dipilih sesuai waktu dan situasi.",
+        "next_activity_suggestion": "Coba lesson berikutnya jika kamu mau.",
+        "next_lesson_id": "LES-E02",
+        "complete_button": "Selesaikan materi",
+        "continue_button": "Lanjut belajar",
+        "explore_button": "Kembali ke Explore Worlds",
+        "persistence": "Simpan completion saat Selesaikan materi diterima backend; idempoten, tidak bergantung hasil atau feedback. Jika gagal, tampilkan Coba lagi."
+      }
+    ],
+    "activity_id": "ACT-E01-FC",
+    "quick_check_ids": [
+      "Q-E01-01",
+      "Q-E01-02"
+    ],
+    "formal_question_ids": [
+      "QF-E01-01",
+      "QF-E01-02"
+    ],
+    "asset_id": "ASSET-E01",
+    "prerequisite_lesson_ids": [],
+    "source_reference": "R3",
+    "admin_metadata": {
+      "language": "id",
+      "level": "pemula",
+      "age_range": "9–12",
+      "attachment": null,
+      "publication_note": "Status published adalah target data awal setelah validasi, bukan publikasi aktual."
+    },
+    "backend_requirements": "Material tujuh tahap; parent published; referensi aktivitas dan practice valid; feedback per material opsional; completion unik per user/material; no quiz attempt dari practice.",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "LES-E02",
+    "world_id": "WORLD-ENGLISH",
+    "module_id": "MOD-E01",
+    "title": "Colors: warna di sekitar kita",
+    "objective": "Aku bisa mengenali lima kosakata warna bahasa Inggris.",
+    "core_concept": "Lima kata warna: red, blue, yellow, green, purple.",
+    "duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "stages": [
+      {
+        "id": "LES-E02-ST01",
+        "order": 1,
+        "title": "Let's Discover!",
+        "hook": "Apa nama warna merah dalam bahasa Inggris?",
+        "story": "Maskot menemukan kotak pensil warna. Ayo baca nama setiap warna bersama-sama.",
+        "objective": "Aku bisa mengenali lima kosakata warna bahasa Inggris."
+      },
+      {
+        "id": "LES-E02-ST02",
+        "order": 2,
+        "title": "Learn Something New",
+        "paragraphs": [
+          "Colors berarti warna. Red = merah, blue = biru, yellow = kuning, green = hijau, dan purple = ungu.",
+          "Kata warna membantu kita menjelaskan benda. Misalnya a red apple berarti sebuah apel merah. A blue bag berarti sebuah tas biru.",
+          "Kamu bisa mengatakan \"It is green.\" untuk benda yang berwarna hijau. Pada ilustrasi, nama warna juga ditulis dengan teks supaya kita tidak hanya mengandalkan penglihatan warna."
+        ]
+      },
+      {
+        "id": "LES-E02-ST03",
+        "order": 3,
+        "title": "See How It Works",
+        "example_title": "Kotak pensil warna",
+        "explanation": "Lima pensil diberi label merah/red, biru/blue, kuning/yellow, hijau/green, ungu/purple. Coba sebutkan nama Inggris pensil hijau: green.",
+        "asset_id": "ASSET-E02",
+        "expected_understanding": "Aku bisa mengenali lima kosakata warna bahasa Inggris."
+      },
+      {
+        "id": "LES-E02-ST04",
+        "order": 4,
+        "title": "Let's Play!",
+        "activity": {
+          "id": "CH-E02-01",
+          "name": "Temukan pasangan: Colors: warna di sekitar kita",
+          "type": "matching",
+          "learning_objective": "Aku bisa mengenali lima kosakata warna bahasa Inggris.",
+          "instructions": "Pilih satu kartu di kiri, lalu pilih pasangan yang cocok di kanan. Kalau belum cocok, coba pasangan lain. Cocokkan semua kartu jika kamu mau.",
+          "challenge_id": "CH-E02-01",
+          "expected_answer": "Lihat correct_pairs pada challenges.json (internal).",
+          "success_feedback": "Semua pasangan sudah cocok! Kamu boleh lanjut.",
+          "retry_feedback": "Belum cocok. Baca petunjuk pada kedua kartu, lalu coba lagi.",
+          "completion_condition": "Seluruh pasangan unik benar, divalidasi server untuk status aktivitas. Tidak menjadi syarat skor atau kunci lesson.",
+          "interaction_behavior": "Acak urutan kanan; pilih/deselect kiri dan kanan; feedback cocok/tidak setelah validasi, pasangan benar ditandai teks dan ikon, bukan warna saja. Tombol Ulangi membuat percobaan baru. Versi challenge berubah: reload.",
+          "accessibility_alternative": "Klik/tap atau Tab dan Enter/Space; status pasangan diumumkan aria-live; tanpa drag; layout bertumpuk di mobile."
+        }
+      },
+      {
+        "id": "LES-E02-ST05",
+        "order": 5,
+        "title": "Quick Check",
+        "instructions": "Pilih satu jawaban. Baca penjelasan dan coba lagi jika mau. Tidak ada nilai kuis formal.",
+        "question_ids": [
+          "Q-E02-01",
+          "Q-E02-02"
+        ]
+      },
+      {
+        "id": "LES-E02-ST06",
+        "order": 6,
+        "title": "How Was It?",
+        "prompt": "Apakah kamu ingin mengenal lebih banyak kata warna?",
+        "choices": [
+          {
+            "value": "love",
+            "label": "Seru banget!"
+          },
+          {
+            "value": "like",
+            "label": "Cukup seru."
+          },
+          {
+            "value": "not_interested",
+            "label": "Belum tertarik."
+          },
+          {
+            "value": null,
+            "label": "Lewati"
+          }
+        ]
+      },
+      {
+        "id": "LES-E02-ST07",
+        "order": 7,
+        "title": "Adventure Complete!",
+        "message": "Terima kasih sudah menjelajah!",
+        "summary": "Lima kata warna: red, blue, yellow, green, purple.",
+        "next_activity_suggestion": "Coba lesson berikutnya jika kamu mau.",
+        "next_lesson_id": "LES-E03",
+        "complete_button": "Selesaikan materi",
+        "continue_button": "Lanjut belajar",
+        "explore_button": "Kembali ke Explore Worlds",
+        "persistence": "Simpan completion saat Selesaikan materi diterima backend; idempoten, tidak bergantung hasil atau feedback. Jika gagal, tampilkan Coba lagi."
+      }
+    ],
+    "activity_id": "CH-E02-01",
+    "quick_check_ids": [
+      "Q-E02-01",
+      "Q-E02-02"
+    ],
+    "formal_question_ids": [
+      "QF-E02-01"
+    ],
+    "asset_id": "ASSET-E02",
+    "prerequisite_lesson_ids": [],
+    "source_reference": "R3",
+    "admin_metadata": {
+      "language": "id",
+      "level": "pemula",
+      "age_range": "9–12",
+      "attachment": null,
+      "publication_note": "Status published adalah target data awal setelah validasi, bukan publikasi aktual."
+    },
+    "backend_requirements": "Material tujuh tahap; parent published; referensi aktivitas dan practice valid; feedback per material opsional; completion unik per user/material; no quiz attempt dari practice.",
+    "publication_status": "published",
+    "display_order": 2
+  },
+  {
+    "id": "LES-E03",
+    "world_id": "WORLD-ENGLISH",
+    "module_id": "MOD-E02",
+    "title": "Animals: kenali hewan",
+    "objective": "Aku bisa mengenali lima nama hewan dalam bahasa Inggris.",
+    "core_concept": "Kita mengenal cat, dog, bird, fish, dan rabbit.",
+    "duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "stages": [
+      {
+        "id": "LES-E03-ST01",
+        "order": 1,
+        "title": "Let's Discover!",
+        "hook": "Kalau kucing disebut cat, apa bahasa Inggris untuk kelinci?",
+        "story": "Maskot mengunjungi galeri hewan dengan lima gambar. Semua hewan adalah ilustrasi, bukan hewan yang perlu kita dekati.",
+        "objective": "Aku bisa mengenali lima nama hewan dalam bahasa Inggris."
+      },
+      {
+        "id": "LES-E03-ST02",
+        "order": 2,
+        "title": "Learn Something New",
+        "paragraphs": [
+          "Animals berarti hewan. Cat berarti kucing, dog berarti anjing, bird berarti burung, fish berarti ikan, dan rabbit berarti kelinci.",
+          "Kamu bisa memakai \"This is a cat.\" untuk mengatakan \"Ini seekor kucing.\" Contoh lain: \"This is a bird.\" berarti \"Ini seekor burung.\"",
+          "Lihat ciri pada ilustrasi: rabbit punya telinga panjang pada contoh ini, bird punya sayap, fish hidup di air pada contoh ini. Kita belajar nama hewan, bukan menghafal semua ciri hewan."
+        ]
+      },
+      {
+        "id": "LES-E03-ST03",
+        "order": 3,
+        "title": "See How It Works",
+        "example_title": "Galeri hewan",
+        "explanation": "Lima gambar dengan label cat, dog, bird, fish, rabbit. Maskot menunjuk gambar ikan dan berkata \"This is a fish.\"",
+        "asset_id": "ASSET-E03",
+        "expected_understanding": "Aku bisa mengenali lima nama hewan dalam bahasa Inggris."
+      },
+      {
+        "id": "LES-E03-ST04",
+        "order": 4,
+        "title": "Let's Play!",
+        "activity": {
+          "id": "ACT-E03-FC",
+          "name": "Balik kartu: Animals: kenali hewan",
+          "type": "flashcard",
+          "learning_objective": "Aku bisa mengenali lima nama hewan dalam bahasa Inggris.",
+          "instructions": "Baca sisi depan. Coba pikirkan jawabannya, lalu pilih Balik kartu. Lihat sisi belakang, lalu pilih Berikutnya. Kamu boleh mengulang kartu.",
+          "flashcard_ids": [
+            "FC-E03-01",
+            "FC-E03-02",
+            "FC-E03-03",
+            "FC-E03-04",
+            "FC-E03-05"
+          ],
+          "expected_answer": "Lihat sisi belakang setiap kartu; tidak ada skor.",
+          "success_feedback": "Kamu sudah menjelajahi kartu! Boleh mengulang atau lanjut.",
+          "retry_feedback": "Kamu bisa membalik kartu lagi kapan saja.",
+          "completion_condition": "Semua kartu telah dibuka minimal sekali untuk indikator aktivitas; tidak mengunci lesson.",
+          "interaction_behavior": "Satu kartu per tampilan, tombol Balik, Sebelumnya, Berikutnya; counter kartu. Reset kunjungan saat Ulangi. Tidak menyimpan skor.",
+          "accessibility_alternative": "Tombol native, Enter/Space, sisi aktif dibaca screen reader, tanpa animasi saat reduced motion."
+        }
+      },
+      {
+        "id": "LES-E03-ST05",
+        "order": 5,
+        "title": "Quick Check",
+        "instructions": "Pilih satu jawaban. Baca penjelasan dan coba lagi jika mau. Tidak ada nilai kuis formal.",
+        "question_ids": [
+          "Q-E03-01",
+          "Q-E03-02"
+        ]
+      },
+      {
+        "id": "LES-E03-ST06",
+        "order": 6,
+        "title": "How Was It?",
+        "prompt": "Apakah kamu suka mengenali nama hewan dalam bahasa Inggris?",
+        "choices": [
+          {
+            "value": "love",
+            "label": "Seru banget!"
+          },
+          {
+            "value": "like",
+            "label": "Cukup seru."
+          },
+          {
+            "value": "not_interested",
+            "label": "Belum tertarik."
+          },
+          {
+            "value": null,
+            "label": "Lewati"
+          }
+        ]
+      },
+      {
+        "id": "LES-E03-ST07",
+        "order": 7,
+        "title": "Adventure Complete!",
+        "message": "Terima kasih sudah menjelajah!",
+        "summary": "Kita mengenal cat, dog, bird, fish, dan rabbit.",
+        "next_activity_suggestion": "Coba lesson berikutnya jika kamu mau.",
+        "next_lesson_id": "LES-E04",
+        "complete_button": "Selesaikan materi",
+        "continue_button": "Lanjut belajar",
+        "explore_button": "Kembali ke Explore Worlds",
+        "persistence": "Simpan completion saat Selesaikan materi diterima backend; idempoten, tidak bergantung hasil atau feedback. Jika gagal, tampilkan Coba lagi."
+      }
+    ],
+    "activity_id": "ACT-E03-FC",
+    "quick_check_ids": [
+      "Q-E03-01",
+      "Q-E03-02"
+    ],
+    "formal_question_ids": [
+      "QF-E03-01"
+    ],
+    "asset_id": "ASSET-E03",
+    "prerequisite_lesson_ids": [],
+    "source_reference": "R3",
+    "admin_metadata": {
+      "language": "id",
+      "level": "pemula",
+      "age_range": "9–12",
+      "attachment": null,
+      "publication_note": "Status published adalah target data awal setelah validasi, bukan publikasi aktual."
+    },
+    "backend_requirements": "Material tujuh tahap; parent published; referensi aktivitas dan practice valid; feedback per material opsional; completion unik per user/material; no quiz attempt dari practice.",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "LES-E04",
+    "world_id": "WORLD-ENGLISH",
+    "module_id": "MOD-E02",
+    "title": "Daily Actions: kata kerja sehari-hari",
+    "objective": "Aku bisa menghubungkan kata kerja Inggris dengan aktivitas sehari-hari.",
+    "core_concept": "Kata kerja eat, drink, read, write, sleep menyatakan tindakan.",
+    "duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "stages": [
+      {
+        "id": "LES-E04-ST01",
+        "order": 1,
+        "title": "Let's Discover!",
+        "hook": "Bagaimana mengatakan membaca dalam bahasa Inggris?",
+        "story": "Maskot punya lima kartu kegiatan sehari-hari: makan, minum, membaca, menulis, dan tidur.",
+        "objective": "Aku bisa menghubungkan kata kerja Inggris dengan aktivitas sehari-hari."
+      },
+      {
+        "id": "LES-E04-ST02",
+        "order": 2,
+        "title": "Learn Something New",
+        "paragraphs": [
+          "Daily actions berarti kegiatan sehari-hari. Eat = makan, drink = minum, read = membaca, write = menulis, sleep = tidur.",
+          "Kata kerja menyatakan tindakan. Kita bisa mengatakan \"I read.\" yang berarti \"Aku membaca.\" \"I drink water.\" berarti \"Aku minum air.\"",
+          "Kata I berarti aku. Untuk menyatakan kegiatan sederhana pada contoh ini, gunakan I diikuti kata kerja: I eat, I write, I sleep. Kamu tidak perlu mempelajari perubahan kata kerja yang lebih rumit sekarang."
+        ]
+      },
+      {
+        "id": "LES-E04-ST03",
+        "order": 3,
+        "title": "See How It Works",
+        "example_title": "Kegiatan maskot",
+        "explanation": "Maskot membaca buku: I read. Maskot menulis di kertas: I write. Maskot minum air: I drink water.",
+        "asset_id": "ASSET-E04",
+        "expected_understanding": "Aku bisa menghubungkan kata kerja Inggris dengan aktivitas sehari-hari."
+      },
+      {
+        "id": "LES-E04-ST04",
+        "order": 4,
+        "title": "Let's Play!",
+        "activity": {
+          "id": "CH-E04-01",
+          "name": "Temukan pasangan: Daily Actions: kata kerja sehari-hari",
+          "type": "matching",
+          "learning_objective": "Aku bisa menghubungkan kata kerja Inggris dengan aktivitas sehari-hari.",
+          "instructions": "Pilih satu kartu di kiri, lalu pilih pasangan yang cocok di kanan. Kalau belum cocok, coba pasangan lain. Cocokkan semua kartu jika kamu mau.",
+          "challenge_id": "CH-E04-01",
+          "expected_answer": "Lihat correct_pairs pada challenges.json (internal).",
+          "success_feedback": "Semua pasangan sudah cocok! Kamu boleh lanjut.",
+          "retry_feedback": "Belum cocok. Baca petunjuk pada kedua kartu, lalu coba lagi.",
+          "completion_condition": "Seluruh pasangan unik benar, divalidasi server untuk status aktivitas. Tidak menjadi syarat skor atau kunci lesson.",
+          "interaction_behavior": "Acak urutan kanan; pilih/deselect kiri dan kanan; feedback cocok/tidak setelah validasi, pasangan benar ditandai teks dan ikon, bukan warna saja. Tombol Ulangi membuat percobaan baru. Versi challenge berubah: reload.",
+          "accessibility_alternative": "Klik/tap atau Tab dan Enter/Space; status pasangan diumumkan aria-live; tanpa drag; layout bertumpuk di mobile."
+        }
+      },
+      {
+        "id": "LES-E04-ST05",
+        "order": 5,
+        "title": "Quick Check",
+        "instructions": "Pilih satu jawaban. Baca penjelasan dan coba lagi jika mau. Tidak ada nilai kuis formal.",
+        "question_ids": [
+          "Q-E04-01",
+          "Q-E04-02"
+        ]
+      },
+      {
+        "id": "LES-E04-ST06",
+        "order": 6,
+        "title": "How Was It?",
+        "prompt": "Bagaimana rasanya mengenali kata kerja sehari-hari?",
+        "choices": [
+          {
+            "value": "love",
+            "label": "Seru banget!"
+          },
+          {
+            "value": "like",
+            "label": "Cukup seru."
+          },
+          {
+            "value": "not_interested",
+            "label": "Belum tertarik."
+          },
+          {
+            "value": null,
+            "label": "Lewati"
+          }
+        ]
+      },
+      {
+        "id": "LES-E04-ST07",
+        "order": 7,
+        "title": "Adventure Complete!",
+        "message": "Terima kasih sudah menjelajah!",
+        "summary": "Kata kerja eat, drink, read, write, sleep menyatakan tindakan.",
+        "next_activity_suggestion": "Jika ingin, lihat kuis atau tugas world ini, atau jelajahi world lain.",
+        "next_lesson_id": null,
+        "complete_button": "Selesaikan materi",
+        "continue_button": "Lanjut belajar",
+        "explore_button": "Kembali ke Explore Worlds",
+        "persistence": "Simpan completion saat Selesaikan materi diterima backend; idempoten, tidak bergantung hasil atau feedback. Jika gagal, tampilkan Coba lagi."
+      }
+    ],
+    "activity_id": "CH-E04-01",
+    "quick_check_ids": [
+      "Q-E04-01",
+      "Q-E04-02"
+    ],
+    "formal_question_ids": [
+      "QF-E04-01"
+    ],
+    "asset_id": "ASSET-E04",
+    "prerequisite_lesson_ids": [],
+    "source_reference": "R3",
+    "admin_metadata": {
+      "language": "id",
+      "level": "pemula",
+      "age_range": "9–12",
+      "attachment": null,
+      "publication_note": "Status published adalah target data awal setelah validasi, bukan publikasi aktual."
+    },
+    "backend_requirements": "Material tujuh tahap; parent published; referensi aktivitas dan practice valid; feedback per material opsional; completion unik per user/material; no quiz attempt dari practice.",
+    "publication_status": "published",
+    "display_order": 2
+  },
+  {
+    "id": "LES-S01",
+    "world_id": "WORLD-SCIENCE",
+    "module_id": "MOD-S01",
+    "title": "Bagian tumbuhan",
+    "objective": "Aku bisa mencocokkan empat bagian tumbuhan berbunga dengan fungsi utamanya.",
+    "core_concept": "Akar, batang, daun, dan bunga memiliki fungsi berbeda yang saling mendukung.",
+    "duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "stages": [
+      {
+        "id": "LES-S01-ST01",
+        "order": 1,
+        "title": "Let's Discover!",
+        "hook": "Bagian mana dari tanaman yang mengambil air dari tanah?",
+        "story": "Maskot melihat tanaman berbunga di kebun ilustrasi. Mari kenali bagian-bagiannya tanpa mencabut tanaman.",
+        "objective": "Aku bisa mencocokkan empat bagian tumbuhan berbunga dengan fungsi utamanya."
+      },
+      {
+        "id": "LES-S01-ST02",
+        "order": 2,
+        "title": "Learn Something New",
+        "paragraphs": [
+          "Tumbuhan berbunga mempunyai bagian yang bekerja bersama. Pada contoh tanaman ini, akar berada di tanah. Akar menyerap air dan mineral serta membantu tanaman tetap kokoh.",
+          "Batang menopang tumbuhan dan menyalurkan air ke bagian lain. Daun biasanya menangkap cahaya; dengan cahaya, air dan karbon dioksida, daun dapat membuat makanan berupa gula.",
+          "Bunga membantu tumbuhan berbunga berkembang biak, antara lain dalam pembentukan biji setelah proses yang sesuai. Tidak semua tumbuhan punya bunga, dan tidak semua akar berada di bawah tanah. Kita memakai contoh tanaman berbunga yang umum."
+        ]
+      },
+      {
+        "id": "LES-S01-ST03",
+        "order": 3,
+        "title": "See How It Works",
+        "example_title": "Tanaman dalam empat label",
+        "explanation": "Lihat tanaman berbunga. Akar di tanah menyerap air. Batang membawa air ke atas. Daun memanfaatkan cahaya untuk membuat makanan. Bunga berperan dalam pembentukan biji.",
+        "asset_id": "ASSET-S01",
+        "expected_understanding": "Aku bisa mencocokkan empat bagian tumbuhan berbunga dengan fungsi utamanya."
+      },
+      {
+        "id": "LES-S01-ST04",
+        "order": 4,
+        "title": "Let's Play!",
+        "activity": {
+          "id": "CH-S01-01",
+          "name": "Temukan pasangan: Bagian tumbuhan",
+          "type": "matching",
+          "learning_objective": "Aku bisa mencocokkan empat bagian tumbuhan berbunga dengan fungsi utamanya.",
+          "instructions": "Pilih satu kartu di kiri, lalu pilih pasangan yang cocok di kanan. Kalau belum cocok, coba pasangan lain. Cocokkan semua kartu jika kamu mau.",
+          "challenge_id": "CH-S01-01",
+          "expected_answer": "Lihat correct_pairs pada challenges.json (internal).",
+          "success_feedback": "Semua pasangan sudah cocok! Kamu boleh lanjut.",
+          "retry_feedback": "Belum cocok. Baca petunjuk pada kedua kartu, lalu coba lagi.",
+          "completion_condition": "Seluruh pasangan unik benar, divalidasi server untuk status aktivitas. Tidak menjadi syarat skor atau kunci lesson.",
+          "interaction_behavior": "Acak urutan kanan; pilih/deselect kiri dan kanan; feedback cocok/tidak setelah validasi, pasangan benar ditandai teks dan ikon, bukan warna saja. Tombol Ulangi membuat percobaan baru. Versi challenge berubah: reload.",
+          "accessibility_alternative": "Klik/tap atau Tab dan Enter/Space; status pasangan diumumkan aria-live; tanpa drag; layout bertumpuk di mobile."
+        }
+      },
+      {
+        "id": "LES-S01-ST05",
+        "order": 5,
+        "title": "Quick Check",
+        "instructions": "Pilih satu jawaban. Baca penjelasan dan coba lagi jika mau. Tidak ada nilai kuis formal.",
+        "question_ids": [
+          "Q-S01-01",
+          "Q-S01-02"
+        ]
+      },
+      {
+        "id": "LES-S01-ST06",
+        "order": 6,
+        "title": "How Was It?",
+        "prompt": "Apakah kamu menikmati mengamati bagian tumbuhan?",
+        "choices": [
+          {
+            "value": "love",
+            "label": "Seru banget!"
+          },
+          {
+            "value": "like",
+            "label": "Cukup seru."
+          },
+          {
+            "value": "not_interested",
+            "label": "Belum tertarik."
+          },
+          {
+            "value": null,
+            "label": "Lewati"
+          }
+        ]
+      },
+      {
+        "id": "LES-S01-ST07",
+        "order": 7,
+        "title": "Adventure Complete!",
+        "message": "Terima kasih sudah menjelajah!",
+        "summary": "Akar, batang, daun, dan bunga memiliki fungsi berbeda yang saling mendukung.",
+        "next_activity_suggestion": "Coba lesson berikutnya jika kamu mau.",
+        "next_lesson_id": "LES-S02",
+        "complete_button": "Selesaikan materi",
+        "continue_button": "Lanjut belajar",
+        "explore_button": "Kembali ke Explore Worlds",
+        "persistence": "Simpan completion saat Selesaikan materi diterima backend; idempoten, tidak bergantung hasil atau feedback. Jika gagal, tampilkan Coba lagi."
+      }
+    ],
+    "activity_id": "CH-S01-01",
+    "quick_check_ids": [
+      "Q-S01-01",
+      "Q-S01-02"
+    ],
+    "formal_question_ids": [
+      "QF-S01-01"
+    ],
+    "asset_id": "ASSET-S01",
+    "prerequisite_lesson_ids": [],
+    "source_reference": "R4",
+    "admin_metadata": {
+      "language": "id",
+      "level": "pemula",
+      "age_range": "9–12",
+      "attachment": null,
+      "publication_note": "Status published adalah target data awal setelah validasi, bukan publikasi aktual."
+    },
+    "backend_requirements": "Material tujuh tahap; parent published; referensi aktivitas dan practice valid; feedback per material opsional; completion unik per user/material; no quiz attempt dari practice.",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "LES-S02",
+    "world_id": "WORLD-SCIENCE",
+    "module_id": "MOD-S01",
+    "title": "Habitat hewan",
+    "objective": "Aku bisa mengenali habitat yang sesuai untuk contoh hewan tertentu.",
+    "core_concept": "Habitat menyediakan kondisi dan kebutuhan yang sesuai bagi makhluk hidup.",
+    "duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "stages": [
+      {
+        "id": "LES-S02-ST01",
+        "order": 1,
+        "title": "Let's Discover!",
+        "hook": "Mengapa ikan karang dan unta hidup di tempat berbeda?",
+        "story": "Maskot membuka peta tiga lingkungan: laut, padang rumput, dan gurun. Setiap tempat mempunyai kondisi berbeda.",
+        "objective": "Aku bisa mengenali habitat yang sesuai untuk contoh hewan tertentu."
+      },
+      {
+        "id": "LES-S02-ST02",
+        "order": 2,
+        "title": "Learn Something New",
+        "paragraphs": [
+          "Habitat adalah lingkungan tempat makhluk hidup tinggal dan memperoleh kebutuhan seperti makanan, air, ruang, dan perlindungan. Habitat bukan hanya rumah atau sarang.",
+          "Contoh: ikan badut dapat hidup di terumbu karang di laut; ia berasosiasi dengan anemon laut. Jerapah banyak hidup di sabana atau padang rumput berpohon, tempat ia dapat mencari daun. Unta dromedari mampu hidup di lingkungan gurun yang kering.",
+          "Satu jenis lingkungan dapat dihuni banyak hewan. Seekor hewan juga dapat menggunakan lebih dari satu habitat yang sesuai. Jangan memindahkan atau mendekati hewan liar untuk mencoba pelajaran ini; cukup gunakan gambar."
+        ]
+      },
+      {
+        "id": "LES-S02-ST03",
+        "order": 3,
+        "title": "See How It Works",
+        "example_title": "Tiga tempat tinggal",
+        "explanation": "Ikan badut berada di lingkungan terumbu karang laut. Jerapah mencari daun di sabana berpohon. Unta dromedari berada di gurun. Perhatikan perbedaan lingkungan, bukan sekadar bentuk hewannya.",
+        "asset_id": "ASSET-S02",
+        "expected_understanding": "Aku bisa mengenali habitat yang sesuai untuk contoh hewan tertentu."
+      },
+      {
+        "id": "LES-S02-ST04",
+        "order": 4,
+        "title": "Let's Play!",
+        "activity": {
+          "id": "ACT-S02-FC",
+          "name": "Balik kartu: Habitat hewan",
+          "type": "flashcard",
+          "learning_objective": "Aku bisa mengenali habitat yang sesuai untuk contoh hewan tertentu.",
+          "instructions": "Baca sisi depan. Coba pikirkan jawabannya, lalu pilih Balik kartu. Lihat sisi belakang, lalu pilih Berikutnya. Kamu boleh mengulang kartu.",
+          "flashcard_ids": [
+            "FC-S02-01",
+            "FC-S02-02",
+            "FC-S02-03",
+            "FC-S02-04",
+            "FC-S02-05"
+          ],
+          "expected_answer": "Lihat sisi belakang setiap kartu; tidak ada skor.",
+          "success_feedback": "Kamu sudah menjelajahi kartu! Boleh mengulang atau lanjut.",
+          "retry_feedback": "Kamu bisa membalik kartu lagi kapan saja.",
+          "completion_condition": "Semua kartu telah dibuka minimal sekali untuk indikator aktivitas; tidak mengunci lesson.",
+          "interaction_behavior": "Satu kartu per tampilan, tombol Balik, Sebelumnya, Berikutnya; counter kartu. Reset kunjungan saat Ulangi. Tidak menyimpan skor.",
+          "accessibility_alternative": "Tombol native, Enter/Space, sisi aktif dibaca screen reader, tanpa animasi saat reduced motion."
+        }
+      },
+      {
+        "id": "LES-S02-ST05",
+        "order": 5,
+        "title": "Quick Check",
+        "instructions": "Pilih satu jawaban. Baca penjelasan dan coba lagi jika mau. Tidak ada nilai kuis formal.",
+        "question_ids": [
+          "Q-S02-01",
+          "Q-S02-02"
+        ]
+      },
+      {
+        "id": "LES-S02-ST06",
+        "order": 6,
+        "title": "How Was It?",
+        "prompt": "Apakah kamu tertarik mencari tahu tentang tempat hidup hewan?",
+        "choices": [
+          {
+            "value": "love",
+            "label": "Seru banget!"
+          },
+          {
+            "value": "like",
+            "label": "Cukup seru."
+          },
+          {
+            "value": "not_interested",
+            "label": "Belum tertarik."
+          },
+          {
+            "value": null,
+            "label": "Lewati"
+          }
+        ]
+      },
+      {
+        "id": "LES-S02-ST07",
+        "order": 7,
+        "title": "Adventure Complete!",
+        "message": "Terima kasih sudah menjelajah!",
+        "summary": "Habitat menyediakan kondisi dan kebutuhan yang sesuai bagi makhluk hidup.",
+        "next_activity_suggestion": "Coba lesson berikutnya jika kamu mau.",
+        "next_lesson_id": "LES-S03",
+        "complete_button": "Selesaikan materi",
+        "continue_button": "Lanjut belajar",
+        "explore_button": "Kembali ke Explore Worlds",
+        "persistence": "Simpan completion saat Selesaikan materi diterima backend; idempoten, tidak bergantung hasil atau feedback. Jika gagal, tampilkan Coba lagi."
+      }
+    ],
+    "activity_id": "ACT-S02-FC",
+    "quick_check_ids": [
+      "Q-S02-01",
+      "Q-S02-02"
+    ],
+    "formal_question_ids": [
+      "QF-S02-01"
+    ],
+    "asset_id": "ASSET-S02",
+    "prerequisite_lesson_ids": [],
+    "source_reference": "R5",
+    "admin_metadata": {
+      "language": "id",
+      "level": "pemula",
+      "age_range": "9–12",
+      "attachment": null,
+      "publication_note": "Status published adalah target data awal setelah validasi, bukan publikasi aktual."
+    },
+    "backend_requirements": "Material tujuh tahap; parent published; referensi aktivitas dan practice valid; feedback per material opsional; completion unik per user/material; no quiz attempt dari practice.",
+    "publication_status": "published",
+    "display_order": 2
+  },
+  {
+    "id": "LES-S03",
+    "world_id": "WORLD-SCIENCE",
+    "module_id": "MOD-S02",
+    "title": "Planet di tata surya",
+    "objective": "Aku bisa mengenali delapan planet dan urutannya dari Matahari.",
+    "core_concept": "Tata surya memiliki delapan planet dengan urutan tertentu dari Matahari.",
+    "duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "stages": [
+      {
+        "id": "LES-S03-ST01",
+        "order": 1,
+        "title": "Let's Discover!",
+        "hook": "Planet apa yang paling dekat dengan Matahari?",
+        "story": "Maskot membuka peta luar angkasa. Peta menunjukkan planet-planet yang mengelilingi Matahari.",
+        "objective": "Aku bisa mengenali delapan planet dan urutannya dari Matahari."
+      },
+      {
+        "id": "LES-S03-ST02",
+        "order": 2,
+        "title": "Learn Something New",
+        "paragraphs": [
+          "Matahari adalah bintang. Planet mengelilingi Matahari pada jalur yang disebut orbit. Bumi adalah salah satu planet dan tempat kita tinggal.",
+          "Tata surya memiliki delapan planet. Dari yang paling dekat ke Matahari: Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, Neptunus.",
+          "Merkurius paling dekat dan Neptunus paling jauh dari Matahari di antara delapan planet. Jupiter adalah planet terbesar. Saturnus terkenal dengan cincin yang tampak jelas. Pluto adalah planet katai, bukan satu dari delapan planet utama.",
+          "Gambar urutan planet hanya membantu mengenali posisi; ukuran planet dan jaraknya tidak mengikuti skala sebenarnya."
+        ]
+      },
+      {
+        "id": "LES-S03-ST03",
+        "order": 3,
+        "title": "See How It Works",
+        "example_title": "Peta delapan planet",
+        "explanation": "Baca urutan dari Matahari ke luar. Bumi berada pada urutan ke-3; Mars ke-4. Setelah Jupiter adalah Saturnus. Gunakan daftar berangka jika gambar terlalu kecil.",
+        "asset_id": "ASSET-S03",
+        "expected_understanding": "Aku bisa mengenali delapan planet dan urutannya dari Matahari."
+      },
+      {
+        "id": "LES-S03-ST04",
+        "order": 4,
+        "title": "Let's Play!",
+        "activity": {
+          "id": "ACT-S03-FC",
+          "name": "Balik kartu: Planet di tata surya",
+          "type": "flashcard",
+          "learning_objective": "Aku bisa mengenali delapan planet dan urutannya dari Matahari.",
+          "instructions": "Baca sisi depan. Coba pikirkan jawabannya, lalu pilih Balik kartu. Lihat sisi belakang, lalu pilih Berikutnya. Kamu boleh mengulang kartu.",
+          "flashcard_ids": [
+            "FC-S03-01",
+            "FC-S03-02",
+            "FC-S03-03",
+            "FC-S03-04",
+            "FC-S03-05",
+            "FC-S03-06",
+            "FC-S03-07",
+            "FC-S03-08"
+          ],
+          "expected_answer": "Lihat sisi belakang setiap kartu; tidak ada skor.",
+          "success_feedback": "Kamu sudah menjelajahi kartu! Boleh mengulang atau lanjut.",
+          "retry_feedback": "Kamu bisa membalik kartu lagi kapan saja.",
+          "completion_condition": "Semua kartu telah dibuka minimal sekali untuk indikator aktivitas; tidak mengunci lesson.",
+          "interaction_behavior": "Satu kartu per tampilan, tombol Balik, Sebelumnya, Berikutnya; counter kartu. Reset kunjungan saat Ulangi. Tidak menyimpan skor.",
+          "accessibility_alternative": "Tombol native, Enter/Space, sisi aktif dibaca screen reader, tanpa animasi saat reduced motion."
+        }
+      },
+      {
+        "id": "LES-S03-ST05",
+        "order": 5,
+        "title": "Quick Check",
+        "instructions": "Pilih satu jawaban. Baca penjelasan dan coba lagi jika mau. Tidak ada nilai kuis formal.",
+        "question_ids": [
+          "Q-S03-01",
+          "Q-S03-02"
+        ]
+      },
+      {
+        "id": "LES-S03-ST06",
+        "order": 6,
+        "title": "How Was It?",
+        "prompt": "Apakah kamu menikmati menjelajahi peta planet?",
+        "choices": [
+          {
+            "value": "love",
+            "label": "Seru banget!"
+          },
+          {
+            "value": "like",
+            "label": "Cukup seru."
+          },
+          {
+            "value": "not_interested",
+            "label": "Belum tertarik."
+          },
+          {
+            "value": null,
+            "label": "Lewati"
+          }
+        ]
+      },
+      {
+        "id": "LES-S03-ST07",
+        "order": 7,
+        "title": "Adventure Complete!",
+        "message": "Terima kasih sudah menjelajah!",
+        "summary": "Tata surya memiliki delapan planet dengan urutan tertentu dari Matahari.",
+        "next_activity_suggestion": "Coba lesson berikutnya jika kamu mau.",
+        "next_lesson_id": "LES-S04",
+        "complete_button": "Selesaikan materi",
+        "continue_button": "Lanjut belajar",
+        "explore_button": "Kembali ke Explore Worlds",
+        "persistence": "Simpan completion saat Selesaikan materi diterima backend; idempoten, tidak bergantung hasil atau feedback. Jika gagal, tampilkan Coba lagi."
+      }
+    ],
+    "activity_id": "ACT-S03-FC",
+    "quick_check_ids": [
+      "Q-S03-01",
+      "Q-S03-02"
+    ],
+    "formal_question_ids": [
+      "QF-S03-01",
+      "QF-S03-02"
+    ],
+    "asset_id": "ASSET-S03",
+    "prerequisite_lesson_ids": [],
+    "source_reference": "R6",
+    "admin_metadata": {
+      "language": "id",
+      "level": "pemula",
+      "age_range": "9–12",
+      "attachment": null,
+      "publication_note": "Status published adalah target data awal setelah validasi, bukan publikasi aktual."
+    },
+    "backend_requirements": "Material tujuh tahap; parent published; referensi aktivitas dan practice valid; feedback per material opsional; completion unik per user/material; no quiz attempt dari practice.",
+    "publication_status": "published",
+    "display_order": 1
+  },
+  {
+    "id": "LES-S04",
+    "world_id": "WORLD-SCIENCE",
+    "module_id": "MOD-S02",
+    "title": "Perubahan wujud air",
+    "objective": "Aku bisa mengenali mencair, membeku, menguap, dan mengembun.",
+    "core_concept": "Air dapat berubah wujud melalui mencair, membeku, menguap, dan mengembun.",
+    "duration_minutes": {
+      "min": 5,
+      "max": 10
+    },
+    "stages": [
+      {
+        "id": "LES-S04-ST01",
+        "order": 1,
+        "title": "Let's Discover!",
+        "hook": "Ke mana perginya es ketika mencair?",
+        "story": "Maskot melihat gambar es, gelas air, dan tetes air di bagian luar gelas dingin. Semua perubahan dapat dipelajari dari ilustrasi.",
+        "objective": "Aku bisa mengenali mencair, membeku, menguap, dan mengembun."
+      },
+      {
+        "id": "LES-S04-ST02",
+        "order": 2,
+        "title": "Learn Something New",
+        "paragraphs": [
+          "Air dapat berbentuk padat (es), cair (air), dan gas (uap air). Uap air tidak terlihat; kabut yang tampak terdiri dari tetes air kecil. Pada perubahan wujud, zatnya tetap air.",
+          "Mencair berarti padat menjadi cair, misalnya es berubah menjadi air ketika menerima panas. Membeku berarti cair menjadi padat, misalnya air berubah menjadi es ketika didinginkan cukup jauh.",
+          "Menguap berarti cair menjadi gas, misalnya air pada kain basah berkurang saat mengering. Menguap dapat terjadi tanpa mendidih. Mengembun berarti gas menjadi cair, misalnya uap air dari udara membentuk tetesan di luar gelas dingin.",
+          "Tidak perlu memanaskan air atau menyentuh benda panas. Kita cukup mengamati ilustrasi."
+        ]
+      },
+      {
+        "id": "LES-S04-ST03",
+        "order": 3,
+        "title": "See How It Works",
+        "example_title": "Empat perubahan",
+        "explanation": "Es → air: mencair. Air → es: membeku. Air → uap air: menguap. Uap air → tetesan air: mengembun. Tetes luar gelas dingin berasal dari uap air di udara, bukan air yang menembus gelas.",
+        "asset_id": "ASSET-S04",
+        "expected_understanding": "Aku bisa mengenali mencair, membeku, menguap, dan mengembun."
+      },
+      {
+        "id": "LES-S04-ST04",
+        "order": 4,
+        "title": "Let's Play!",
+        "activity": {
+          "id": "CH-S04-01",
+          "name": "Temukan pasangan: Perubahan wujud air",
+          "type": "matching",
+          "learning_objective": "Aku bisa mengenali mencair, membeku, menguap, dan mengembun.",
+          "instructions": "Pilih satu kartu di kiri, lalu pilih pasangan yang cocok di kanan. Kalau belum cocok, coba pasangan lain. Cocokkan semua kartu jika kamu mau.",
+          "challenge_id": "CH-S04-01",
+          "expected_answer": "Lihat correct_pairs pada challenges.json (internal).",
+          "success_feedback": "Semua pasangan sudah cocok! Kamu boleh lanjut.",
+          "retry_feedback": "Belum cocok. Baca petunjuk pada kedua kartu, lalu coba lagi.",
+          "completion_condition": "Seluruh pasangan unik benar, divalidasi server untuk status aktivitas. Tidak menjadi syarat skor atau kunci lesson.",
+          "interaction_behavior": "Acak urutan kanan; pilih/deselect kiri dan kanan; feedback cocok/tidak setelah validasi, pasangan benar ditandai teks dan ikon, bukan warna saja. Tombol Ulangi membuat percobaan baru. Versi challenge berubah: reload.",
+          "accessibility_alternative": "Klik/tap atau Tab dan Enter/Space; status pasangan diumumkan aria-live; tanpa drag; layout bertumpuk di mobile."
+        }
+      },
+      {
+        "id": "LES-S04-ST05",
+        "order": 5,
+        "title": "Quick Check",
+        "instructions": "Pilih satu jawaban. Baca penjelasan dan coba lagi jika mau. Tidak ada nilai kuis formal.",
+        "question_ids": [
+          "Q-S04-01",
+          "Q-S04-02"
+        ]
+      },
+      {
+        "id": "LES-S04-ST06",
+        "order": 6,
+        "title": "How Was It?",
+        "prompt": "Apakah kamu tertarik memahami perubahan air di sekitar kita?",
+        "choices": [
+          {
+            "value": "love",
+            "label": "Seru banget!"
+          },
+          {
+            "value": "like",
+            "label": "Cukup seru."
+          },
+          {
+            "value": "not_interested",
+            "label": "Belum tertarik."
+          },
+          {
+            "value": null,
+            "label": "Lewati"
+          }
+        ]
+      },
+      {
+        "id": "LES-S04-ST07",
+        "order": 7,
+        "title": "Adventure Complete!",
+        "message": "Terima kasih sudah menjelajah!",
+        "summary": "Air dapat berubah wujud melalui mencair, membeku, menguap, dan mengembun.",
+        "next_activity_suggestion": "Jika ingin, lihat kuis atau tugas world ini, atau jelajahi world lain.",
+        "next_lesson_id": null,
+        "complete_button": "Selesaikan materi",
+        "continue_button": "Lanjut belajar",
+        "explore_button": "Kembali ke Explore Worlds",
+        "persistence": "Simpan completion saat Selesaikan materi diterima backend; idempoten, tidak bergantung hasil atau feedback. Jika gagal, tampilkan Coba lagi."
+      }
+    ],
+    "activity_id": "CH-S04-01",
+    "quick_check_ids": [
+      "Q-S04-01",
+      "Q-S04-02"
+    ],
+    "formal_question_ids": [
+      "QF-S04-01"
+    ],
+    "asset_id": "ASSET-S04",
+    "prerequisite_lesson_ids": [],
+    "source_reference": "R7; R8",
+    "admin_metadata": {
+      "language": "id",
+      "level": "pemula",
+      "age_range": "9–12",
+      "attachment": null,
+      "publication_note": "Status published adalah target data awal setelah validasi, bukan publikasi aktual."
+    },
+    "backend_requirements": "Material tujuh tahap; parent published; referensi aktivitas dan practice valid; feedback per material opsional; completion unik per user/material; no quiz attempt dari practice.",
+    "publication_status": "published",
+    "display_order": 2
+  }
+]

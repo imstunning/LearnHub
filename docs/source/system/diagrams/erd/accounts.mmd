@@ -1,0 +1,16 @@
+erDiagram
+    roles {
+        bigint id PK
+    }
+    users {
+        bigint id PK
+        bigint role_id FK
+        bigint last_material_id FK
+    }
+    materials {
+        bigint id PK
+        bigint module_id FK
+        bigint asset_id FK
+    }
+    roles ||--o{ users : "role_id"
+    materials o|--o{ users : "last_material_id"

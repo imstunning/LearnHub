@@ -1,0 +1,17 @@
+sequenceDiagram
+ participant B as Browser
+ participant F as Routes and Filters
+ participant C as Controller
+ participant S as Domain Service
+ participant M as Model
+ participant D as MySQL
+ B->>F: POST choice or DELETE scope
+ F->>C: Auth CSRF owner
+ C->>S: Validate target and value
+ S->>M: Lock user and upsert/delete state
+ M->>D: Commit
+ S->>M: Read eligible lessons, effective signals, progress
+ M->>D: Read consistent snapshot, no quiz score
+ D->>M: Candidate rows
+ S->>C: Maximum 3 reasoned suggestions
+ C->>B: 200 map and recommendations

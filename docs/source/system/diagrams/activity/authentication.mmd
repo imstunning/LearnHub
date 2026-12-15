@@ -1,0 +1,10 @@
+flowchart TD
+ A[Enter credentials] --> B{Valid and active?}
+ B -- No --> X[Generic error or throttle]
+ B -- Yes --> C[Rotate session]
+ C --> D{Must change password?}
+ D -- Yes --> E[Change password and revoke sessions]
+ E --> A
+ D -- No --> F{Explorer onboarding needed?}
+ F -- Yes --> G[Onboarding]
+ F -- No --> H[Role dashboard]

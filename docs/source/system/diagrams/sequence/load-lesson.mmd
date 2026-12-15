@@ -1,0 +1,22 @@
+sequenceDiagram
+ participant B as Browser
+ participant F as Routes and Filters
+ participant C as Controller
+ participant S as Domain Service
+ participant M as Model
+ participant D as MySQL
+ B->>F: GET lesson content ID
+ F->>C: Check active session and role
+ C->>S: Read owned enrollment and published lesson
+ S->>M: Fetch chain, stages, safe assets
+ M->>D: SELECT with scope
+ D->>M: Content rows
+ M->>S: Data
+ S->>C: Safe projection without keys
+ C->>B: HTML lesson
+ B->>F: POST opened with CSRF
+ F->>C: Authorized mutation
+ C->>S: Save latest pointer
+ S->>M: Update enrollment and user
+ M->>D: Transaction commit
+ C->>B: 200 acknowledgement
