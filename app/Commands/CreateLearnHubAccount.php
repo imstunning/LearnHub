@@ -13,12 +13,24 @@ final class CreateLearnHubAccount extends BaseCommand
     protected $usage='learnhub:account <admin|explorer> <username> <nickname>';
     public function run(array $params)
     {
-        if(ENVIRONMENT!=='development') {CLI::error('Development only.');return 1;}
+        $cloud = ENVIRONMENT === 'production'
+            && PHP_SAPI === 'cli'
+            && getenv('LEARNHUB_PRODUCTION_INIT') === '1'
+            && (bool) getenv('RAILWAY_ENVIRONMENT_ID');
+        $target = (string) getenv('LEARNHUB_INIT_DATABASE');
+        if ($cloud && ($target === '' || in_array($target, ['learnhub_db', 'learnhub_test'], true))) {
+            throw new \RuntimeException('Invalid cloud initialization target.');
+        }
+        if(!$cloud && ENVIRONMENT!=='development') {CLI::error('Development only.');return 1;}
         [$role,$username,$nickname]=array_pad($params,3,'');
+        if ($cloud && $role !== 'admin') {
+            CLI::error('Production provisioning is for initial Admin only.');
+            return 1;
+        }
         $password=getenv('LEARNHUB_ACCOUNT_PASSWORD');
         if(!in_array($role,['admin','explorer'],true)||!preg_match('/^[a-z0-9_]{3,40}$/D',$username)||!is_string($nickname)||trim($nickname)===''||mb_strlen($nickname)>40||!is_string($password)||strlen($password)<12||strlen($password)>72){CLI::error('Check role, lowercase username (3–40), nickname (1–40) and password (12–72 bytes).');return 1;}
         $db=db_connect();
-        if(($db->query('SELECT DATABASE() AS db')->getRowArray()['db']??'')!=='learnhub_db'){CLI::error('Unexpected database.');return 1;}
+        if(($db->query('SELECT DATABASE() AS db')->getRowArray()['db']??'')!==($cloud?$target:'learnhub_db')){CLI::error('Unexpected database.');return 1;}
         $db->query("SET time_zone = '+00:00'");
         $roleRow=$db->table('roles')->where('code',$role)->get()->getRowArray();
         if(!$roleRow){CLI::error('Run initial seed first.');return 1;}

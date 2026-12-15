@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+vendor
+node_modules
+writable
+tests
+*.sql
+*.zip
+.DS_Store

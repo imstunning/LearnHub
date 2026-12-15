@@ -10,11 +10,19 @@ final class LearnHubSeeder extends Seeder
 {
     public function run()
     {
-        if (!in_array(ENVIRONMENT, ['development','testing'], true)) throw new RuntimeException('Initial seed restricted to development/testing.');
+        $cloud = ENVIRONMENT === 'production'
+            && PHP_SAPI === 'cli'
+            && getenv('LEARNHUB_PRODUCTION_INIT') === '1'
+            && (bool) getenv('RAILWAY_ENVIRONMENT_ID');
+        $target = (string) getenv('LEARNHUB_INIT_DATABASE');
+        if ($cloud && ($target === '' || in_array($target, ['learnhub_db', 'learnhub_test'], true))) {
+            throw new \RuntimeException('Invalid cloud initialization target.');
+        }
+        if (!$cloud && !in_array(ENVIRONMENT, ['development','testing'], true)) throw new RuntimeException('Initial seed restricted to development/testing.');
         $plan=(new ContentCatalog(rtrim(ROOTPATH,'/\\')))->plan();
         $db=$this->db;
         $name=$db->query('SELECT DATABASE() AS db')->getRowArray()['db']??'';
-        $expected=ENVIRONMENT==='testing'?'learnhub_test':'learnhub_db';
+        $expected=$cloud?$target:(ENVIRONMENT==='testing'?'learnhub_test':'learnhub_db');
         if($name!==$expected) throw new RuntimeException('Unexpected database; expected '.$expected.'. No data written.');
         $db->query("SET time_zone = '+00:00'");
         // A connection-scoped lock prevents parallel seed runs. Do not run during editing.
