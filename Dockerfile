@@ -2,7 +2,7 @@ FROM php:8.5-apache
 
 RUN apt-get update && apt-get install -y \
     libicu-dev libonig-dev unzip curl \
-    && docker-php-ext-install intl mbstring mysqli opcache \
+    && docker-php-ext-install intl mbstring mysqli \
     && a2enmod rewrite headers \
     && rm -rf /var/lib/apt/lists/*
 
