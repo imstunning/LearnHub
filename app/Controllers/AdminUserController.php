@@ -5,7 +5,16 @@ use App\Services\AccountException;
 
 final class AdminUserController extends AccountControllerBase
 {
-    public function dashboard(){return $this->run(fn()=>$this->page('account/shell',['user'=>$this->user(),'area'=>'Admin']));}
+    public function dashboard(){return $this->run(function(){
+        $u=$this->user();$db=db_connect();
+        $stats=[
+            'Explorer aktif'=>$db->table('users u')->join('roles r','r.id=u.role_id')->where(['r.code'=>'explorer','u.status'=>'active'])->countAllResults(),
+            'World terbit'=>$db->table('learning_worlds')->where('publication_status','published')->countAllResults(),
+            'Materi terbit'=>$db->table('materials')->where('publication_status','published')->countAllResults(),
+            'Tugas terkumpul'=>$db->table('submissions')->countAllResults(),
+        ];
+        return $this->page('account/shell',['user'=>$u,'area'=>'Admin','stats'=>$stats]);
+    });}
     public function index(){return $this->run(function(){
         $q=$this->request->getGet('q');$q=is_string($q)?mb_substr(trim($q),0,80):'';
         $status=$this->request->getGet('status');$status=is_string($status)&&in_array($status,['active','inactive','deleting'],true)?$status:'';

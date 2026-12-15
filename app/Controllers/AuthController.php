@@ -15,13 +15,22 @@ final class AuthController extends AccountControllerBase
         });
     }
     public function logout(){return $this->run(function(){$this->auth()->logout();return $this->go('login');});}
-    public function passwordForm(){return $this->run(fn()=>$this->page('auth/password',['user'=>$this->user()]));}
+    public function adminProfile(){return $this->run(fn()=>$this->page('account/profile',['user'=>$this->user()]));}
+    private function passwordPage(array $u,?string $error=null,int $status=200)
+    {
+        $data=['user'=>$u];if($error!==null)$data['passwordError']=$error;
+        return $this->page((int)$u['must_change_password']?'auth/password':'account/profile',$data,$status);
+    }
+    public function passwordForm(){return $this->run(function(){
+        $u=$this->user();if((int)$u['must_change_password'])return $this->passwordPage($u);
+        return redirect()->to(site_url($u['role']==='admin'?'admin/profile':'explorer/profile').'#password',303)->setHeader('Cache-Control','no-store');
+    });}
     public function changePassword()
     {
         return $this->run(function(){
             $this->onlyFields(['current_password','new_password','confirmation']);$u=$this->user();
             try{$this->accounts()->changePassword($u,$this->post('current_password'),$this->post('new_password'),$this->post('confirmation'));}
-            catch(AccountException $e){return $this->page('auth/password',['user'=>$u,'error'=>$e->getMessage()],$e->status);}
+            catch(AccountException $e){return $this->passwordPage($u,$e->getMessage(),$e->status);}
             $this->auth()->logout();return $this->go('login?changed=1');
         });
     }
